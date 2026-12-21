@@ -1,0 +1,78 @@
+Standard (EADGBE)
+Key: E minor, no capo
+
+(form sheet: section cues only, not a full lyric sheet. One chord per bar, except that C and D share a bar in the 8 bar choruses. Hand your own lyric text over and it can be laid under these rows.)
+
+(slow 78. A verse half is 8 bars: one sung line each on Em, D and A, 2 bars apiece, then 2 empty bars of Em. 95 bars lands near 4:52. The studio cut runs 5:11 and Live Bullet 5:06, so expect a longer intro or tail on the records.)
+
+[Intro - 4 bars, the sax hook; pick it, hum it or let Em ring]
+Em Em Em Em
+
+[Verse 1 - first half, 8 bars]
+V1: the highway verse. Line 1 on Em, line 2 on D, line 3 on A, then breathe.
+
+Em Em D D
+
+A A Em Em
+
+[Verse 1 - second half, 8 bars]
+Em Em D D
+
+A A Em Em
+
+[Chorus 1 - 8 bars; C and D share bar 7]
+C1: the on the road again hook
+
+D Em D Em
+
+D A C D Em
+
+[Turnaround - 3 bars]
+Em Em Em
+
+[Verse 2 - first half, 8 bars]
+V2: the restaurant verse
+
+Em Em D D
+
+A A Em Em
+
+[Verse 2 - second half, 8 bars]
+Em Em D D
+
+A A Em Em
+
+[Chorus 2 - 8 bars]
+D Em D Em
+
+D A C D Em
+
+[Turnaround - 3 bars]
+Em Em Em
+
+[Verse 3 - first half, 8 bars]
+V3: the stage lights verse
+
+Em Em D D
+
+A A Em Em
+
+[Verse 3 - second half, 8 bars]
+Em Em D D
+
+A A Em Em
+
+[Chorus 3 - 8 bars]
+D Em D Em
+
+D A C D Em
+
+[Chorus again - 9 bars; C and D get a full bar each this time]
+D Em D Em
+
+D A C D Em
+
+[Outro - 4 bars, the hook once more]
+Em Em Em Em
+
+(hold the last Em and let it die. Ending not checked against either record.)

@@ -229,7 +229,7 @@ the amp's front panel (bulk-write with the loader tools instead).
 ## Premade setlists (dev-branch feature, added 2026-08-03)
 
 - `src/data/setlists.json` (hand-curated, NOT importer output) defines named practice
-  setlists (`noodling`, `woodshed`, `campfire`) as ordered songId lists. `src/setlists.ts` resolves
+  setlists (`noodling`, `woodshed`, `campfire`, `acoustic`) as ordered songId lists. `src/setlists.ts` resolves
   them against the catalog (unknown ids dropped silently; empty or reserved-`full` lists
   dropped whole) and owns the device-local pick (`overdrive-setlist[-dev]`, localStorage,
   deliberately never in the synced practice blob).
@@ -240,9 +240,17 @@ the amp's front panel (bulk-write with the loader tools instead).
 - Adding a song for a premade list = normal add-song pipeline (append to catalog end,
   "skip for shows unless called" in rehearsalNotes) + its id in setlists.json.
   `npm run validate` checks setlists.json referential integrity.
-- **XLSX gap:** `martin_overdrive_setlist_prep.xlsx` only has rows 1-32. Songs 33-40
-  (noodling extras + the whole Campfire list) are hand-appended; add their rows before
+- **XLSX gap:** `martin_overdrive_setlist_prep.xlsx` only has rows 1-32. Songs 33-41
+  (noodling extras + the whole Campfire list + Turn the Page) are hand-appended; add their rows before
   running `npm run import-setlist`, or the re-import wipes them and validate hard-fails.
+
+## Sing and play lessons (added 2026-12-21)
+
+- `src/data/singAndPlay.json` (hand-written, optional per song): `voice` (key/capo advice),
+  `strum` (monospace pattern) and ordered `steps` for learning a song solo while singing.
+  Rendered only as a static "Sing and play" panel on the song page (`src/pages.tsx`).
+  Static text, nothing tracked: this is not practice logging. Currently the two
+  Acoustic-list songs (Turn the Page, Rusty Cage).
 
 ## Cross-device sync (dev-branch feature)
 

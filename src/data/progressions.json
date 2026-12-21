@@ -1897,7 +1897,7 @@
         "section": "Verse",
         "chords": "(A5) ×8",
         "shapes": "-022--",
-        "hint": "Same cell for 8 bars, nothing changes under the vocal. The only job is keeping the walk even."
+        "hint": "Same cell for 8 bars, nothing changes under the vocal. The only job is keeping the walk even. Singing solo: strum plain A5 under the words and put the walk back in the gaps."
       },
       {
         "section": "Chorus",
@@ -1910,7 +1910,8 @@
         "chords": "(E5) ×4",
         "shapes": "022---",
         "remind": "Amp → 7Amber",
-        "hint": "About 1:26 it drops a fourth to E5 and eases back to 97. Same walk, now under the E5."
+        "hint": "About 1:26 it drops a fourth to E5 and eases back to 97. Same walk, now under the E5. On one acoustic there is no band to bring in, so make the turn yourself: stop palm muting, open the strum up and hit harder.",
+        "tab": "The slow cell, one bar (Songsterr s39852t0)\nD|2-2-2-2-2-2-2---|\nA|2-2-2-2-2-2-2-0-|\nE|0-0-3-0-0-3-0-0-|"
       },
       {
         "section": "Slow verse",
@@ -2201,6 +2202,54 @@
       "Lift ×3",
       "Break",
       "Ending"
+    ]
+  },
+  "41-turn-the-page": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "(Em) ×4",
+        "shapes": "022000",
+        "hint": "4 bars of Em at a slow 78. The record has the sax here. Pick the hook, hum it, or just let Em ring.",
+        "tab": "Sax hook on guitar, an octave down (own adaptation)\n  pickup bar 1             bar 2\n   4 &   1 & 2 & 3 & 4 &   1 & 2 & 3 & 4 &\ne|-2-3-|-2---------------|-------------2-3-|\nB|-----|-----------3-----|-0---------------|\nG|-----|---------------2-|-----------------|\n   bar 3             bar 4\n   1 & 2 & 3 & 4 &   1 & 2 & 3 & 4 &\ne|-2---------------|-----------------|\nB|-----------3-----|-0---------------|\nG|---------------2-|-------2-0-------|\nD|-----------------|-----------4-0---|\nA|-----------------|---------------2-|"
+      },
+      {
+        "section": "Verse",
+        "chords": "Em Em D D | A A Em Em",
+        "shapes": "022000 022000 --0232 --0232 -02220 -02220 022000 022000",
+        "hint": "8 bars, and a full verse is twice through. One sung line each on Em, D and A, then the last 2 bars of Em are empty: breathe there. Change chord on the first word of the line.",
+        "tab": "Strum, one bar (own suggestion)\n1 . 2 & . & 4 &\nD   D U   U D U"
+      },
+      {
+        "section": "Chorus",
+        "chords": "D Em D Em | D A C D Em",
+        "shapes": "--0232 022000 --0232 022000 --0232 -02220 -32010 --0232 022000",
+        "hint": "8 bars. One bar each until the end, where C and D share a bar, 2 beats apiece, and land on Em. Open the strum up here. Last time round the C and D get a full bar each."
+      },
+      {
+        "section": "Turnaround",
+        "chords": "(Em) ×3",
+        "shapes": "022000",
+        "hint": "3 bars of Em after the first two choruses. Sax fills it on the record. Drop back to verse volume before you sing."
+      },
+      {
+        "section": "Outro",
+        "chords": "(Em) ×4",
+        "shapes": "022000",
+        "hint": "4 bars of Em with the hook once more, then hold the last Em and let it die."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Verse ×2",
+      "Chorus",
+      "Turnaround",
+      "Verse ×2",
+      "Chorus",
+      "Turnaround",
+      "Verse ×2",
+      "Chorus ×2",
+      "Outro"
     ]
   }
 }

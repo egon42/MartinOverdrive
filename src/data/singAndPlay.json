@@ -1,0 +1,28 @@
+{
+  "41-turn-the-page": {
+    "voice": "E minor, no capo, same as the record. It sits low and stays within about an octave, so it suits most voices as written. Too low: capo 2 or 3 and keep the same shapes. Too high: there is no room to go down in open chords, so sing it softer instead of lower.",
+    "strum": "1 . 2 & . & 4 &\nD   D U   U D U      verses: quiet, mostly the low strings\nD   D   D   D        while learning: one down strum per beat",
+    "steps": [
+      "Chords alone with the click at 78. Loop one verse half (Em, D, A, Em, two bars each) with one down strum per beat until your hand changes chords without you watching it.",
+      "Same loop, speak the words in rhythm with no melody. Each line starts with its chord, and the fourth chord has no words at all.",
+      "Hum the tune over the loop. This is where it usually falls apart: when it does, go back to one strum per beat, not to a slower tempo.",
+      "Sing it over one strum per beat. Only when a whole verse and chorus survive, bring in the fuller strum, on the empty Em bars first and under the words last.",
+      "Chorus on its own: six easy bars, then the quick C to D in bar 7. Drill bars 6 to 8 (A, C and D, Em) until the change does not pull your voice off its note.",
+      "Add the picked sax hook for the intro, turnarounds and outro last. It is decoration. The song works with a plain Em in those bars.",
+      "Run the whole form against the recording, then without it. Quiet verses, wider chorus strum, and the last chorus twice."
+    ]
+  },
+  "37-rusty-cage": {
+    "voice": "A for the fast half and E for the slow half, standard tuning, no capo. Cash sings it very low. If the bottom notes are not there, capo 2 or 3: the riff uses open strings, so the capo keeps it intact. Or sing the fast half an octave up and come down for the slow half.",
+    "strum": "fast half, one bar: A5 A5 A5 then the low string walk (open E, 3rd fret G), twice\nunder the words:    A5 in straight palm muted eighths, all down strokes\nslow half:          open E5, full arm down strokes, no muting",
+    "steps": [
+      "The riff cell alone with the click, at 80 and then at 112, until you can talk over it. If you cannot hold a conversation while playing it, you cannot sing over it yet.",
+      "Speak the words in rhythm over the riff. Cash is close to speaking anyway, so this is most of the song.",
+      "Thin out the guitar under the words: drop the low string walk while you are singing and play plain A5 eighths. Put the walk back in the gap after each line. That one trick is what makes this playable alone.",
+      "The chorus cell: A5, A5, G, A5. Change to the G on its bar no matter where your voice is.",
+      "Practise the turn by itself. Finish the second chorus, drop to E5, ease back to about 97 and get louder, not quieter. On one acoustic the gear change is all in your right hand: stop muting and open the strum.",
+      "Slow verse is 12 bars, longer than the fast ones. Count four lines, then the slow chorus with D doing the job the G did.",
+      "Whole song against the record, then alone with the click set to 112 and switched off at the turn."
+    ]
+  }
+}

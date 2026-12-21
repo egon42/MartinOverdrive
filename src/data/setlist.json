@@ -3,7 +3,7 @@
     "sourceFile": "martin_overdrive_setlist_prep.xlsx",
     "sourceSheet": "Set List Prep",
     "importedAt": "2026-06-29T15:18:45.170Z",
-    "songCount": 40
+    "songCount": 41
   },
   "songs": [
     {
@@ -1444,6 +1444,42 @@
         "Rehearsal Question": "Campfire extra: are you singing Ren's part, Chinchilla's part or both, and does the guitar go silent for the eight bar break the way the record does?"
       },
       "recordingNote": "Ren and Chinchilla, Chalk Outlines, released 15 December 2021 as a standalone single. It is not on Sick Boi, and the 2023 date some sources attach to it belongs to that album rather than to this track. Chart the studio single: 3:53, standard tuning, no capo, E major with the picked loop parked on its relative C sharp minor. A live outdoor duet video of the same song went up about ten days later on 25 December 2021 and runs near 4:28, so it is roughly half a minute longer and a good deal looser. The one available live transcription still centres on C sharp minor and E with no capo, so the key looks the same on both, but the length and the phrasing are not, and this chart follows the single. The seafront location usually given for that video, Brighton, could not be confirmed from any source, so do not repeat it as fact. Songsterr 620375 track 0 is the working source: a human transcription with aiGenerated false, one guitar, standard tuning, 71 written bars, and a single voice in every measure so nothing is hidden from this repo importer. Read it knowing that the strummed blocks are written in half time at 60 and 61 while the picked second verse is written at 122; the real grid is 122 all the way through, and a written bar in the half time blocks is two real bars. Arithmetic check: 118 real bars at 122 is 3:52 against the 3:53 release, so the cycle counts on the cheat card are solid rather than approximate, which is not true of the other Ren entries. One disagreement worth knowing: Ultimate Guitar 3990955 lists an F sharp minor to G sharp minor bridge in the last third. The guitar transcription has nothing of the kind there, only A, E, B and C sharp minor, so follow the tab.",
+      "pentatonicBoxStandard": ""
+    },
+    {
+      "id": "41-turn-the-page",
+      "order": 41,
+      "title": "Turn the Page",
+      "artist": "Bob Seger",
+      "difficulty": 2,
+      "tuning": "Standard",
+      "role": "Solo acoustic: open chord strum under your own vocal, sax hook picked on guitar",
+      "practiceStyle": "Mostly chords/riffs/arrangement",
+      "backingTrackUrl": "https://www.youtube.com/results?search_query=Turn+the+Page+Bob+Seger+guitar+backing+track",
+      "songsterrUrl": "https://www.songsterr.com/a/wsa/bob-seger-turn-the-page-tab-s23723t1",
+      "linkQuality": "Songsterr song 23723 is a human transcription (aiGenerated false) and track 1 is the nylon acoustic rhythm part, tempo 78, no capo. Its chords and bar counts match the top rated Ultimate Guitar chart (2166139, E minor), and this chart follows both. Songsterr refused the automated tab import on 2026-12-21, so the in-app Tabs sheet is hand written. Skip Songsterr songs 4552927, 8227243 and 8493890, which are AI generated.",
+      "scaleHint": "E minor all the way, and every chord is inside it except the A major, which borrows a C sharp from E Dorian. E minor pentatonic in open position (frets 0 to 3) or box 1 at the 12th covers the whole song and never touches that note, so nothing clashes. The sax hook leans on F sharp, the 9th of E minor, which is why it sounds lonely: land on F sharp or B instead of E when you want that colour. Over the chorus D and C, aim at D and E.",
+      "pentatonicBox": "E minor box 1 at 12th: 12-15 / 12-14 / 12-14 / 12-14 / 12-15 / 12-15",
+      "mustKnow": "Four open chords and a slow 78. A verse half is 8 bars, two bars each of Em, D, A and Em: one sung line per chord, then two bars of Em to breathe. A full verse is two halves. The chorus is 8 bars, one bar each of D, Em, D, Em, D, A, then C and D sharing a bar, then Em. Three verses, a 3 bar Em turnaround after the first two choruses, and the last chorus goes round twice with the C and D stretched to a full bar each. 95 bars at 78 is about 4:52.",
+      "fallback": "One down strum per beat and nothing else. The song survives on a bare pulse because the vocal does the work. Skip the picked sax hook and just hold Em for the intro, turnarounds and outro, or hum the hook over it. If the quick C to D in the chorus trips you while singing, hold D for the whole bar.",
+      "firstCue": "",
+      "rehearsalNotes": "Acoustic setlist extra. Skip for shows unless called. Solo piece: strum it and sing it. Keep it slow and leave the gaps empty. Verses stay quiet and the choruses lift by strumming wider, not faster.",
+      "source": {
+        "Track": "Turn the Page",
+        "Artist": "Bob Seger",
+        "Difficulty": "2",
+        "Tuning": "Standard",
+        "Role": "Solo acoustic: open chord strum under your own vocal, sax hook picked on guitar",
+        "Practice Bucket": "Mostly chords/riffs/arrangement",
+        "Backing Track URL": "https://www.youtube.com/results?search_query=Turn+the+Page+Bob+Seger+guitar+backing+track",
+        "Link Quality": "Songsterr song 23723 is a human transcription (aiGenerated false) and track 1 is the nylon acoustic rhythm part, tempo 78, no capo. Its chords and bar counts match the top rated Ultimate Guitar chart (2166139, E minor), and this chart follows both. Songsterr refused the automated tab import on 2026-12-21, so the in-app Tabs sheet is hand written. Skip Songsterr songs 4552927, 8227243 and 8493890, which are AI generated.",
+        "Scale Hint": "E minor all the way, and every chord is inside it except the A major, which borrows a C sharp from E Dorian. E minor pentatonic in open position (frets 0 to 3) or box 1 at the 12th covers the whole song and never touches that note, so nothing clashes. The sax hook leans on F sharp, the 9th of E minor, which is why it sounds lonely: land on F sharp or B instead of E when you want that colour. Over the chorus D and C, aim at D and E.",
+        "Pentatonic Box": "E minor box 1 at 12th: 12-15 / 12-14 / 12-14 / 12-14 / 12-15 / 12-15",
+        "Must Know": "Four open chords and a slow 78. A verse half is 8 bars, two bars each of Em, D, A and Em: one sung line per chord, then two bars of Em to breathe. A full verse is two halves. The chorus is 8 bars, one bar each of D, Em, D, Em, D, A, then C and D sharing a bar, then Em. Three verses, a 3 bar Em turnaround after the first two choruses, and the last chorus goes round twice with the C and D stretched to a full bar each. 95 bars at 78 is about 4:52.",
+        "Fallback": "One down strum per beat and nothing else. The song survives on a bare pulse because the vocal does the work. Skip the picked sax hook and just hold Em for the intro, turnarounds and outro, or hum the hook over it. If the quick C to D in the chorus trips you while singing, hold D for the whole bar.",
+        "Rehearsal Question": "Acoustic extra: do you pick the sax hook, hum it or leave the space empty, and does the last chorus really want its repeat when you are alone?"
+      },
+      "recordingNote": "Two well known recordings: the 1973 studio cut on Back in '72 (5:11) and the 1976 Live Bullet cut (5:06), which is the one radio plays. Both are E minor in standard tuning with no capo and sit around 75 to 79 bpm, and no source found separates their forms, so this chart serves either. Not verified by ear: how each one ends, and whether the live intro runs 8 bars instead of 4. Bar counts follow Songsterr 23723, which comes out 14 to 19 seconds short of the two runtimes, so trust your ears on the intro and the tail.",
       "pentatonicBoxStandard": ""
     }
   ],

@@ -9553,5 +9553,75 @@
         "Solo ×4"
       ]
     }
+  ],
+  "37-rusty-cage": [
+    {
+      "label": "Aug 3 campfire draft",
+      "sections": [
+        {
+          "section": "Intro riff",
+          "chords": "(A5) ×8",
+          "shapes": "-022--",
+          "remind": "Amp 6Amber",
+          "hint": "8 bars at about 112. Hold A5 and let the low E string walk open to the 3rd fret G and back.",
+          "tab": "The riff cell, one bar (Songsterr s39852t0)\nG|2-2-2-----2-2-2-----|\nD|2-2-2-----2-2-2-----|\nA|0-0-0-----0-0-0-----|\nE|------0-3-------0-3-|"
+        },
+        {
+          "section": "Verse",
+          "chords": "(A5) ×8",
+          "shapes": "-022--",
+          "hint": "Same cell for 8 bars, nothing changes under the vocal. The only job is keeping the walk even."
+        },
+        {
+          "section": "Chorus",
+          "chords": "(A5) ×2 G A5",
+          "shapes": "-022-- 320033 -022--",
+          "hint": "4 bar cell, twice each time round. The G is the only change in the fast half."
+        },
+        {
+          "section": "Electric turn",
+          "chords": "(E5) ×4",
+          "shapes": "022---",
+          "remind": "Amp → 7Amber",
+          "hint": "About 1:26 it drops a fourth to E5 and eases back to 97. Same walk, now under the E5."
+        },
+        {
+          "section": "Slow verse",
+          "chords": "(E5) ×12",
+          "shapes": "022---",
+          "hint": "12 bars, four lyric lines, so it runs long. Heavier and a touch behind. Dig in, do not go quiet."
+        },
+        {
+          "section": "Slow chorus",
+          "chords": "(E5) ×2 D E5",
+          "shapes": "022--- --0232 022---",
+          "hint": "Same 4 bar cell moved down a fourth, twice. D does exactly what the G did."
+        },
+        {
+          "section": "Coda",
+          "chords": "(E5) ×6 D E5",
+          "shapes": "022--- --0232 022---",
+          "hint": "8 bars, the loud finish. Ride the E5 and save the D for the last line."
+        },
+        {
+          "section": "Ending",
+          "chords": "G Em",
+          "shapes": "320033 022000",
+          "hint": "Big G into a held Em. Solo, just hold the last E5. Natural end, no fade."
+        }
+      ],
+      "form": [
+        "Intro riff",
+        "Verse",
+        "Chorus ×2",
+        "Verse",
+        "Chorus ×2",
+        "Electric turn",
+        "Slow verse",
+        "Slow chorus ×2",
+        "Coda",
+        "Ending"
+      ]
+    }
   ]
 }

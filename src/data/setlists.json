@@ -40,6 +40,15 @@
         "26-voodoo-child-slight-return",
         "32-free-bird"
       ]
+    },
+    {
+      "id": "acoustic",
+      "name": "Acoustic",
+      "description": "One acoustic guitar and your own voice.",
+      "songIds": [
+        "41-turn-the-page",
+        "37-rusty-cage"
+      ]
     }
   ]
 }

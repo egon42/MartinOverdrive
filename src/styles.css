@@ -739,3 +739,7 @@ html[data-row-stripe] .cheat-progression .cheat-prog-row:nth-child(odd){padding:
 .live-actions{display:flex;gap:10px;flex-wrap:wrap}
 .live-divider{border-top:1px solid var(--line)}
 @media(max-width:480px){.show-live{font-size:.58rem;padding:.5rem .55rem;letter-spacing:.04em}}
+
+/* Sing and play lesson panel (song page) */
+.lesson-strum{margin:0;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.85rem;line-height:1.35;white-space:pre;overflow-x:auto}
+.lesson-steps{margin:0;padding-left:1.3em}.lesson-steps li{margin-bottom:.55em}

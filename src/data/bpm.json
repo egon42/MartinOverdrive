@@ -164,5 +164,10 @@
     "bpm": 122,
     "note": "Unlike the other Ren songs on this list, this one actually takes a click. 122 is the real grid and it holds the whole way through with no rubato. Tempo detection sites converge on 121 to 122 for the single. Read the Songsterr transcription (620375 track 0) knowing it writes the strummed chorus blocks in half time at 60 and 61 and the picked second verse at 122, so a written bar in those blocks is two bars of the click. One outlier source reads the song near 108, but it also lists chords that are not in the key, so ignore it. Meter is 4/4 straight all the way, so nothing is seeded for time signature or feel.",
     "confidence": "high"
+  },
+  "41-turn-the-page": {
+    "bpm": 78,
+    "note": "Songsterr 23723 marks 78 and audio analysis of both the 1973 studio and 1976 Live Bullet cuts lands between about 75 and 79. 95 bars at 78 is about 4:52 against 5:11 and 5:06, so the records carry a longer tail or intro than the chart. Slow straight eighths.",
+    "confidence": "medium"
   }
 }

@@ -142,6 +142,7 @@ control and is not stored.
 | 38 | Hi Ren | **1** | Campfire extra; most neutral clean on the amp for the nylon-style fingerpicking, one slot the whole way, dynamics from the hand |
 | 39 | The Tale of Jenny & Screech | **1 → 5** | Campfire extra; 1Amber big clean for Jenny's picked A minor half, four clicks up to 5Amber at the turn into Screech's E minor half so the strummed end leans |
 | 40 | Chalk Outlines | **1 ↔ 2** | Campfire extra; 1Amber big clean for the picked verses, 2Amber chorus clean for the strummed choruses, back and forth. Same Twin both sides |
+| 41 | Turn the Page | **1** | Acoustic extra; no amp needed. Plugged in, 1Amber big clean and a light touch |
 
 Turning the PRESET knob steps one preset at a time (…8 → 9 crosses AMBER→GREEN,
 16 → 17 crosses GREEN→RED), so every ↔ pair above is a single click. Fender's

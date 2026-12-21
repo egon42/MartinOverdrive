@@ -13,6 +13,11 @@ import { setOrdered } from './setlist'
 import { activeWalkSongs, premadeSetlistById, useActiveSetlist } from './setlists'
 import { shapesTabClass, useSettings } from './settings'
 import { statuses, type PracticeEntry, type Song } from './types'
+import lessonData from './data/singAndPlay.json'
+
+// Hand-written solo sing-and-play lessons (key for the voice, a strum, an ordered learning
+// ladder). Optional per song; static text only, nothing is tracked.
+const lessons = lessonData as Record<string, { voice: string, strum: string, steps: string[] }>
 
 const styles = [...new Set(songs.map((song) => song.practiceStyle))]
 const tunings = ['Standard', 'Drop D']
@@ -163,6 +168,7 @@ export function SongDetail() {
   useLayoutEffect(() => { window.scrollTo(0, 0) }, [id])
   if (!song) return <PageTitle eyebrow="Not found" title="That song isn’t in this set" copy="Return to the full song list and try another." />
   const transpose = transposeFor(song.id)
+  const lesson = lessons[song.id]
   // Keyed like show mode's ShowSongBoundary: prev/next now reuses this mounted route, and
   // per-song child state (fretboard variant toggle, chip popovers) must reset per song.
   return <div className="song-detail" key={song.id}><div className="song-detail-top"><Link className="back" to="/practice">← Back to practice</Link><div className="song-nav">
@@ -171,7 +177,7 @@ export function SongDetail() {
       <button type="button" className="show-nav-btn" disabled={index === songs.length - 1} onClick={() => goTo(index + 1)} aria-label="Next song">›</button>
       <Difficulty value={song.difficulty}/>
     </div></div>
-    {picker && <SongPicker list={songs} currentId={song.id} onPick={(_, i) => goTo(i)} onClose={() => setPicker(false)}/>}<section className="song-title"><div><h1>{song.title}</h1><p>{song.artist}</p></div><Link className="button secondary song-show-link" to={`/show/${song.id}`}>Stage view ↗</Link></section><PracticeLauncher song={song}/><SongLinks song={song} showBackingTrack={false}/><section className="detail-grid"><div className="panel"><h2>Song info</h2><dl><AmpPresetField songId={song.id}/><Field label="Band tuning" value={song.tuning}/>{transpose && <Field label="Transpose recording" value={transposeHint(transpose)}/>}{song.recordingNote && <Field label="Tab / recording note" value={song.recordingNote}/>}<Field label="Role" value={song.role}/><Field label="Practice style" value={song.practiceStyle}/><Field label="Link quality" value={song.linkQuality}/></dl></div><div className="panel"><h2>Fretboard</h2><FretboardPanel song={song}/><dl><Field label="Scale hint" value={song.scaleHint}/></dl></div><div className="panel wide"><h2>Performance plan</h2><dl><Field label="Must-know part" value={song.mustKnow}/><Field label="Fallback part" value={song.fallback}/>{song.rehearsalNotes && <Field label="Ask the band" value={song.rehearsalNotes}/>}</dl></div></section><SheetPanel song={song} view={sheetView} onViewChange={setSheetView}/><PracticeControls song={song}/></div>
+    {picker && <SongPicker list={songs} currentId={song.id} onPick={(_, i) => goTo(i)} onClose={() => setPicker(false)}/>}<section className="song-title"><div><h1>{song.title}</h1><p>{song.artist}</p></div><Link className="button secondary song-show-link" to={`/show/${song.id}`}>Stage view ↗</Link></section><PracticeLauncher song={song}/><SongLinks song={song} showBackingTrack={false}/><section className="detail-grid"><div className="panel"><h2>Song info</h2><dl><AmpPresetField songId={song.id}/><Field label="Band tuning" value={song.tuning}/>{transpose && <Field label="Transpose recording" value={transposeHint(transpose)}/>}{song.recordingNote && <Field label="Tab / recording note" value={song.recordingNote}/>}<Field label="Role" value={song.role}/><Field label="Practice style" value={song.practiceStyle}/><Field label="Link quality" value={song.linkQuality}/></dl></div><div className="panel"><h2>Fretboard</h2><FretboardPanel song={song}/><dl><Field label="Scale hint" value={song.scaleHint}/></dl></div><div className="panel wide"><h2>Performance plan</h2><dl><Field label="Must-know part" value={song.mustKnow}/><Field label="Fallback part" value={song.fallback}/>{song.rehearsalNotes && <Field label="Ask the band" value={song.rehearsalNotes}/>}</dl></div>{lesson && <div className="panel wide"><h2>Sing and play</h2><dl><Field label="Key and voice" value={lesson.voice}/><div className="field"><dt>Strum</dt><dd><pre className="lesson-strum">{lesson.strum}</pre></dd></div><div className="field"><dt>Learn it in this order</dt><dd><ol className="lesson-steps">{lesson.steps.map((step) => <li key={step}>{step}</li>)}</ol></dd></div></dl></div>}</section><SheetPanel song={song} view={sheetView} onViewChange={setSheetView}/><PracticeControls song={song}/></div>
 }
 
 // Shrinks the sheet's font until it fits the container (height for compact chords,
