@@ -743,3 +743,22 @@ html[data-row-stripe] .cheat-progression .cheat-prog-row:nth-child(odd){padding:
 /* Sing and play lesson panel (song page) */
 .lesson-strum{margin:0;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.85rem;line-height:1.35;white-space:pre;overflow-x:auto}
 .lesson-steps{margin:0;padding-left:1.3em}.lesson-steps li{margin-bottom:.55em}
+
+/* Tuner page */
+.tuner-panel{max-width:560px;margin:0 auto;text-align:center;--tuner:var(--muted)}
+.tuner-panel.in-tune{--tuner:var(--acid)}
+.tuner-panel.flat,.tuner-panel.sharp{--tuner:var(--orange)}
+.tuner-note{font-size:clamp(5rem,26vw,9rem);font-weight:800;line-height:1;color:var(--tuner);font-variant-numeric:tabular-nums}
+.tuner-note sub{font-size:.3em;vertical-align:baseline;color:var(--muted);margin-left:.1em}
+.tuner-meter{position:relative;height:44px;margin:18px 0 12px;border:1px solid var(--line);border-radius:10px;background:var(--input)}
+.tuner-zone{position:absolute;top:0;bottom:0;left:45%;width:10%;background:color-mix(in srgb,var(--acid) 22%,transparent)}
+.tuner-needle{position:absolute;top:-5px;bottom:-5px;width:4px;margin-left:-2px;border-radius:2px;background:var(--tuner);transition:left .09s linear}
+.tuner-hint{font-size:1.15rem;font-weight:700;margin:0;color:var(--tuner)}
+.tuner-detail{color:var(--muted);font-size:.85rem;margin:4px 0 18px;font-variant-numeric:tabular-nums}
+.tuner-strings{display:flex;justify-content:center;gap:6px;margin-bottom:22px}
+.tuner-strings span{position:relative;flex:1 1 0;max-width:40px;aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--line);border-radius:999px;font-weight:700;color:var(--muted)}
+.tuner-strings span.on{border-color:var(--tuner);color:var(--tuner)}
+.tuner-strings small{position:absolute;top:calc(100% + 3px);left:50%;transform:translateX(-50%);font-size:.55rem;font-weight:600;white-space:nowrap;color:var(--muted)}
+.tuner-actions{justify-content:center;margin-top:8px}
+.tuner-actions select{max-width:100%}
+.tuner-error{color:var(--orange);margin:16px 0 0}
