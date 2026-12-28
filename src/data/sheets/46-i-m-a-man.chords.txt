@@ -1,0 +1,79 @@
+Standard (EADGBE)
+Key: E, no capo, same as the record
+
+(form sheet: section cues only, not a full lyric sheet. One chord per bar, except that F#5 and F5 share a bar in the chorus.)
+
+(one chord and one move. The verse is 8 bars of an E7 vamp. The chorus is 8 bars: G5 for a bar, F#5 and F5 for 2 beats each, 2 bars of the vamp, then all of that again. 94 bars at 128 lands at 2:56, which is the single. Alone, cut the intro to 4 bars and the outro to 8.)
+
+[Intro - 17 bars on the record, bass alone for the first 3]
+E7 E7 E7 E7
+
+E7 E7 E7 E7
+
+E7 E7 E7 E7
+
+E7 E7 E7 E7
+
+E7
+
+[Chorus, no vocal - 8 bars; F#5 and F5 share a bar]
+the organ plays the slide down before anyone sings
+
+G5 F#5 F5 E7 E7
+
+G5 F#5 F5 E7 E7
+
+[Verse 1 - 8 bars]
+V1: the messy pad verse
+
+E7 E7 E7 E7
+
+E7 E7 E7 E7
+
+[Chorus - 8 bars]
+the I'm a Man hook. One line per slide down, 2 bars of vamp after each.
+
+G5 F#5 F5 E7 E7
+
+G5 F#5 F5 E7 E7
+
+[Verse 2 - 8 bars]
+V2: second verse, same vamp
+
+E7 E7 E7 E7
+
+E7 E7 E7 E7
+
+[Chorus - 8 bars]
+G5 F#5 F5 E7 E7
+
+G5 F#5 F5 E7 E7
+
+[Verse 3 - 8 bars]
+V3: third verse, same vamp
+
+E7 E7 E7 E7
+
+E7 E7 E7 E7
+
+[Chorus - 8 bars]
+G5 F#5 F5 E7 E7
+
+G5 F#5 F5 E7 E7
+
+[Outro - 21 bars: 18 of the vamp, then the slide down once more]
+the hook traded back and forth over the vamp
+
+E7 E7 E7 E7
+
+E7 E7 E7 E7
+
+E7 E7 E7 E7
+
+E7 E7 E7 E7
+
+E7 E7
+
+G5 F#5 F5 E7
+
+(end on the last E7 and stop. Ending follows the Songsterr chart and was not checked by ear: some pressings may fade instead.)

@@ -1,0 +1,92 @@
+Standard (EADGBE)
+Key: G, no capo, same key as the record
+
+(form sheet: section cues only, not a full lyric sheet. One chord per bar, except bar 7, where D7 and C get 2 beats each, and bar 8, where G and D7 get 2 beats each.)
+
+(one 8 bar cell runs the whole song, verses and choruses alike: G, G, A7, A7, B7, C, then the split bars. Seven verse passes and five choruses. 108 bars at 148 is about 2:55. The single runs 3:02, so the record holds its ending longer.)
+
+[Intro - 8 bars, piano boogie on the record]
+G G G G
+
+G G G D7
+
+[Verse 1 - first pass - 8 bars]
+V1: the south side and the man to watch out for
+
+G G A7 A7
+
+B7 C D7 C G D7
+
+[Verse 1 - second pass - 8 bars]
+his size and what people call him
+
+G G A7 A7
+
+B7 C D7 C G D7
+
+[Chorus - 8 bars]
+the bad, bad Leroy Brown hook
+
+G G A7 A7
+
+B7 C D7 C G D7
+
+[Verse 2 - first pass - 8 bars]
+V2: the gambler, his clothes and his rings
+
+G G A7 A7
+
+B7 C D7 C G D7
+
+[Verse 2 - second pass - 8 bars]
+the two cars, the gun and the razor
+
+G G A7 A7
+
+B7 C D7 C G D7
+
+[Chorus - 8 bars]
+G G A7 A7
+
+B7 C D7 C G D7
+
+[Verse 3 - first pass - 8 bars]
+V3: Friday night dice and the girl at the bar
+
+G G A7 A7
+
+B7 C D7 C G D7
+
+[Verse 3 - second pass - 8 bars]
+he makes eyes at a jealous man's wife
+
+G G A7 A7
+
+B7 C D7 C G D7
+
+[Chorus - 8 bars]
+G G A7 A7
+
+B7 C D7 C G D7
+
+[Verse 4 - one pass only - 8 bars]
+V4: the fight and what was left of him
+
+G G A7 A7
+
+B7 C D7 C G D7
+
+[Chorus - 8 bars]
+G G A7 A7
+
+B7 C D7 C G D7
+
+[Chorus again - 8 bars, end on G with no D7]
+G G A7 A7
+
+B7 C D7 C G
+
+[Tag - 4 bars, the last line of the chorus once more]
+B7 C D7 C G
+
+(D7 and C share a bar again, then hold the G for a full bar and stop. Ending not checked by ear.)

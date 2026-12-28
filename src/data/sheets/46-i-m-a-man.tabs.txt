@@ -1,0 +1,86 @@
+I'm a Man — The Spencer Davis Group (1967 single)
+Track: hand written solo acoustic adaptation, E, no capo
+Tuning (high to low): E B G D A E, 4/4, straight sixteenth groove, about 128 bpm
+Legend: x muted strum, . rest
+
+Why hand written: the record is Hammond organ, bass and a wall of percussion. The
+guitar only chops one chord. So this is an adaptation: that chop moved to an open E7
+and the organ's slide down played as power chords. Rhythm and bar counts are
+simplified from Songsterr 787055 (a human transcription, rhythm guitar on track 0).
+Full section order lives on the Chords tab and the cheat card.
+
+
+THE SHAPES
+      E7    E7#9  G5    F#5   F5
+e|----0----------------------------|
+B|----0-----8----------------------|
+G|----1-----7----------------------|
+D|----0-----6-----5-----4-----3----|
+A|----2-----7-----5-----4-----3----|
+E|----0-----------3-----2-----1----|
+
+E7#9 is the chord on the record. Use it once the open E7 feels easy. The three
+power chords are one grip slid down a fret at a time.
+
+
+THE VAMP - one bar, and it is every verse
+Thumb the low E on beat 1 and mute it with your palm. Chop the chord on the and of
+2 and the and of 3. Leave beat 4 empty. The gaps are the groove.
+
+      1  &  2  &  3  &  4  &
+e|-------------0-----0--------|
+B|-------------0-----0--------|
+G|-------------1-----1--------|
+D|-------------0-----0--------|
+A|-------------2-----2--------|
+E|----0-----------------------|
+      E7
+
+
+VAMP WITH A TAIL - fills the hole when nobody else is playing
+Same bar, with two muted strums on beat 4.
+
+      1  &  2  &  3  &  4  &
+e|-------------0-----0--x--x--|
+B|-------------0-----0--x--x--|
+G|-------------1-----1--x--x--|
+D|-------------0-----0--x--x--|
+A|-------------2-----2--x--x--|
+E|----0-----------------------|
+      E7
+
+
+LEARNING VERSION - bass and two strums
+Use this while the singing is still new.
+
+      1     2     3     4
+e|----------0-----------0-----|
+B|----------0-----------0-----|
+G|----------1-----------1-----|
+D|----------0-----------0-----|
+A|----------2-----------2-----|
+E|----0-----------0-----------|
+      E7
+
+
+CHORUS - the slide down, 4 bars
+G5 rings for a whole bar. F#5 and F5 ring for 2 beats each. Then 2 bars of vamp.
+One strum each and let them ring: the organ just holds here.
+
+      1     2     3     4           1     2     3     4
+D|----5-----------------------|-----4-----------3-----------|
+A|----5-----------------------|-----4-----------3-----------|
+E|----3-----------------------|-----2-----------1-----------|
+      G5                            F#5         F5
+
+      then THE VAMP for 2 bars on E7, and the whole 4 bars again.
+
+
+SECTION MAP
+Intro    17 bars of the vamp on the record (4 is plenty alone)
+Chorus   8 bars: G5, F#5 and F5, vamp x2, twice. Played once before verse 1.
+Verse    8 bars of the vamp
+Outro    18 bars of the vamp, then G5, F#5 and F5, E7 and stop
+
+Full form: Intro, Chorus with no vocal, V1, Chorus, V2, Chorus, V3, Chorus, Outro.
+94 bars at 128 bpm is about 2:56, which matches the single.

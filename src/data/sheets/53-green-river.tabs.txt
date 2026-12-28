@@ -1,0 +1,86 @@
+Green River — Creedence Clearwater Revival (1969 Fantasy single)
+Track: hand written solo acoustic arrangement, E
+Tuning (high→low): E B G D A E, 4/4, straight eighths, about 141 bpm
+Legend: D down strum · U up strum · / slide up into the note
+
+Why hand written: the record is two electric guitars with a lick full of slides and
+bends plus a solo, and Songsterr declined automated access, so nothing was imported.
+This is a one guitar arrangement built on the song's changes: an E7 chug, a 2 bar
+version of the lick cut down to open position, and the C to A turn. It is not a
+transcription. Full section order lives on the Chords tab and the cheat card.
+
+
+THE SHAPES
+      E7    C     A
+e|----0-----0-----0----|
+B|----0-----1-----2----|
+G|----1-----0-----2----|
+D|----0-----2-----2----|
+A|----2-----3-----0----|
+E|----0----------------|
+
+
+THE RIFF - 2 bars, intro, outro and the answer after each sung line
+Bar 1: open low E, then slide two fingers up one fret into G string 4 and B string 3
+and keep hitting that pair. Bar 2: walk down two notes per string and land on low E.
+
+      1  &  2  &  3  &  4  &    1  &  2  &  3  &  4  &
+e|----------------------------|-------------------------|
+B|---------/3--3--3--3--3-----|-------------------------|
+G|---------/4--4--4--4--4-----|-2--0--------------------|
+D|----------------------------|-------2--0--------------|
+A|----------------------------|-------------2--0--------|
+E|----0-----------------------|-------------------3--0--|
+
+Fingers: ring on the G string, middle on the B string. Bar 2 is only open strings and
+fret 2, until the fret 3 on the low E right at the end.
+
+
+VERSE STRUM - one bar of E7
+Bass note on 1, then down, up, (miss), up, down, up. The 3 is silent: keep the hand moving.
+
+      1  &  2  &  3  &  4  &
+e|----------0--0-----0--0--0--|
+B|----------0--0-----0--0--0--|
+G|----------1--1-----1--1--1--|
+D|----------0--0-----0--0--0--|
+A|----------------------------|
+E|----0-----------------------|
+      D     D  U     U  D  U
+      E7
+
+
+THE TURN - bars 11 to 14 of the verse, C then A, 2 bars each
+Same strum. One bar of each shown.
+
+      1  &  2  &  3  &  4  &    1  &  2  &  3  &  4  &
+e|----------0--0-----0--0--0--|-------0--0-----0--0--0--|
+B|----------1--1-----1--1--1--|-------2--2-----2--2--2--|
+G|----------0--0-----0--0--0--|-------2--2-----2--2--2--|
+D|----------2--2-----2--2--2--|-------2--2-----2--2--2--|
+A|----3-----------------------|-0-----------------------|
+E|----------------------------|-------------------------|
+      D     D  U     U  D  U    D     D  U     U  D  U
+      C                         A
+
+
+HOW A VERSE LAYS OUT - 16 bars
+bars  1-2   E7 strum, sing        bars  3-4   riff answers
+bars  5-6   E7 strum, sing        bars  7-8   riff answers
+bars  9-10  E7 strum, sing        bars 11-12  C, sing
+bars 13-14  A, sing               bars 15-16  riff closes it
+
+
+LEARNING VERSION
+Strum E7 through every riff bar. The song still works. Add the riff to the intro
+first, then to bars 15-16, and to the gaps between sung lines last.
+
+
+SECTION MAP
+Intro   8 bars, the riff 4 times (count is a best fit, not checked by ear)
+Verse   16 bars
+Break   16 bars, a verse with no words (solo on the record)
+Outro   8 bars of riff, the record fades
+
+Full form: Intro, V1, V2, Break, V3, Outro.
+80 bars at 141 bpm is about 2:16. The single runs 2:36 because the fade goes on longer.

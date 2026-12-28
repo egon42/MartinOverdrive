@@ -1,0 +1,94 @@
+Don't Let Me Be Misunderstood — The Animals (1965 single)
+Track: hand written solo acoustic arrangement, charted in A minor
+Tuning (high→low): E B G D A E, 4/4, straight eighths, about 112 bpm
+Legend: D down strum, U up strum, x muted strum, h hammer-on, . rest
+
+Why hand written: the record's signature line is an organ and guitar hook over a
+full band, and Songsterr declined automated access, so nothing there was checked.
+This is an arrangement for one guitar built on the song's changes, not a
+transcription. Chords follow the capo 2 Ultimate Guitar chart (1839696). Full
+section order lives on the Chords tab and the cheat card.
+
+Capo 2 if you want to play along with the record (puts these shapes in B minor).
+
+
+THE SHAPES
+      Am    G     F     E     C
+e|----0-----3-----1-----0-----0----|
+B|----1-----0-----1-----0-----1----|
+G|----2-----0-----2-----1-----0----|
+D|----2-----0-----3-----2-----2----|
+A|----0-----2-----3-----2-----3----|
+E|----------3-----1-----0----------|
+
+If the F barre drags, play the top four strings only: x-x-3-2-1-1.
+
+
+ORGAN HOOK ON GUITAR - intro and the riff breaks
+Two bars, all on the G and B strings inside the Am shape. Simplified, and a best
+fit for the rhythm. The open A under beat 1 keeps the chord alive.
+
+   bar 1             bar 2
+   1 & 2 & 3 & 4 &   1 & 2 & 3 & 4 &
+e|-----------------|-----------------|
+B|-----------------|-----------0-1-0-|
+G|-2---2-0-2---2-0-|-2---2-0-2-------|
+D|-----------------|-----------------|
+A|-0---------------|-0---------------|
+E|-----------------|-----------------|
+
+The last three notes hang on B and do not resolve. Go straight back to bar 1, or
+into the verse Am.
+
+
+VERSE - bass note then chord
+One bar of Am shown. Same strum for G, F and E, one bar each.
+Bass notes: Am open A string, G and F on the low E string (frets 3 and 1), E open low E.
+
+      1     2  &     &  4  &
+e|----------0--0-----0--0--0--|
+B|----------1--1-----1--1--1--|
+G|----------2--2-----2--2--2--|
+D|----------2--2-----2--2--2--|
+A|----0-----------------------|
+E|----------------------------|
+      D     D  U     U  D  U
+      Am
+
+
+E BAR ACCENT - optional hammer-on
+Fret the E with the first finger off, then hammer it down on beat 1.
+
+      1     2  &     &  4  &
+e|----------0--0-----0--0--0--|
+B|----------0--0-----0--0--0--|
+G|----0h1---1--1-----1--1--1--|
+D|----2-----2--2-----2--2--2--|
+A|----2-----2--2-----2--2--2--|
+E|----0-----------------------|
+      E
+
+
+CHORUS - bars 3 and 4, where the band drops out
+Strum C and Am for a bar each. Then one hit of F per bar and let the voice carry
+the title line. Land on Am as the hook starts.
+
+      1     2     3     4       1     2     3     4       1
+e|----1-----------------------|-1-----------------------|-0------|
+B|----1-----------------------|-1-----------------------|-1------|
+G|----2-----------------------|-2-----------------------|-2------|
+D|----3-----------------------|-3-----------------------|-2------|
+A|----3-----------------------|-3-----------------------|-0------|
+E|----1-----------------------|-1-----------------------|--------|
+      F (let ring)              F (let ring)              Am
+
+
+BRIDGE - two chords per bar
+One bar of Am first, then F and G swap every 2 beats. Down strums only is enough.
+
+      1  &  2  &  3  &  4  &
+      D     D  U  D     D  U
+      F           G
+
+The last bar is C for 2 beats, then E for 2 beats. Hold the E and breathe before
+the verse.

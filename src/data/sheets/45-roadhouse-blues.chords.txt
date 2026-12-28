@@ -1,0 +1,97 @@
+Standard (EADGBE)
+Key: E, no capo, same as the record
+
+(form sheet: section cues only, not a full lyric sheet. One chord per bar unless the header says otherwise.)
+
+(a shuffle at 120. Every verse is 12 bars of the E riff with no change: the bass never leaves E. The only other chords are in the 8 bar chorus: 6 bars of A, then B7 and a C7 to B7 stop. 122 bars at 120 is 4:04, which is the Morrison Hotel cut exactly. Alone, cut the intro to 4 bars and the solo to 8 or skip it.)
+
+[Intro - 12 bars, the E riff; guitar alone for the first 4 on the record]
+E E E E
+
+E E E E
+
+E E E E
+
+[Verse 1 - 12 bars, all E]
+V1: the driving verse. Two lines over 8 bars, then the roadhouse invitation over the last 4.
+
+E E E E
+
+E E E E
+
+E E E E
+
+[Break - 4 bars]
+E E E E
+
+[Verse 2 - 12 bars, all E]
+V2: the bungalows out back
+
+E E E E
+
+E E E E
+
+E E E E
+
+[Chorus - 8 bars; C7 and B7 share bar 8, then stop]
+the let it roll hook
+
+A A A A
+
+A A B7 C7 B7
+
+[Solo - 18 bars on the record, all E]
+keep the riff going, or play 8 bars and move on
+
+E E E E
+
+E E E E
+
+E E E E
+
+E E E E
+
+E E
+
+[Verse 3 - 12 bars, all E]
+V3: the roll and thrill verse, scat over the back half
+
+E E E E
+
+E E E E
+
+E E E E
+
+[Break - 4 bars]
+E E E E
+
+[Verse 4 - 12 bars, all E]
+V4: the pale lady verse, half spoken
+
+E E E E
+
+E E E E
+
+E E E E
+
+[Break - 4 bars]
+E E E E
+
+[Verse 5 - 12 bars, all E]
+V5: the morning beer verse. Same shape as verse 1.
+
+E E E E
+
+E E E E
+
+E E E E
+
+[Last Chorus - 8 bars; B7 for 2 bars with a climb out]
+A A A A
+
+A A B7 B7
+
+[Outro - 4 bars]
+E E E E
+
+(on the record the last 2 beats of the B7 climb C7, C#7, D7, D#7 into E. Skip the climb if it trips you: hold B7 and land on E. One last lick, hold the E and stop.)

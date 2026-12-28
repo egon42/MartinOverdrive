@@ -24,5 +24,212 @@
       "Slow verse is 12 bars, longer than the fast ones. Count four lines, then the slow chorus with D doing the job the G did.",
       "Whole song against the record, then alone with the click set to 112 and switched off at the turn."
     ]
+  },
+  "42-one-piece-at-a-time": {
+    "voice": "Charted in E, a half step under the record. The verses are talked, so range hardly matters: speak them low and dry. Only the chorus is sung and it is a narrow, low tune. If the chorus sits too low to carry, capo 1 or 2 and keep the same shapes. Capo 1 is the record.",
+    "strum": "1  &  2  &  3  &  4  &\nB  x  B  x  B  x  B  x      B = bass note, x = short strum on the top strings\nB     x     B     x         while learning: bass, strum, bass, strum",
+    "steps": [
+      "Boom-chick alone with the click at 80. Loop the cell (E, A, B7, E, one bar each) until the alternating bass runs without you watching your picking hand. Then bring it up to 103.",
+      "Read the first verse out loud with no guitar, tapping your foot. Each half verse is three lines: short, short, long.",
+      "Put them together with the learning strum. Line 1 starts with the E bar, line 2 with the A bar, and the long third line starts on B7 and finishes on E.",
+      "When the words drift ahead of the chords, do not chase them. Keep the hand going and wait for the next E to start the next line. The guitar never stops for the story.",
+      "Add the sung chorus. Same chords, but hold the notes instead of talking, and strum wider.",
+      "Learn the verses two at a time. There are eight, and the order is the story, so the cue lines on the Lyrics tab are your map.",
+      "Last, add the bass walks in the gaps between lines, and decide whether you keep the spoken CB ending or stop after the second chorus."
+    ]
+  },
+  "43-la-grange-boom-boom": {
+    "voice": "A for both, no capo. La Grange is nearly spoken, low and close to the mic, so it suits a low gravel voice as is. Boom Boom in A sits a little above where Hooker growls it in F. If the Boom Boom verses feel high, sing them an octave down or talk them.",
+    "strum": "1  &  2  &  3  &  4  &\nD     D  U  D     D  U     shuffle, lean on 2 and 4\nriff bar into a stab on 1, then sing     Boom Boom stop verses",
+    "steps": [
+      "La Grange bar alone with the click on shuffle at 120: A5, A5, C, D. Loop it until the right hand runs itself, then bring it up toward 160.",
+      "Mumble the La Grange words over the loop without melody. The vocal is nearly speech, so place it between the riff hits, not on them.",
+      "Boom Boom riff on A alone: six notes up, one stab, stop. Then the same shape on D and on E.",
+      "Boom Boom 12 bars with stops, counting the empty bars out loud before you try to sing in them.",
+      "The switch on its own: two La Grange bars, then the climb, then four bars of Boom Boom. Loop just that until the tempo does not jump.",
+      "Whole medley slow, then at tempo. Quiet start, loud second half of La Grange, and keep the energy up through the switch."
+    ]
+  },
+  "44-personal-jesus": {
+    "voice": "E minor, no capo, the same key as the Cash record, so it already sits where a low gravelly baritone lives. Half spoken is right for this one. Too low: capo 2 and keep the same shapes. There is no room to go lower in open position, so if it feels high, speak the lines more and sing them less.",
+    "strum": "1 & 2 & 3 & 4 &\nE   G-E   B   G-E    the riff: low strings, G pulled off to open E\nD   D   D   D        while learning: Em down strums on the beat",
+    "steps": [
+      "Riff alone with the click at 100, then 124. Two bars, looped, until your hand runs it without you watching.",
+      "Speak the hook lines in rhythm over plain Em down strums. No melody and no riff yet. The words start after beat 1, so let the guitar land first.",
+      "Bring the riff back under the spoken hook. When it falls apart, keep the bass notes on the beat and drop the pull-offs, not the tempo.",
+      "Chorus turn on its own: bar 6 of riff, Am, G walking down, back to the riff. Loop those 4 bars until the Am arrives on time.",
+      "Verse on its own with plain strums: Em, Em, G, D, Am, then the quick Em to C. Sing it, then riff the last 2 bars.",
+      "Reach Out last: slide the E shape to fret 2 and fret 1, miss beat 1, stab. Say the hook between the stabs.",
+      "Run the whole form against the record, then without it. Quiet riff under the voice, loud stabs, slow last three chords."
+    ]
+  },
+  "45-roadhouse-blues": {
+    "voice": "E, no capo, the same key as the record. Morrison was a baritone and this sits in the middle of that range, so sing it where he did. Too low: capo 2 and keep the shapes. Too high: there is no lower open key for this riff, so talk the verses the way he half does and save the push for the chorus.",
+    "strum": "1 & 2 & 3 & 4 &      shuffle: long short, long short\nE E E E E E A-A#-B   the riff: six low E notes, quick walk on beat 4\nD U D U D U D U      fallback: E7 strum with the same lope",
+    "steps": [
+      "Riff alone with the click at 100, shuffled. Six low E notes and the walk on beat 4, looped until it swings without thought. Then 120.",
+      "Speak verse 1 in rhythm over the two string boogie, not the riff. The lines start off the beat, so keep the right hand going and let the words float.",
+      "Sing verse 1 over the boogie. All 12 bars are E, so count the lines, not the bars: two lines, then the payoff line.",
+      "Swap the riff in for the gaps between lines and the 4 bar breaks only. Keep the boogie under the words.",
+      "Chorus on its own: 6 bars of A boogie, B7, then the C7 to B7 stop. Drill bars 6 to 8 until the stop is clean and silent.",
+      "Join verse 2 into the chorus into verse 3. That handover is the only place the song changes chord.",
+      "Run the whole form with the record, then without it, with a 4 bar intro and no solo. Last chorus: hold B7 for 2 bars and land on E."
+    ]
+  },
+  "46-i-m-a-man": {
+    "voice": "E, no capo, the record key. Winwood sings it high and hard. Take it a full octave down, where it lands in the middle of a low baritone, and growl it instead of belting. Too low down there: capo 3 and keep the shapes. Do not chase his octave.",
+    "strum": "1 & 2 & 3 & 4 &\nE     x   x          vamp: low E, chop, chop, beat 4 empty\nE   x   E   x        while learning: bass, strum, bass, strum",
+    "steps": [
+      "Vamp alone with the click at 100, then 128. Low E on 1, chops on the and of 2 and the and of 3. Keep the hand swinging through the empty beats.",
+      "Speak verse 1 in rhythm over the learning version (bass, strum, bass, strum). The lines are wordy, so get the syllables placed before any melody.",
+      "Sing verse 1 over the learning version, an octave below the record. Four lines, 2 bars each.",
+      "Chorus on its own: one strum of G5, then F#5 and F5, then 2 bars of vamp. Sing one line per slide down and loop it.",
+      "Swap the real vamp in under the verse. When the chops pull your voice off, go back to the learning version for that line only.",
+      "Join verse into chorus into verse. The first sung word of each verse comes right after the second vamp bar, so count those 2 bars.",
+      "Run the whole form with the record, then without it, with a 4 bar intro and an 8 bar outro. End on the slide down and a hard stop."
+    ]
+  },
+  "47-don-t-let-me-be-misunderstood": {
+    "voice": "A minor with no capo sits a whole step under the record and suits a low baritone: the verse stays low and the chorus is the only climb. Capo 2 matches the record. If the chorus is still too high, move to E minor shapes (Em D C B7, chorus G Em C) and sing the verse almost spoken.",
+    "strum": "1 . 2 & . & 4 &\nD   D U   U D U      verses: quiet, bass note on 1\nD   .   .   .        chorus F bars: one hit and let it ring\nD   D U D   D U      bridge: two chords per bar",
+    "steps": [
+      "Loop Am G F E with the click at 112, one down strum per beat, until the F barre lands on time without looking.",
+      "Same loop, speak the verse words in rhythm with no tune. Each sung line covers two chords.",
+      "Sing the verse over one strum per beat. Bring in the fuller strum only when a whole verse survives.",
+      "Chorus on its own: C, Am, then the two F bars with one hit each. Practice singing the title line over almost no guitar and landing on Am.",
+      "Bridge on its own, slowly: F and G every 2 beats, ending C then a held E. This is the busiest spot for the hands, so drill it before adding the words.",
+      "Add the picked hook for the intro and the riff breaks last. It is decoration, and a strummed Am works in its place.",
+      "Run the whole form against the recording with capo 2, then without the record at your own pitch."
+    ]
+  },
+  "48-big-bad-john": {
+    "voice": "G, no capo, same as the start of the record. The verses are spoken, so pitch them wherever your speaking voice is lowest and most relaxed. The refrain is sung on a few low notes around G and D. If it is too low to sound, capo 2 and keep the shapes. The record lifts a half step late on. Skip that.",
+    "strum": "1     2     3     4\nB     x     D     D(F)      B = bass G, x = muted slap, last strum is the F\nD     .     .     D(F)      while learning: one G strum, one F strum",
+    "steps": [
+      "Vamp alone with the click at 86. G on beat 1, quick F on beat 4, and land back on G. Loop it until it feels like walking.",
+      "Read verse 1 out loud over the click with no guitar. One line per bar, four bars, and leave space after each line.",
+      "Put them together with the learning strum. Start each line just after the G lands. The F answers the line at the end of the bar.",
+      "Refrain on its own: Em, C, D, G, one slow bar each, sung low. Practice going from the last verse bar into Em and from the refrain G back into the vamp.",
+      "Add the muted slap on beat 2. If it throws your talking off, leave it out.",
+      "Learn the verses in their groups: one, then two, two, two, then one. Use the cue lines on the Lyrics tab to keep the story in order.",
+      "Run the whole form. Drop the volume for the last verse and slow the final refrain."
+    ]
+  },
+  "49-all-shook-up": {
+    "voice": "A with no capo is a half step under the record and sits well for a baritone. Capo 1 matches the record. For a lower, growlier take, play it in E with E, A and B7: the same boogie patterns work on the low strings.",
+    "strum": "1 & 2 & 3 & 4 &       swing the eighths\nD   x U D   x U       x = slap the strings flat on 2 and 4\nD   D   D   D         while learning: one down strum per beat",
+    "steps": [
+      "Slap strum on A alone with the click at 148 and a shuffle feel. The slap on 2 and 4 has to run by itself before you sing.",
+      "Count a verse out loud while strumming: 6 bars of A, stop, stop, 2 bars of A. The 10 bar length feels short at first.",
+      "Drill the two stops: one D, choke, one E, choke, then back in on A. Count the silent beats.",
+      "Speak the verse words in rhythm over the strum, then sing. The lines start just ahead of the bar, so let the hand keep going and fit the words to it.",
+      "Bridge on its own: 2 bars each of D, A, D, E. Add the bass walk into it once the changes are safe.",
+      "Join verse, verse, bridge, verse. Then learn the tag: the last line twice and a dead stop.",
+      "Run the whole form with the record at capo 1, then alone. Swap the slap strum for the boogie shuffle in the intro if you want more drive."
+    ]
+  },
+  "50-ghost-riders-in-the-sky": {
+    "voice": "A minor, no capo, a half step under the record. The verse sits low and the chorus call is the high point and the only stretch. If the verses rumble too low, capo 1 (the record) or 2 and keep the shapes. If the chorus is too high, drop the call an octave and half speak it.",
+    "strum": "1  &  2  &  3  &  4  &\nB     D  U  B     D  U      verses: bass note, then two quick strums\n1  .  &  a  2  .  &  a\nD     D  U  D     D  U      chorus and break: the full gallop",
+    "steps": [
+      "Bass and strum on Am alone with the click at 90. Bass note on 1 and 3, two quick strums after each. Bring it up to 110 once it rolls by itself.",
+      "Verse chords with no singing: 4 bars per line, Am Am C C, then 8 bars of Am, then F F Dm Am. Count the bars out loud. The long stretch of Am is where people get lost.",
+      "Speak the words in rhythm over the chords. Each line breaks in half with a gap in the middle. Leave the gap empty.",
+      "Hum the tune over the verse, then sing it. If the strum falls apart, go back to one bass note and one strum per half bar, not to a slower tempo.",
+      "Chorus on its own: the call over Am and C, the hook over F and back to Am. Practice the jump from the last verse bar into the call.",
+      "Add the hammer bar and the bass walks in the gaps between lines. They are decoration.",
+      "Run the whole form. Decide how long the break is, then finish with the hook line twice more and a slow last Am."
+    ]
+  },
+  "51-who-do-you-love": {
+    "voice": "E, no capo, same as the record. Thorogood half shouts it in the middle of the range, so a low gravelly voice can take it down an octave and growl it. It is closer to talking in rhythm than singing, and that suits a low voice well. Nothing to gain from a capo here.",
+    "strum": "1 e & a 2 e & a 3 e & a 4 e & a\nD     U     D       D   D          the beat: three hits, a gap, two hits\nD                       D          while learning: 1 and 4 only",
+    "steps": [
+      "Beat alone on muted strings with the click at 107. Say it out loud: one, a, and, and, four. Loop it until the hand does it without counting.",
+      "Same beat on the open E chord. Keep the hand moving in sixteenths the whole time and only touch the strings on the five hits.",
+      "Drop to two hits per bar, on 1 and 4, and speak the verse words in rhythm over it. Each short line starts on beat 1.",
+      "Speak the words over the full beat. When it falls apart, go back to two hits, not to a slower tempo.",
+      "Add the refrain: four bars, with the A flick on the last hit of each bar. The flick answers the hook, so it lands after the words.",
+      "Put a verse and a refrain together, 12 bars, and loop that. Then add the low string riff or the plain beat for a break.",
+      "Run a short form against the recording: intro, three verses with refrains, one break, one more verse, out."
+    ]
+  },
+  "52-before-you-accuse-me": {
+    "voice": "E, no capo, same as the record. Clapton sings it in an easy middle range, so a low voice can drop it an octave and sit right on the open E string. If the low octave gets muddy, capo 2 or 3 and keep the same shapes. If you want it lower still, play the same 12 bars in A with A7, D7 and E7.",
+    "strum": "1 & 2 & 3 & 4 &      shuffle: long, short, long, short\nD   D U D   D U      full chords\nD D D D D D D D      low string shuffle, all down, palm on the bridge\nD   D   D   D        while learning: one down strum per beat",
+    "steps": [
+      "Chords alone with the click at 99, one down strum per beat. Loop the 12 bars until the quick change in bar 2 and the B7 in bars 9 and 12 land without looking.",
+      "Count the 12 out loud while you play: bar numbers, not beats. You need to feel where bar 5 and bar 9 are before you sing.",
+      "Speak the chorus words in rhythm over one strum per beat. Each sung line takes about two bars, then two bars are yours to breathe.",
+      "Sing the chorus over one strum per beat. Then the verses, which sit on the same bars.",
+      "Swap in the swung strum on full chords. Keep it lazy. If the voice wobbles, go back to one strum per beat for the sung bars only.",
+      "Add the low string shuffle on E and A in the empty bars first, bars 3 and 4 and bars 7 and 8, then under the words.",
+      "Run the form against the Unplugged recording: intro, chorus, verse, chorus, solo, verse, chorus, last round ending on E7."
+    ]
+  },
+  "53-green-river": {
+    "voice": "E, no capo, same as the record. The record vocal is high, so sing it an octave down: it then sits low and narrow, mostly between the low E and the B above it. If that is too low to project, capo 2 or 3 and keep the shapes. Stay in E shapes either way, because the riff needs the open strings.",
+    "strum": "1 . 2 & . & 4 &\nD   D U   U D U      E7 chug, bass note on the 1\nD   D   D   D        while learning: one down strum per beat",
+    "steps": [
+      "Chords alone with the click at 141. Loop a whole verse with E7 strummed through the riff bars: 10 bars of E7, 2 of C, 2 of A, 2 of E7.",
+      "Speak the words in rhythm over that loop. Each sung line takes 2 bars and is followed by 2 bars with no words, until the third line, which runs on through the C and the A.",
+      "Sing it over the loop. If the strum falls apart, drop to one down strum per beat instead of slowing the click.",
+      "Learn the riff on its own, slowly. Bar 1 is the slide and the repeated pair, bar 2 is the walk down. Bring it up to tempo before putting it in the song.",
+      "Add the riff to the intro and to bars 15 and 16 of the verse, where there are no words coming next.",
+      "Last, play the riff in the gaps after sung lines 1 and 2. Start the next line right after the low E lands.",
+      "Run the whole form with the recording, then without it. Decide how long your break is and how you stop."
+    ]
+  },
+  "54-move-it-on-over": {
+    "voice": "E, no capo, the record key as best as could be checked. Hank sings it high, so take it an octave down, where it sits low and easy for a baritone. If the low notes turn to gravel, play it in A instead (A, A7, D, E7), which lifts your octave down version by a fourth. Same boom-chick, same walks one string over.",
+    "strum": "1     2     3     4\nbass  strum bass  strum     bass note alternates, strums are short downs\nE string    A string        on E. Swap the strings for A.",
+    "steps": [
+      "Boom-chick on E alone with the click at 140. Bass, strum, other bass, strum, until the right hand runs itself.",
+      "Play the 12 bars with no words: 4 of E, 2 of A, 2 of E, 2 of B7, 2 of E. Say the bar numbers out loud while you play.",
+      "Speak the words in rhythm over the 12 bars. The two story lines fit the first 4 bars, the hook starts exactly on the A, and bars 11 and 12 are empty.",
+      "Sing it at 140. If the bass notes fall apart, drop to root note and strum only.",
+      "Add the walk up to A in bar 4, then the walk up to B7 in bar 8. Both happen where there are no words or the line is ending.",
+      "Push the click up toward 165 a few clicks at a time. Stop where the words stay clear.",
+      "Run all seven verses in order. Decide whether you keep the two breaks and how you stop."
+    ]
+  },
+  "55-bad-bad-leroy-brown": {
+    "voice": "G, no capo, same as the record and the easiest shapes. The tune sits in the middle of a baritone range in the verses and lifts for the chorus. If the chorus is a reach, play the same song in D: D, E7, F sharp 7, G, A7, with F sharp 7 fingered as the top four strings at frets 4, 3, 2 and open. That drops everything a fourth.",
+    "strum": "1 . 2 & 3 . 4 &\nB   D U B   D U      B = bass note. Swing it: long, short\nD   D   D   D        while learning: one down strum per beat",
+    "steps": [
+      "Chords alone with the click at 120, one down strum per beat. Loop the 8 bar cell until G, A7, B7, C come without looking.",
+      "Drill bars 7 and 8 on their own: D7 and C, then G and D7, 2 beats each. This is the only hard spot in the song.",
+      "Bring in the shuffle strum on the 2 bar chords first (G and A7), and keep plain down strums through the split bars.",
+      "Speak the words in rhythm over the cell. A verse pass and a chorus are the same 8 bars, so learn where each line starts against the chord changes once.",
+      "Sing the chorus first, then verse 1. The story has a lot of words: if they rush, drop back to one strum per beat, not a slower click.",
+      "Walk the click up to 148. Learn the order of the seven verse passes as a story so you are not reading while you play.",
+      "Add the boogie intro and the tag last, then run the whole form with the recording and without it."
+    ]
+  },
+  "56-on-the-road-again": {
+    "voice": "E, no capo, same as the record. The record is sung in a thin falsetto. Take it a full octave down, where the tune sits low in a baritone range and barely moves. Sing it flat and dry, close to speaking. If the bottom notes vanish, capo 2 or 3 and keep the same shapes.",
+    "strum": "1 & 2 & 3 & 4 &   1 & 2 & 3 & 4 &\nD   D U   U D U   D   D U D   D        cell: E, then G on 3 and A on 4 of bar 2\nD   D   D   D     D   D   D   D        while learning: low E only, no kick",
+    "steps": [
+      "Low E alone with the click at 130, four to the bar. Sit on it for two minutes. The whole song is this pulse.",
+      "Add the kick: G on beat 3 and A on beat 4 of every second bar, back to E on beat 1. Loop the 2 bar cell until the kick is automatic.",
+      "Go back to the plain low E and speak the verse words over it. Three lines, about 4 bars each.",
+      "Sing it low over the plain low E. Keep the voice level. The tune only has a few notes and they all live inside E minor pentatonic.",
+      "Bring the kick back under the singing. It falls in the gap after each half line, so it should answer the words, not sit under them.",
+      "Swap the plain pulse for the low string boogie or the full strum, whichever your hand finds easier while singing.",
+      "Run the form against the recording: intro, three verses, a break, three verses, out. Decide what fills the break before you play it for anyone."
+    ]
+  },
+  "57-you-never-can-tell": {
+    "voice": "A is a minor third under the record and puts the tune in easy baritone range, close to speaking pitch. Capo 3 matches the record. Lower still: play it in G with G and D7, a whole step down, same boom-chick.",
+    "strum": "1 & 2 & 3 & 4 &\nB   D U B   D U      B = single bass note, alternate two strings\nD   D   D   D        while learning: one down strum per beat",
+    "steps": [
+      "Boom-chick on A alone, slowly, then at 158: A string, strum, low E string, strum. Do the same on E7 with the low E string and the A string.",
+      "Count the verse while playing: 6 bars of A, 8 of E7, 2 of A. The E7 stretch is longer than it feels, so count it until you stop losing your place.",
+      "Speak the words in rhythm over the pattern. There are a lot of them, so learn one verse at a time and where each one changes chord.",
+      "Sing verse 1 over plain boom-chick. Go back to one strum per beat any time the words outrun the hands.",
+      "Add the walk down in bar 6 and the walk up in bar 14. They mark the changes for you, which helps when the lyric is busy.",
+      "Add the fill in bar 15 after the title line, when your voice is resting. That gap is where the piano answers on the record.",
+      "Run all five verses. Decide whether to keep the instrumental break, and end with the tag and one last fill."
+    ]
   }
 }

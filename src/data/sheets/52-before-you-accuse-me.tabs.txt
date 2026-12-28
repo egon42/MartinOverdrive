@@ -1,0 +1,72 @@
+Before You Accuse Me — Eric Clapton
+Track: hand written solo acoustic arrangement, E
+Tuning (high→low): E B G D A E, 4/4 shuffle, swung eighths, about 99 bpm
+Legend: D down strum · U up strum · x muted strum · . rest
+
+Why hand written: on Unplugged two guitars share the work, one on the boogie
+pattern and one on fills and solos, and the published tabs chase every fill.
+This is the plain version for one guitar under a voice: the low string shuffle
+on E and A, a strummed B7, and one walk up. Chords follow the usual E7 A7 B7
+chart with the quick change. Full section order lives on the Chords tab and the
+cheat card.
+
+
+THE SHAPES
+      E7    A7    B7
+e|----0-----0-----2----|
+B|----0-----2-----0----|
+G|----1-----0-----2----|
+D|----0-----2-----1----|
+A|----2-----0-----2----|
+E|----0----------------|
+
+
+THE SHUFFLE - one bar on E, one bar on A
+Two strings only, all down strokes, long then short. Rest the palm on the
+bridge. Ring finger reaches the 4th fret on beats 2 and 4.
+
+      1 & 2 & 3 & 4 &
+A|----2-2-4-2-2-2-4-2-|
+E|----0-0-0-0-0-0-0-0-|
+      E7
+
+      1 & 2 & 3 & 4 &
+D|----2-2-4-2-2-2-4-2-|
+A|----0-0-0-0-0-0-0-0-|
+      A7
+
+
+B7 - bar 9 and bar 12
+No easy shuffle shape here, so strum it. Bass note on 1, chord on the rest.
+
+      1 & 2 & 3 & 4 &
+e|--------2-2-2---2-2-|
+B|--------0-0-0---0-0-|
+G|--------2-2-2---2-2-|
+D|--------1-1-1---1-1-|
+A|----2---------------|
+      D   D U D   D U
+      B7
+
+
+LEARNING VERSION - one strum per beat
+Open E7, A7 and B7, four down strums a bar. Sing over this first.
+
+      1   2   3   4
+      D   D   D   D
+
+
+WALK UP - bars 11 and 12 (own fill, the usual blues move)
+Half a bar of shuffle, then walk the A string up into B7.
+
+   bar 11              bar 12
+      1 & 2 & 3 & 4 &   1 & 2 & 3 & 4 &
+e|--------------------|-----2---2---2---|
+B|--------------------|-----0---0---0---|
+G|--------------------|-----2---2---2---|
+D|--------------------|-----1---1---1---|
+A|----2-2-4-2-0---1---|-2---------------|
+E|----0-0-0-0---------|-----------------|
+      E7                B7
+
+Last time round skip the walk, stay on E7 and let it ring.

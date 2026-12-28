@@ -1,0 +1,78 @@
+Who Do You Love — George Thorogood and the Destroyers
+Track: hand written solo acoustic arrangement, E
+Tuning (high→low): E B G D A E, 4/4, straight sixteenths, about 107 bpm
+Legend: D down strum · U up strum · x muted strum · h hammer on · . rest
+
+Why hand written: the record is two electric guitars, slide and a rhythm section
+hammering one E chord. There is nothing to transcribe for one acoustic except the
+beat itself, so this is the Bo Diddley beat on an open E plus two small fills of my
+own. Full section order lives on the Chords tab and the cheat card.
+
+
+THE SHAPES
+      E     A/E   E7
+e|----0-----0-----0----|
+B|----0-----2-----0----|
+G|----1-----2-----1----|
+D|----2-----2-----0----|
+A|----2-----0-----2----|
+E|----0-----0-----0----|
+
+A/E is the flick: lay one finger across the D, G and B strings at fret 2 and
+keep the open low E going under it.
+
+
+THE BO DIDDLEY BEAT - one bar, the whole song
+Five hits per bar. Keep the hand swinging in sixteenths and only connect on these.
+
+      1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a
+e|----0--------0--------0-----------0-----0-----------|
+B|----0--------0--------0-----------0-----0-----------|
+G|----1--------1--------1-----------1-----1-----------|
+D|----2--------2--------2-----------2-----2-----------|
+A|----2--------2--------2-----------2-----2-----------|
+E|----0--------0--------0-----------0-----0-----------|
+      D        U        D           D     D
+      E
+
+Say it out loud first: ONE, a, AND, AND, FOUR. Three hits, a gap, two hits.
+
+
+WITH THE FLICK - refrain bars
+Same five hits. The last one is the A/E shape, then straight back to E.
+
+      1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a
+e|----0--------0--------0-----------0-----0-----------|
+B|----0--------0--------0-----------0-----2-----------|
+G|----1--------1--------1-----------1-----2-----------|
+D|----2--------2--------2-----------2-----2-----------|
+A|----2--------2--------2-----------2-----0-----------|
+E|----0--------0--------0-----------0-----0-----------|
+      D        U        D           D     D
+      E                                   A/E
+
+
+LEARNING VERSION - while the singing is new
+Two hits per bar. It still reads as the song.
+
+      1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a
+      D  .  .  .  .  .  .  .  .  .  .  .  D  .  .  .
+      E                                   E
+
+
+LOW STRING RIFF - for the breaks (own riff, not the record)
+E minor pentatonic in open position. Loop it in place of the slide solo.
+
+      1  &  2  &  3  &  4  &
+D|----------------------2-----|
+A|----------------0--2--------|
+E|----0--0--3--0--------------|
+
+
+WALK UP - last bar of a refrain, back into the verse (own fill)
+
+      3  &  4  &    1
+D|----------2-----|-2---|
+A|----0h2---------|-2---|
+E|----------------|-0---|
+                    E

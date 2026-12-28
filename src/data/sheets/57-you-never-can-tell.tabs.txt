@@ -1,0 +1,91 @@
+You Never Can Tell — Chuck Berry (1964 single)
+Track: hand written solo acoustic arrangement, charted in A
+Tuning (high→low): E B G D A E, 4/4, fast and bouncy, about 158 bpm
+Legend: D down strum, U up strum, h hammer-on, . rest
+
+Why hand written: the record is carried by piano and saxes over two chords, with no
+guitar part to copy. Songsterr declined automated access, so nothing there was
+checked. This is a boom-chick part with bass walks and one fill, built so a single
+guitar keeps moving. It is not a transcription.
+
+Capo 3 if you want to play along with the record (puts these shapes in C).
+
+
+THE SHAPES
+      A     E7    E
+e|----0-----0-----0----|
+B|----2-----0-----0----|
+G|----2-----1-----1----|
+D|----2-----0-----2----|
+A|----0-----2-----2----|
+E|----------0-----0----|
+
+
+BOOM-CHICK ON A - bass note on 1 and 3, strum after each
+The moving bass is what replaces the piano. Keep it steady and light.
+
+      1  &  2  &  3  &  4  &
+e|----------0--0--------0--0--|
+B|----------2--2--------2--2--|
+G|----------2--2--------2--2--|
+D|----------2--2--------2--2--|
+A|----0-----------------------|
+E|----------------0-----------|
+      D     D  U  D     D  U
+      A
+
+
+BOOM-CHICK ON E7 - same hand, bass moves to the low E and the A string
+
+      1  &  2  &  3  &  4  &
+e|----------0--0--------0--0--|
+B|----------0--0--------0--0--|
+G|----------1--1--------1--1--|
+D|----------0--0--------0--0--|
+A|----------------2-----------|
+E|----0-----------------------|
+      E7
+
+Eight bars of E7 is a long time. Play plain E for the first 4 and lift to E7 for
+the last 4 so it builds toward the title line.
+
+
+WALK DOWN - bar 6, the last bar of A, into the E7
+Bass notes alone. Own adaptation, not the record.
+
+      1     2     3     4       1
+A|----0-----------------------|--------|
+E|----------------4-----2-----|-0------|
+      A           G#    F#      E7
+
+
+WALK UP - bar 14, the last bar of E7, back to A
+
+      1     2     3     4       1
+A|----------------------------|-0------|
+E|----0-----------2-----4-----|--------|
+      E           F#    G#      A
+
+
+VERSE END FILL - bar 15, in the gap after the title line
+Stands in for the piano. On the B string, pick fret 1 on beat 2 and hammer onto fret 2,
+then run down through the A shape. Bar 16 is plain boom-chick on A. Own fill, not the record.
+
+      1  &  2  &  3  &  4  &
+e|----------------0-----------|
+B|----------1h2------2--------|
+G|----------------------2-----|
+D|-------------------------2--|
+A|----0-----------------------|
+E|----------------------------|
+      A
+
+
+SECTION MAP
+Intro   4 bars of A
+Verse   16 bars: 6 of A, 8 of E7, 2 of A
+Break   one verse with no singing (piano solo on the record)
+Tag     4 bars of A, the fill once more, stop
+
+Full form: Intro, V1, V2, V3, Break, V4, V5, Tag.
+104 bars at 158 bpm is about 2:38. The single runs 2:43 and fades.

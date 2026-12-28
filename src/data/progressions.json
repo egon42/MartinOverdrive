@@ -2251,5 +2251,747 @@
       "Chorus ×2",
       "Outro"
     ]
+  },
+  "42-one-piece-at-a-time": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "E A B7 E",
+        "shapes": "022100 -02220 -21202 022100",
+        "hint": "4 bars, the cell once. The record has a twangy guitar lick here. Boom-chick it, or walk the bass between the chords.",
+        "tab": "Bass walks between the chords (own adaptation, not the record)\n   E up to A        B7 down to E\n   3  &  4  | 1     3  &  4  | 1\nA|----------|-0-   -2--0-----|---\nE|-0--2--4--|---   -------4--|-0-"
+      },
+      {
+        "section": "Verse",
+        "chords": "(E A B7 E) ×2",
+        "shapes": "022100 -02220 -21202 022100",
+        "hint": "8 bars, talked not sung. Line 1 on E, line 2 on A, the long third line over B7 and back to E. Then the same again. Keep the boom-chick dead steady and let the words float over it.",
+        "tab": "Boom-chick, one bar (bass on the beat, strum on the and)\n1  &  2  &  3  &  4  &\nB  x  B  x  B  x  B  x"
+      },
+      {
+        "section": "Chorus",
+        "chords": "(A A B7 E) ×2",
+        "shapes": "-02220 -02220 -21202 022100",
+        "hint": "8 bars, and it starts on A, not E: A for 2 bars, B7, E, twice. This is the one piece at a time hook and the only part you sing. Strum a little wider here."
+      },
+      {
+        "section": "CB talk",
+        "chords": "(E A B7 E) ×2",
+        "shapes": "022100 -02220 -21202 022100",
+        "hint": "About 8 bars, spoken over the vamp: the trucker on the radio asks what model it is. Drop the volume and talk it. Optional when you are alone."
+      },
+      {
+        "section": "Year list",
+        "chords": "(E A B7 E) ×2",
+        "shapes": "022100 -02220 -21202 022100",
+        "hint": "8 bars, the list of model years in rhythm. The record fades here. Solo, finish the list and stop on a hard E."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Verse ×2",
+      "Chorus",
+      "Verse ×6",
+      "Chorus",
+      "CB talk",
+      "Year list"
+    ]
+  },
+  "43-la-grange-boom-boom": {
+    "sections": [
+      {
+        "section": "La Grange riff",
+        "chords": "(A5) ×8",
+        "shapes": "-022--",
+        "remind": "Quiet",
+        "hint": "8 bars, twice. Palm muted and soft. A5 twice, then C and D as single notes, every bar.",
+        "tab": "One bar (simplified)\n   1  &  2  &  3  &  4  &\nG|-2-----2-----------------|\nD|-2-----2-----------0-----|\nA|-0-----0-----3-----------|"
+      },
+      {
+        "section": "La Grange verse",
+        "chords": "(A5) ×8",
+        "shapes": "-022--",
+        "hint": "Same bar under the vocal. First time round stay quiet and mumble it low. Second time take the palm off and dig in for the loud verses. Strumming instead of riffing: use Am."
+      },
+      {
+        "section": "Switch",
+        "chords": "A5 A",
+        "shapes": "-022-- -02220",
+        "remind": "Into Boom Boom",
+        "hint": "Where the record would go instrumental. One last La Grange bar, then the same A C D keeps climbing to E G A and you are in Boom Boom. Same tempo.",
+        "tab": "Last La Grange bar, then the Boom Boom riff\n   1  &  2  &  3  &  4  &    2  &  3  &  4  &    1\nG|-2-----2-----------------|-------------0--2----2--|\nD|-2-----2-----------0-----|-------0--2----------2--|\nA|-0-----0-----3-----------|-0--3----------------0--|"
+      },
+      {
+        "section": "Boom Boom stops",
+        "chords": "(A) ×4 (D) ×2 (A) ×2 | E D (A) ×2",
+        "shapes": "-02220 --0232 -02220 022100 --0232 -02220",
+        "hint": "12 bars. The riff starts on beat 2 and lands on a chord stab on the next beat 1, then silence while you sing, then the riff again. The climb is a simplified version of the Hooker lick. On D and E the riff moves over a string. Bars 9 and 10 are one bar each: riff on E, riff on D, home to A.",
+        "tab": "Boom Boom riff on A, then sing in the gap\n   2  &  3  &  4  &    1\ne|---------------------0--|\nB|---------------------2--|\nG|-------------0--2----2--|\nD|-------0--2----------2--|\nA|-0--3----------------0--|"
+      },
+      {
+        "section": "Boom Boom boogie",
+        "chords": "(A) ×4 (D) ×2 (A) ×2 | E D (A) ×2",
+        "shapes": "-02220 --0232 -02220 022100 --0232 -02220",
+        "hint": "Same 12 bars with no stops, for the walk and talk verses. Shuffle strum, lean on 2 and 4."
+      },
+      {
+        "section": "Ending",
+        "chords": "A A",
+        "shapes": "-02220 -02220",
+        "hint": "Riff once more, land on the A and let it ring."
+      }
+    ],
+    "form": [
+      "La Grange riff ×2",
+      "La Grange verse ×2",
+      "La Grange verse ×2",
+      "Switch",
+      "Boom Boom stops ×2",
+      "Boom Boom boogie ×2",
+      "Boom Boom stops",
+      "Ending"
+    ]
+  },
+  "44-personal-jesus": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "(Em) ×8",
+        "shapes": "022000",
+        "hint": "8 bars: the 2 bar riff four times. Low three strings only, fret 2 on the A and D strings stays down. Alone, twice through is enough.",
+        "tab": "The riff, 2 bars (simplified from Songsterr 4064)\n   1  &  2  &  3  &  4  &     1  &  2  &  3  &  4  &\nD|-------------2-----------|--------------2-----------|\nA|----------2--2--------2--|--2--2-----2--2--------2--|\nE|-0-----3p-0--------3p-0--|--0--0--3p-0--------3p-0--|"
+      },
+      {
+        "section": "Chorus",
+        "chords": "(Em) ×6 Am G",
+        "shapes": "022000 -02210 320003",
+        "hint": "8 bars, and the hook is twice through. 6 bars of riff, a bar of Am, then G with the bass walking down through F# into the riff.",
+        "tab": "Bar 8, the walk down (simplified)\n   1  &  2  &  3  &  4  &\nG|----0-----0-----0-----0--|\nD|----0-----0-----0-----0--|\nE|-3-----3-----2-----2-----|"
+      },
+      {
+        "section": "Riff",
+        "chords": "(Em) ×4",
+        "shapes": "022000",
+        "hint": "4 bars of riff after each chorus. Breathe here."
+      },
+      {
+        "section": "Verse",
+        "chords": "Em Em G D | Am Em C Em Em",
+        "shapes": "022000 022000 320003 --0232 -02210 022000 -32010 022000 022000",
+        "hint": "8 bars. Em and C share bar 6, 2 beats each. Sing over bars 1 to 6 and riff through bars 7 and 8. Strum the G, D, Am and C as plain open chords."
+      },
+      {
+        "section": "Reach Out",
+        "chords": "F#7 Fmaj7 Em Em",
+        "shapes": "244300 133200 022000 022000",
+        "hint": "4 bars. E major shape slid up 2 frets, then 1 fret, top two strings open, no barre. Miss beat 1 and stab. Then 2 bars of riff."
+      },
+      {
+        "section": "Ending",
+        "chords": "F#7 Fmaj7 Em Em",
+        "shapes": "244300 133200 022000 022000",
+        "hint": "One slow strum each, slowing down. Hold the Em for 2 bars and let it die."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Chorus ×2",
+      "Riff",
+      "Verse ×2",
+      "Reach Out ×2",
+      "Chorus ×2",
+      "Riff",
+      "Verse",
+      "Reach Out ×4",
+      "Ending"
+    ]
+  },
+  "45-roadhouse-blues": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "(E) ×12",
+        "shapes": "022100",
+        "hint": "12 bars of the E riff on the record, guitar alone for the first 4. Alone, 4 bars is plenty. Shuffle it and rest your palm on the bridge.",
+        "tab": "E riff, one bar, shuffled (simplified from Songsterr 6665)\n   1  &  2  &  3  &  4  &\nA|-------------------0h1h2-|\nE|-0--0--0--0--0--0--------|\nFuller: boogie on two strings\nA|-2--2--4--4--2--2--4--4--|\nE|-0--0--0--0--0--0--0--0--|"
+      },
+      {
+        "section": "Verse",
+        "chords": "(E) ×12",
+        "shapes": "022100",
+        "hint": "12 bars, all E, no change. Two sung lines over the first 8, the payoff line over the last 4. Same for all five verses. Verses 3 and 4 are half scat and half spoken."
+      },
+      {
+        "section": "Break",
+        "chords": "(E) ×4",
+        "shapes": "022100",
+        "hint": "4 bars of riff between verses. Breathe."
+      },
+      {
+        "section": "Chorus",
+        "chords": "(A) ×6 | B7 C7 B7",
+        "shapes": "-02220 -21202 -32310 -21202",
+        "hint": "8 bars. 6 bars of A boogie, a full bar of B7, then C7 for 2 beats, one hit of B7 and silence.",
+        "tab": "A boogie, one bar\n   1  &  2  &  3  &  4  &\nD|-2--2--4--4--2--2--4--4--|\nA|-0--0--0--0--0--0--0--0--|"
+      },
+      {
+        "section": "Solo",
+        "chords": "(E) ×18",
+        "shapes": "022100",
+        "hint": "18 bars of E on the record. Alone, play 8 bars of riff or go straight to the next verse."
+      },
+      {
+        "section": "Last Chorus",
+        "chords": "(A) ×6 | B7 B7",
+        "shapes": "-02220 -21202 -21202",
+        "hint": "8 bars. B7 for 2 bars this time. The record climbs C7, C#7, D7, D#7 over the last 2 beats: slide the C7 grip up a fret at a time, or just hold B7."
+      },
+      {
+        "section": "Outro",
+        "chords": "(E) ×4",
+        "shapes": "022100",
+        "hint": "Land on E, one last lick, hold it and stop."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Verse",
+      "Break",
+      "Verse",
+      "Chorus",
+      "Solo",
+      "Verse",
+      "Break",
+      "Verse",
+      "Break",
+      "Verse",
+      "Last Chorus",
+      "Outro"
+    ]
+  },
+  "46-i-m-a-man": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "(E7) ×17",
+        "shapes": "020100",
+        "hint": "17 bars of the vamp on the record, bass alone for the first 3. Alone, 4 bars is plenty. Low E on beat 1, chop on the and of 2 and the and of 3.",
+        "tab": "The vamp, one bar (simplified from Songsterr 787055)\n   1  &  2  &  3  &  4  &\nB|----------0-----0--------|\nG|----------1-----1--------|\nD|----------0-----0--------|\nA|----------2-----2--------|\nE|-0-----------------------|"
+      },
+      {
+        "section": "Verse",
+        "chords": "(E7) ×8",
+        "shapes": "020100",
+        "hint": "8 bars of the vamp. Four sung lines, 2 bars each. The record chord is E7#9 (x7678x) if you want the bite."
+      },
+      {
+        "section": "Chorus",
+        "chords": "(G5 F#5 F5 E7 E7) ×2",
+        "shapes": "355--- 244--- 133--- 020100 020100",
+        "hint": "8 bars. G5 for a whole bar, F#5 and F5 share a bar, then 2 bars of vamp. Twice. One strum each on the slide down and let them ring. First time through, before verse 1, nobody sings."
+      },
+      {
+        "section": "Outro",
+        "chords": "(E7) ×18 | G5 F#5 F5 E7",
+        "shapes": "020100 355--- 244--- 133--- 020100",
+        "hint": "18 bars of vamp with the hook traded over it, then the slide down once more and stop on E7. Alone, 8 bars of vamp is plenty."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  "47-don-t-let-me-be-misunderstood": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "(Am) ×4",
+        "shapes": "-02210",
+        "hint": "4 bars: the organ hook twice. Pick it on the G and B strings inside the Am shape, or just strum Am.",
+        "tab": "Organ hook on guitar, simplified (best fit)\n   1 & 2 & 3 & 4 &   1 & 2 & 3 & 4 &\nB|-----------------|-----------0-1-0-|\nG|-2---2-0-2---2-0-|-2---2-0-2-------|\nA|-0---------------|-0---------------|"
+      },
+      {
+        "section": "Verse",
+        "chords": "Am G F E | Am G F E",
+        "shapes": "-02210 320003 133211 022100 -02210 320003 133211 022100",
+        "hint": "8 bars, one chord per bar, the loop twice. Keep it quiet and low. The E bar is the turn, lean on it a little.",
+        "tab": "Strum, one bar (own suggestion)\n1 . 2 & . & 4 &\nD   D U   U D U"
+      },
+      {
+        "section": "Chorus",
+        "chords": "C Am F F",
+        "shapes": "-32010 -02210 133211 133211",
+        "hint": "4 bars. Open up on C and Am. On the F bars hit the chord once per bar and let it ring while you sing the title line. The last word lands on Am."
+      },
+      {
+        "section": "Riff",
+        "chords": "Am Am",
+        "shapes": "-02210 -02210",
+        "hint": "2 bars, the hook once. Same notes as the intro. Strum Am if you would sooner not pick it."
+      },
+      {
+        "section": "Bridge",
+        "chords": "Am | (F G) ×3 C Am | (F G) ×3 C E",
+        "shapes": "-02210 133211 320003 -32010 -02210 133211 320003 -32010 022100",
+        "hint": "9 bars. One bar of Am to land the chorus. After that every chord is 2 beats, so each line is 4 bars. The second line ends on E: hold it and breathe."
+      },
+      {
+        "section": "Outro",
+        "chords": "Am",
+        "shapes": "-02210",
+        "hint": "The record fades on the chorus. Solo, land on Am and let it ring."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Riff ×2",
+      "Verse",
+      "Chorus",
+      "Bridge",
+      "Verse",
+      "Chorus",
+      "Riff ×2",
+      "Chorus",
+      "Riff",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  "48-big-bad-john": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "(G +F) ×4",
+        "shapes": "320003 --3211",
+        "hint": "4 bars of the vamp before you speak. G for three beats, a quick F on beat 4, back to G. Slow and heavy.",
+        "tab": "Vamp in single notes (own adaptation)\n   1     2     3     4  &\nE|-3-----------3-----1--2--|"
+      },
+      {
+        "section": "Verse",
+        "chords": "(G +F) ×4",
+        "shapes": "320003 --3211",
+        "hint": "4 bars, spoken, one line per bar. The F is a quick hit on beat 4, not a full bar. Slap the strings on beat 2 to stand in for the hammer on the record."
+      },
+      {
+        "section": "Refrain",
+        "chords": "Em C D G",
+        "shapes": "022000 -32010 --0232 320003",
+        "hint": "4 bars, one chord each. This is the Big John hook and the only part you sing. The G bar is the vamp again, so the next verse starts straight out of it."
+      },
+      {
+        "section": "Outro",
+        "chords": "(G +F) ×4",
+        "shapes": "320003 --3211",
+        "hint": "4 bars of the vamp. The record fades. Solo, slow the last bar and stop on G."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Verse",
+      "Refrain",
+      "Verse ×2",
+      "Refrain",
+      "Verse ×2",
+      "Refrain",
+      "Verse ×2",
+      "Refrain",
+      "Verse",
+      "Refrain",
+      "Outro"
+    ]
+  },
+  "49-all-shook-up": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "(A) ×4",
+        "shapes": "-02220",
+        "hint": "4 bars of the shuffle on A to set the tempo. The record gets in faster, so cut it to 2 if you like.",
+        "tab": "Boogie shuffle on A (own suggestion)\n  1 & 2 & 3 & 4 &\nD|2-2-4-2-2-2-4-2-|\nA|0-0-0-0-0-0-0-0-|"
+      },
+      {
+        "section": "Verse",
+        "chords": "(A) ×6 | D E A A",
+        "shapes": "-02220 --0232 022100 -02220 -02220",
+        "hint": "10 bars. Three sung lines over 6 bars of A. Then one hit of D and choke it, one hit of E and choke it, with the title line sung in the gaps. Groove back in for 2 bars of A.",
+        "tab": "Slap strum, one bar (x = hand slap on the strings)\n1 & 2 & 3 & 4 &\nD   x U D   x U"
+      },
+      {
+        "section": "Bridge",
+        "chords": "D D A A | D D E E",
+        "shapes": "--0232 --0232 -02220 -02220 --0232 --0232 022100 022100",
+        "hint": "8 bars, 2 bars per chord, no stops. Dig in a little harder than the verse. The 2 bars of E push you back into the verse.",
+        "tab": "Walk into the bridge, last bar of A (own adaptation)\nD|---------0-|\nA|-0-2-3-4---|"
+      },
+      {
+        "section": "Tag",
+        "chords": "D E A A",
+        "shapes": "--0232 022100 -02220 -02220",
+        "hint": "4 bars, played twice after the last verse. Same stops as the verse ending. Second time, hit the last A once and stop."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Verse ×2",
+      "Bridge",
+      "Verse",
+      "Bridge",
+      "Verse",
+      "Tag ×2"
+    ]
+  },
+  "50-ghost-riders-in-the-sky": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "(Am) ×4",
+        "shapes": "-02210",
+        "hint": "4 bars of Am to set the gallop. The record has the band and horns here. Start quiet.",
+        "tab": "Gallop strum, one bar (own suggestion)\n1  .  &  a  2  .  &  a  3  .  &  a  4  .  &  a\nD     D  U  D     D  U  D     D  U  D     D  U"
+      },
+      {
+        "section": "Verse",
+        "chords": "Am Am C C | Am Am Am Am | Am Am Am Am | F F Dm Am",
+        "shapes": "-02210 -02210 -32010 -32010 -02210 -02210 -02210 -02210 -02210 -02210 -02210 -02210 --3211 --3211 --0231 -02210",
+        "hint": "16 bars, four sung lines of 4 bars each. Line 1 goes Am to C. Lines 2 and 3 stay on Am. Line 4 is F, F, Dm and home to Am. Each line has a gap in the middle. Let the guitar fill it.",
+        "tab": "Hammer bar for the long Am lines (own adaptation)\n   1  &  2  &  3  &  4  &\nG|-------2--2--------2--2--|\nD|-------------0h2---------|\nA|-0-----------------------|"
+      },
+      {
+        "section": "Chorus",
+        "chords": "Am Am C C | F F Am Am",
+        "shapes": "-02210 -02210 -32010 -32010 --3211 --3211 -02210 -02210",
+        "hint": "8 bars. The yippie call over Am and C, then the ghost riders hook over F and home to Am. Open the strum up to the full gallop."
+      },
+      {
+        "section": "Break",
+        "chords": "Am Am C C | Am Am Am Am | Am Am Am Am | F F Dm Am",
+        "shapes": "-02210 -02210 -32010 -32010 -02210 -02210 -02210 -02210 -02210 -02210 -02210 -02210 --3211 --3211 --0231 -02210",
+        "hint": "16 bars of the verse chords with no singing. Keep the gallop going or hum the tune. Cut it to 8 bars or skip it when you are alone."
+      },
+      {
+        "section": "Tag",
+        "chords": "(F F Am Am) ×2",
+        "shapes": "--3211 --3211 -02210 -02210",
+        "hint": "8 bars. The hook line twice more after the last chorus. Pull back a little each time."
+      },
+      {
+        "section": "Outro",
+        "chords": "(Am) ×4",
+        "shapes": "-02210",
+        "hint": "4 bars of Am. The record fades. Solo, slow the gallop and let the last Am ring."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Verse ×2",
+      "Chorus",
+      "Break",
+      "Verse ×2",
+      "Chorus",
+      "Tag",
+      "Outro"
+    ]
+  },
+  "51-who-do-you-love": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "(E) ×8",
+        "shapes": "022100",
+        "hint": "8 bars of the beat on open E. Start on muted strings for the first 4 if you want the rhythm set before the chord rings.",
+        "tab": "Bo Diddley beat, one bar\n1 e & a 2 e & a 3 e & a 4 e & a\nD     U     D       D   D"
+      },
+      {
+        "section": "Verse",
+        "chords": "(E) ×8",
+        "shapes": "022100",
+        "hint": "8 bars, about one short line per bar. Stay on E and keep the hand swinging. Talk the lines more than sing them."
+      },
+      {
+        "section": "Refrain",
+        "chords": "(E +A) ×4",
+        "shapes": "022100 002220",
+        "hint": "4 bars, the title hook four times. Flick the A shape on the last hit of each bar and come straight back to E on beat 1.",
+        "tab": "Walk up in the last bar, beats 3 and 4 (own fill)\nD|----------2--|\nA|----0h2------|"
+      },
+      {
+        "section": "Break",
+        "chords": "(E) ×8",
+        "shapes": "022100",
+        "hint": "8 bars, slide solo on the record. Keep the beat or loop the low string riff. Skip it when you are alone.",
+        "tab": "Low string riff, one bar (own riff)\n      1  &  2  &  3  &  4  &\nD|----------------------2-----|\nA|----------------0--2--------|\nE|----0--0--3--0--------------|"
+      },
+      {
+        "section": "Outro",
+        "chords": "(E) ×8",
+        "shapes": "022100",
+        "hint": "8 bars of the hook over the beat, then stop dead on beat 1 with one hard E."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Verse",
+      "Refrain",
+      "Verse",
+      "Refrain",
+      "Verse",
+      "Refrain",
+      "Break",
+      "Verse",
+      "Refrain",
+      "Break",
+      "Verse",
+      "Refrain",
+      "Verse",
+      "Refrain",
+      "Break",
+      "Outro"
+    ]
+  },
+  "52-before-you-accuse-me": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "B7 A7 E7 B7",
+        "shapes": "-21202 -02020 020100 -21202",
+        "hint": "4 bars, the last four of the 12. Clapton picks a turnaround lick here. Strumming it sets the shuffle just as well."
+      },
+      {
+        "section": "Chorus",
+        "chords": "E7 A7 E7 E7 | A7 A7 E7 E7 | B7 A7 E7 B7",
+        "shapes": "020100 -02020 020100 020100 -02020 -02020 020100 020100 -21202 -02020 020100 -21202",
+        "hint": "12 bars with the quick change: A7 in bar 2, straight back to E7. The title hook is sung twice, then the B7 line answers it.",
+        "tab": "Low string shuffle, one bar on E and one on A\n      1 & 2 & 3 & 4 &\nA|----2-2-4-2-2-2-4-2-|\nE|----0-0-0-0-0-0-0-0-|\n\nD|----2-2-4-2-2-2-4-2-|\nA|----0-0-0-0-0-0-0-0-|"
+      },
+      {
+        "section": "Verse",
+        "chords": "E7 A7 E7 E7 | A7 A7 E7 E7 | B7 A7 E7 B7",
+        "shapes": "020100 -02020 020100 020100 -02020 -02020 020100 020100 -21202 -02020 020100 -21202",
+        "hint": "Same 12 bars as the chorus. Only the words change. Leave bars 3 and 4 and bars 7 and 8 open after each sung line.",
+        "tab": "Walk up into B7, bars 11 and 12 (own fill)\n      1 & 2 & 3 & 4 &   1\nA|----2-2-4-2-0---1---|-2-|\nE|----0-0-0-0---------|---|"
+      },
+      {
+        "section": "Solo",
+        "chords": "E7 A7 E7 E7 | A7 A7 E7 E7 | B7 A7 E7 B7",
+        "shapes": "020100 -02020 020100 020100 -02020 -02020 020100 020100 -21202 -02020 020100 -21202",
+        "hint": "12 bars, guitar solo on the record. Strum it and hum, or play it on the low string shuffle. Skip it when you are alone."
+      },
+      {
+        "section": "Outro",
+        "chords": "E7 A7 E7 E7 | A7 A7 E7 E7 | B7 A7 E7 E7",
+        "shapes": "020100 -02020 020100 020100 -02020 -02020 020100 020100 -21202 -02020 020100 020100",
+        "hint": "Last 12, second solo on the record. No B7 at the end this time: slow the last two bars and hold E7."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Solo",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  "53-green-river": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "(E7) ×8",
+        "shapes": "020100",
+        "hint": "8 bars: the 2 bar riff 4 times. Strum E7 if the lick is not ready. The count is a best fit, not checked by ear.",
+        "tab": "The riff, cut down for open position (own adaptation)\n   1 & 2 & 3 & 4 &   1 & 2 & 3 & 4 &\ne|-----------------|-----------------|\nB|----/3-3-3-3-3---|-----------------|\nG|----/4-4-4-4-4---|-2-0-------------|\nD|-----------------|-----2-0---------|\nA|-----------------|---------2-0-----|\nE|-0---------------|-------------3-0-|"
+      },
+      {
+        "section": "Verse",
+        "chords": "(E7) ×8 | E7 E7 C C | A A E7 E7",
+        "shapes": "020100 020100 020100 -32010 -32010 -02220 -02220 020100 020100",
+        "hint": "16 bars in 2 bar pieces. Sing 2 bars on E7 and the riff answers for 2, twice. Then sing straight through E7, C and A, and the riff closes it. Riff bars are still E7.",
+        "tab": "Strum, one bar (own suggestion)\n1 . 2 & . & 4 &\nD   D U   U D U"
+      },
+      {
+        "section": "Break",
+        "chords": "(E7) ×8 | E7 E7 C C | A A E7 E7",
+        "shapes": "020100 020100 020100 -32010 -32010 -02220 -02220 020100 020100",
+        "hint": "16 bars, a verse with no words. Guitar solo on the record. Strum it and play the riff where it falls, or cut it to 8 bars of riff when solo."
+      },
+      {
+        "section": "Outro",
+        "chords": "(E7) ×8",
+        "shapes": "020100",
+        "hint": "8 bars of riff. The record fades and runs longer. Solo, stop on one hard E7."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Verse ×2",
+      "Break",
+      "Verse",
+      "Outro"
+    ]
+  },
+  "54-move-it-on-over": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "B7 B7 E E",
+        "shapes": "-21202 -21202 022100 022100",
+        "hint": "4 bars before the first verse, a guitar lick on the record. Boom-chick it. Best fit, not checked by ear."
+      },
+      {
+        "section": "Verse",
+        "chords": "E E E E7 | A A E E | B7 B7 E E",
+        "shapes": "022100 022100 022100 020100 -02220 -02220 022100 022100 -21202 -21202 022100 022100",
+        "hint": "12 bars, one chord per bar. Story lines over the first 4 bars, the move it on over hook on A and E, the dog line on B7, then 2 bars of E with no words. Last verse: hit E once more and stop.",
+        "tab": "Boom-chick, one bar of E (own suggestion)\n   1     2     3     4\ne|-------0-----------0-----|\nB|-------0-----------0-----|\nG|-------1-----------1-----|\nD|-------2-----------2-----|\nA|-------------2-----------|\nE|-0-----------------------|\nWalk up to A in bar 4: low E string 0, strum, 2, 4"
+      },
+      {
+        "section": "Break",
+        "chords": "E E E E7 | A A E E | B7 B7 E E",
+        "shapes": "022100 022100 022100 020100 -02220 -02220 022100 022100 -21202 -21202 022100 022100",
+        "hint": "12 bars with no words, after verses 3 and 5. The band solos here on the record. Keep the boom-chick going, or skip the breaks when solo."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Verse ×3",
+      "Break",
+      "Verse ×2",
+      "Break",
+      "Verse ×2"
+    ]
+  },
+  "55-bad-bad-leroy-brown": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "(G) ×7 D7",
+        "shapes": "320003 --0212",
+        "hint": "8 bars: 7 of G and 1 of D7. Piano boogie on the record. Play the low string boogie or a plain swung G. Count is a best fit.",
+        "tab": "Low string boogie on G (own adaptation)\n   1 & 2 & 3 & 4 &\nG|-0-0-0-0-0-0-0-0-|\nD|-0-0-2-2-0-0-2-2-|\nA|-2-2-2-2-2-2-2-2-|\nE|-3-3-3-3-3-3-3-3-|"
+      },
+      {
+        "section": "Verse",
+        "chords": "G G A7 A7 | B7 C D7 C G D7",
+        "shapes": "320003 320003 -02020 -02020 -21202 -32010 --0212 -32010 320003 --0212",
+        "hint": "8 bars. One bar each up to the C, then D7 and C share bar 7 and G and D7 share bar 8, 2 beats apiece. Verses 1 to 3 go round twice, verse 4 once.",
+        "tab": "Shuffle strum, one bar (own suggestion)\n1 . 2 & 3 . 4 &\nB   D U B   D U      B = bass note, swing the eighths"
+      },
+      {
+        "section": "Chorus",
+        "chords": "G G A7 A7 | B7 C D7 C G D7",
+        "shapes": "320003 320003 -02020 -02020 -21202 -32010 --0212 -32010 320003 --0212",
+        "hint": "8 bars, same chords as the verse. Dig in here. The very last chorus ends on G with no D7 and goes straight to the tag."
+      },
+      {
+        "section": "Tag",
+        "chords": "B7 C D7 C G",
+        "shapes": "-21202 -32010 --0212 -32010 320003",
+        "hint": "4 bars. The last line of the chorus once more: B7, C, then D7 and C sharing a bar, then hold G and stop. Ending not checked by ear."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Verse ×2",
+      "Chorus",
+      "Verse ×2",
+      "Chorus",
+      "Verse ×2",
+      "Chorus",
+      "Verse",
+      "Chorus ×2",
+      "Tag"
+    ]
+  },
+  "56-on-the-road-again": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "(E G A) ×4",
+        "shapes": "022100 320003 -02220",
+        "hint": "8 bars, four cells. One cell is 2 bars: E for a bar and a half, then G and A for one beat each. Let the low E ring alone for the first cell if you like.",
+        "tab": "Boogie cell, 2 bars\n      1 & 2 & 3 & 4 &   1 & 2 & 3 & 4 &\nA|----2-2-4-2-2-2-4-2-|-2-2-4-2-----0---|\nE|----0-0-0-0-0-0-0-0-|-0-0-0-0-3-------|"
+      },
+      {
+        "section": "Verse",
+        "chords": "(E G A) ×6",
+        "shapes": "022100 320003 -02220",
+        "hint": "12 bars, six cells. Three sung lines, two cells each. The G and A kick lands after the words, in the gap. Same for all six verses."
+      },
+      {
+        "section": "Harmonica break",
+        "chords": "(E G A) ×12",
+        "shapes": "022100 320003 -02220",
+        "hint": "24 bars on the chart, harmonica on the record. Hum it, whistle it, or ride the boogie. Cut it to 6 cells when you are alone.",
+        "tab": "Break lick, one bar (own lick)\n      1 & 2 & 3 & 4 &\nG|------------0-2-0---|\nD|--------0-2-------2-|\nE|----0-0-------------|"
+      },
+      {
+        "section": "Outro",
+        "chords": "(E G A) ×4",
+        "shapes": "022100 320003 -02220",
+        "hint": "8 bars, four cells, getting quieter. Hold a last E and let it ring out."
+      }
+    ],
+    "form": [
+      "Intro",
+      "Verse ×3",
+      "Harmonica break",
+      "Verse ×3",
+      "Outro"
+    ]
+  },
+  "57-you-never-can-tell": {
+    "sections": [
+      {
+        "section": "Intro",
+        "chords": "(A) ×4",
+        "shapes": "-02220",
+        "hint": "4 bars of boom-chick on A. Piano on the record. Bass on 1 and 3, strum after each.",
+        "tab": "Boom-chick, one bar (bass alternates A string, low E string)\n1 & 2 & 3 & 4 &\nB   D U B   D U"
+      },
+      {
+        "section": "Verse",
+        "chords": "(A) ×6 | (E7) ×8 | (A) ×2",
+        "shapes": "-02220 020100 -02220",
+        "hint": "16 bars. The change to E7 comes at the end of the second sung line. Stay on E7 through lines three and four, and the title line lands back on A. Walk the bass down in bar 6 and back up in bar 14.",
+        "tab": "Walk down in bar 6, walk up in bar 14 (own adaptation)\nA|-0---------|  A|---------0-|\nE|-----4-2-0-|  E|-0---2-4---|"
+      },
+      {
+        "section": "Break",
+        "chords": "(A) ×6 | (E7) ×8 | (A) ×2",
+        "shapes": "-02220 020100 -02220",
+        "hint": "One verse with no singing, piano solo on the record. Strum it with the fill, hum the tune, or skip it when solo."
+      },
+      {
+        "section": "Tag",
+        "chords": "(A) ×4",
+        "shapes": "-02220",
+        "hint": "4 bars of A. The record fades. Solo, play the fill once more and stop on A."
+      },
+      {
+        "section": "Fills",
+        "chords": "",
+        "hint": "Bar 15 of each verse, in the gap after the title line. Stands in for the piano. Own fill, not the record.",
+        "tab": "Verse end fill on A\n   1 & 2 & 3 & 4 &\ne|---------0-------|\nB|-----1h2---2-----|\nG|-------------2---|\nD|---------------2-|\nA|-0---------------|"
+      }
+    ],
+    "form": [
+      "Intro",
+      "Verse ×3",
+      "Break",
+      "Verse ×2",
+      "Tag"
+    ]
   }
 }

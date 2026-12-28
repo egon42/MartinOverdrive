@@ -1,0 +1,64 @@
+On the Road Again — Canned Heat
+Track: hand written solo acoustic arrangement, E
+Tuning (high→low): E B G D A E, 4/4 boogie, about 130 bpm
+Legend: D down strum · U up strum · x muted strum · . rest
+
+Why hand written: the record is a drone, a harmonica and a band sitting on one
+E boogie. Songsterr 27858 is a human transcription, but its parts are split
+across two electric guitars, a bass and a tambura track. This is the same idea
+boiled down for one acoustic: the E boogie on the low strings with the G and A
+kick every second bar. Full section order lives on the Chords tab and the cheat
+card.
+
+
+THE SHAPES
+      E     G     A
+e|----0-----3-----0----|
+B|----0-----0-----2----|
+G|----1-----0-----2----|
+D|----2-----0-----2----|
+A|----2-----2-----0----|
+E|----0-----3----------|
+
+
+THE BOOGIE CELL - 2 bars, the whole song
+Two strings, all down strokes, palm resting on the bridge. The kick is two
+single bass notes: G on beat 3 and A on beat 4 of the second bar.
+
+   bar 1               bar 2
+      1 & 2 & 3 & 4 &   1 & 2 & 3 & 4 &
+A|----2-2-4-2-2-2-4-2-|-2-2-4-2-----0---|
+E|----0-0-0-0-0-0-0-0-|-0-0-0-0-3-------|
+      E                 E       G   A
+
+
+STRUMMED CELL - same thing with full chords
+Easier to sing over. One strum each for G and A, then back to E on beat 1.
+
+   bar 1               bar 2
+      1 & 2 & 3 & 4 &   1 & 2 & 3 & 4 &
+      D   D U   U D U   D   D U D   D
+      E                 E       G   A
+
+
+LEARNING VERSION - no kick at all
+Thumb or pick on the open low E, four to the bar, and sing. The drone is the
+song. Add the kick back once the words sit.
+
+      1   2   3   4
+E|----0---0---0---0---|
+
+
+DRONE TRICK
+Let the open B and high E strings ring over everything, even under the G and A
+bass notes. That open ring stands in for the tambura on the record.
+
+
+BREAK LICK - one bar, loop it under a hum (own lick, not the record)
+E minor pentatonic in open position.
+
+      1 & 2 & 3 & 4 &
+G|------------0-2-0---|
+D|--------0-2-------2-|
+A|--------------------|
+E|----0-0-------------|

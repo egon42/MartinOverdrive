@@ -169,5 +169,91 @@
     "bpm": 78,
     "note": "Songsterr 23723 marks 78 and audio analysis of both the 1973 studio and 1976 Live Bullet cuts lands between about 75 and 79. 95 bars at 78 is about 4:52 against 5:11 and 5:06, so the records carry a longer tail or intro than the chart. Slow straight eighths.",
     "confidence": "medium"
+  },
+  "42-one-piece-at-a-time": {
+    "bpm": 103,
+    "note": "ChordU reads 103.25, AcousticBrainz 103 and Karaoke Version about 103 for the 1976 single. Count it as 4/4 with a bass note on every beat and a strum on every and. 100 charted bars land at 3:53 against a 4:04 record, so allow for extra turnaround bars and the fade. Straight train beat.",
+    "confidence": "high"
+  },
+  "43-la-grange-boom-boom": {
+    "bpm": 160,
+    "feel": "shuffle",
+    "note": "One tempo for the whole medley. La Grange sits around 160 on the record and Boom Boom is in the same neighbourhood, both swung. Best fit, not measured: tap your own and it will be saved.",
+    "confidence": "low"
+  },
+  "44-personal-jesus": {
+    "bpm": 124,
+    "note": "Good Guitarist and AcousticBrainz read 123, Audiokeychain 124, Songsterr 4064 marks 126. 100 bars at 124 is about 3:14 against the 3:20 record, and the last chord is held long. Songsterr writes straight eighths. The Depeche Mode original is a shuffle and the Cash cut may keep some of that lope, so no feel is set: follow the record.",
+    "confidence": "medium"
+  },
+  "45-roadhouse-blues": {
+    "bpm": 120,
+    "feel": "shuffle",
+    "note": "Songsterr 6665 and the official Ultimate Guitar tab mark 120 with a triplet feel, and audio analysis reads 121. 122 bars at 120 is 4:04, which is the Morrison Hotel runtime exactly.",
+    "confidence": "high"
+  },
+  "46-i-m-a-man": {
+    "bpm": 128,
+    "note": "Songsterr 787055 marks 128 after 3 slower bass bars at 118, AcousticBrainz reads 129 and Hooktheory 130. 94 bars at 128 is about 2:56, which is the single. Straight feel with a sixteenth note push.",
+    "confidence": "medium"
+  },
+  "47-don-t-let-me-be-misunderstood": {
+    "bpm": 112,
+    "note": "Audio analysis sites read 111 to 112 and Hooktheory marks 116 to 118. 67 bars at 112 is about 2:24 against the 2:28 single, which fades on a repeating chorus. Straight eighths, medium tempo.",
+    "confidence": "medium"
+  },
+  "48-big-bad-john": {
+    "bpm": 86,
+    "note": "AcousticBrainz reads 86 and the Musicnotes sheet about 88. KaraFun reads about 173, which is the same pulse counted double. 60 bars at 86 lands at 2:47 against a 3:00 single, so the record runs a few bars longer than the chart. Slow and heavy, one spoken line per bar.",
+    "confidence": "medium"
+  },
+  "49-all-shook-up": {
+    "bpm": 148,
+    "feel": "shuffle",
+    "note": "Hooktheory marks 152 and audio analysis reads about 150. Other sites report half or odd values (74, 103), which are detection errors on the shuffle. 68 bars at 148 is about 1:50 against the 1:57 single, so either the record is a touch slower or the intro and tag are longer than charted.",
+    "confidence": "medium"
+  },
+  "50-ghost-riders-in-the-sky": {
+    "bpm": 110,
+    "note": "Karaoke Version reads 109 and AcousticBrainz 110 for the 1979 Silver recording. The chart is 112 bars, about 4:04 at 110, against a 3:45 record, so the record is about 9 bars shorter somewhere, most likely the break. Straight gallop, not a shuffle.",
+    "confidence": "medium"
+  },
+  "51-who-do-you-love": {
+    "bpm": 107,
+    "note": "A karaoke remake of the 1978 cut reads about 107 and calls it variable. Analysis of other Thorogood versions reads 103 to 116. Straight sixteenths, one Bo Diddley beat pattern per bar. 112 bars at 107 is about 4:11 against a 4:19 record, so the count is a best fit.",
+    "confidence": "medium"
+  },
+  "52-before-you-accuse-me": {
+    "bpm": 99,
+    "feel": "shuffle",
+    "note": "Two DJ analysis readings of the Unplugged track give 99.0 and 98.8. A published sheet marks 106 and the electric Journeyman cut is nearer 110. 88 bars at 99 is about 3:33 against 3:44 with applause. Medium shuffle, swung eighths.",
+    "confidence": "medium"
+  },
+  "53-green-river": {
+    "bpm": 141,
+    "note": "AcousticBrainz and two DJ analysis databases read about 141, and a karaoke listing says 142. Straight eighths with a swampy lean. 80 charted bars at 141 is about 2:16 against the 2:36 single, and the gap is the fade out vamp.",
+    "confidence": "medium"
+  },
+  "54-move-it-on-over": {
+    "bpm": 165,
+    "feel": "shuffle",
+    "note": "A karaoke listing reads about 167 and calls it variable. Published sheet music says moderate shuffle at 147, which is slower than the record. 165 makes the arithmetic work: a 4 bar intro plus nine 12 bar choruses is 112 bars, about 2:43, which is the single. Swung boom-chick, and a 1947 band drifts.",
+    "confidence": "medium"
+  },
+  "55-bad-bad-leroy-brown": {
+    "bpm": 148,
+    "feel": "shuffle",
+    "note": "Hooktheory and AcousticBrainz both read 148, published sheet music says about 150 and one tab says 144. Swung boogie eighths. 108 charted bars at 148 is about 2:55 against the 3:02 single, so the record ending runs a little longer than the chart.",
+    "confidence": "medium"
+  },
+  "56-on-the-road-again": {
+    "bpm": 130,
+    "note": "Three sources agree: a karaoke remake reads about 130, audio analysis of the album reads 129 to 130, and a theory chart marks 131. One chord site reads 65, which is the same pulse counted in half time. 112 bars at 130 is about 3:27 against the 3:33 single. Boogie feel. Swing was not confirmed, so the click is left straight.",
+    "confidence": "medium"
+  },
+  "57-you-never-can-tell": {
+    "bpm": 158,
+    "note": "Analysis sites read 78.5 to 80, which is the half time pulse, so 158 in 4/4. 104 bars at 158 is about 2:38 against the 2:43 single, which fades. The feel is bouncy with a light swing, but not a full shuffle.",
+    "confidence": "medium"
   }
 }

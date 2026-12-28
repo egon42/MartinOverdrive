@@ -1,0 +1,76 @@
+Bad, Bad Leroy Brown — Jim Croce (1973 ABC single)
+Track: hand written solo acoustic arrangement, G
+Tuning (high→low): E B G D A E, 4/4, shuffle (swing the eighths), about 148 bpm
+Legend: D down strum · U up strum
+
+Why hand written: the record is driven by a boogie piano, with Croce's acoustic strummed
+underneath and a second guitar picking fills, so there is no one guitar part to copy.
+Songsterr declined automated access. This is a strummed arrangement of the changes with
+a simple low string boogie for the intro. It is not a transcription.
+
+
+THE SHAPES
+      G     A7    B7    C     D7
+e|----3-----0-----2-----0-----2----|
+B|----0-----2-----0-----1-----1----|
+G|----0-----0-----2-----0-----2----|
+D|----0-----2-----1-----2-----0----|
+A|----2-----0-----2-----3----------|
+E|----3----------------------------|
+
+
+SHUFFLE STRUM - one bar of G, then one of A7
+Bass note on 1 and 3, down up after each. Swing it: long, short, long, short.
+
+      1  &  2  &  3  &  4  &    1  &  2  &  3  &  4  &
+e|----------3--3--------3--3--|-------0--0--------0--0--|
+B|----------0--0--------0--0--|-------2--2--------2--2--|
+G|----------0--0--------0--0--|-------0--0--------0--0--|
+D|----------------0-----------|-------------2-----------|
+A|----------------------------|-0-----------------------|
+E|----3-----------------------|-------------------------|
+      D     D  U  D     D  U    D     D  U  D     D  U
+      G                         A7
+
+
+INTRO BOOGIE - stands in for the piano, low strings only
+Hold the bottom of a G chord and add the ring finger on the D string at fret 2 on
+beats 2 and 4. Seven bars of this, then one bar of D7.
+
+      1  &  2  &  3  &  4  &
+G|----0--0--0--0--0--0--0--0--|
+D|----0--0--2--2--0--0--2--2--|
+A|----2--2--2--2--2--2--2--2--|
+E|----3--3--3--3--3--3--3--3--|
+      G     G6    G     G6
+
+
+THE TURNAROUND - bars 7 and 8 of every pass, the only quick changes
+D7 and C for 2 beats each, then G and D7 for 2 beats each. Down strums while learning.
+
+      1     2     3     4       1     2     3     4
+e|----2-----2-----0-----0-----|-3-----3-----2-----2-----|
+B|----1-----1-----1-----1-----|-0-----0-----1-----1-----|
+G|----2-----2-----0-----0-----|-0-----0-----2-----2-----|
+D|----0-----0-----2-----2-----|-0-----0-----0-----0-----|
+A|----------------3-----3-----|-2-----2-----------------|
+E|----------------------------|-3-----3-----------------|
+      D7          C             G           D7
+
+
+THE 8 BAR CELL - verse and chorus are the same
+| G  | G  | A7 | A7 |
+| B7 | C  | D7 C | G D7 |
+
+The D7 at the end of bar 8 pushes you into the next pass. Leave it out the very last
+time and go to the tag.
+
+
+SECTION MAP
+Intro    8 bars: 7 of G, 1 of D7
+Verse    8 bars a pass. Verses 1, 2 and 3 are two passes each, verse 4 is one.
+Chorus   8 bars, same chords
+Tag      4 bars: B7, C, D7 and C, then hold G
+
+Full form: Intro, V1 twice, Chorus, V2 twice, Chorus, V3 twice, Chorus, V4, Chorus,
+Chorus, Tag. 108 bars at 148 bpm is about 2:55. The single runs 3:02.

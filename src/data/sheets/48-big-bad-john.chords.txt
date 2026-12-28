@@ -1,0 +1,71 @@
+Standard (EADGBE)
+Key: G major, no capo (G per the chord charts, not confirmed by ear. The record lifts a half step late on, which this chart leaves out)
+
+(form sheet: section cues only, not a full lyric sheet. The verses are spoken, one line per bar.)
+
+(slow 86. The verse bar is a vamp: G for three beats and a quick F on beat 4 that falls back to G. A spoken verse is 4 of those bars. The refrain is 4 bars, one chord each. 60 bars at 86 is about 2:47 against the 3:00 single, so the record has 4 or 5 more bars somewhere (intro, fade or a longer refrain). The record steps up to A flat for verses 6 to 8. Solo, stay in G.)
+
+[Intro - 4 bars of the vamp]
+G F G F G F G F
+
+[Verse 1 - 4 bars, spoken]
+V1: the size of the man
+
+G F G F G F G F
+
+[Refrain - 4 bars, the Big John hook]
+sing it low, let the last G fall back into the vamp
+
+Em C D G
+
+[Verse 2 - 4 bars]
+V2: the quiet loner nobody knew
+
+G F G F G F G F
+
+[Verse 3 - 4 bars]
+V3: the New Orleans rumor
+
+G F G F G F G F
+
+[Refrain - 4 bars]
+Em C D G
+
+[Verse 4 - 4 bars]
+V4: the cave-in
+
+G F G F G F G F
+
+[Verse 5 - 4 bars]
+V5: John holds up the timber
+
+G F G F G F G F
+
+[Refrain - 4 bars]
+Em C D G
+
+[Verse 6 - 4 bars, the record lifts to A flat here]
+V6: twenty men climb out
+
+G F G F G F G F
+
+[Verse 7 - 4 bars]
+V7: the second collapse
+
+G F G F G F G F
+
+[Refrain - 4 bars]
+Em C D G
+
+[Verse 8 - 4 bars, quieter]
+V8: the closed mine and the marker
+
+G F G F G F G F
+
+[Refrain - 4 bars, last one]
+Em C D G
+
+[Outro - 4 bars of the vamp]
+G F G F G F G F
+
+(the record fades on the vamp. Solo, slow the last bar and stop on G.)

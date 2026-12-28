@@ -1,0 +1,95 @@
+Personal Jesus — Johnny Cash
+Track: hand written solo acoustic arrangement, E minor, no capo
+Tuning (high to low): E B G D A E, 4/4, about 124 bpm with a bluesy lope
+Legend: p pull-off, x muted strum, . rest
+
+Why hand written: the Cash cut is already one acoustic guitar riff under a voice, so
+this stays close to it. The riff and the chord order are simplified from Songsterr
+4064 (a human transcription, acoustic guitar on track 1). The bends and ghost notes
+are left out. Full section order lives on the Chords tab and the cheat card.
+
+
+THE SHAPES
+      Em    Am    G     D     C     F#7   Fmaj7
+e|----0-----0-----3-----2-----0-----0-----0----|
+B|----0-----1-----0-----3-----1-----0-----0----|
+G|----0-----2-----0-----2-----0-----3-----2----|
+D|----2-----2-----0-----0-----2-----4-----3----|
+A|----2-----0-----2-----------3-----4-----3----|
+E|----0-----------3-----------------2-----1----|
+
+F#7 and Fmaj7 are one grip: an E major shape slid up 2 frets, then 1 fret, with the
+top two strings left open. No barre.
+
+
+THE RIFF - 2 bars, and it is most of the song
+Low three strings only. Fret 2 on the A and D strings stays down the whole time.
+The 3 is your ring finger on the low E string, pulled off to the open string.
+
+      1  &  2  &  3  &  4  &        1  &  2  &  3  &  4  &
+D|----------------2-----------|-----------------2-----------|
+A|-------------2--2--------2--|-----2--2-----2--2--------2--|
+E|----0-----3p-0--------3p-0--|-----0--0--3p-0--------3p-0--|
+      Em
+
+
+LEARNING VERSION - Em strum with the same bass move
+Use this while the singing is still new. Thumb the low G on beat 2, strum the rest.
+
+      1  &  2  &  3  &  4  &
+e|----------------0-----0--0--|
+B|----------------0-----0--0--|
+G|----------------0-----0--0--|
+D|----------------2-----2--2--|
+A|-------------2--2-----2--2--|
+E|----0-----3p-0--------------|
+      Em
+
+
+CHORUS TURN - bars 7 and 8 of each chorus half
+Am for a bar, then the bass walks G to F# and drops into the riff.
+
+      1  &  2  &  3  &  4  &        1  &  2  &  3  &  4  &
+B|----------1-----1-----1--1--|-----------------------------|
+G|----------2-----2-----2--2--|--------0-----0-----0-----0--|
+D|----------2-----2-----2--2--|--------0-----0-----0-----0--|
+A|----0-----------------------|-----------------------------|
+E|----------------------------|-----3-----3-----2-----2-----|
+      Am                            G           F#
+
+
+VERSE - bars 3 to 6
+One strum bar each of G, D and Am, then Em and C for 2 beats each. Riff after.
+
+      1     2  &     &  4  &
+e|----3-----3--3-----3--3--3--|
+B|----0-----0--0-----0--0--0--|
+G|----0-----0--0-----0--0--0--|
+D|----0-----0--0-----0--0--0--|
+A|----2-----2--2-----2--2--2--|
+E|----3-----------------------|
+      G     same strum on D and Am
+
+      1     2     3     4
+e|----0-----0-----0-----0-----|
+B|----0-----0-----1-----1-----|
+G|----0-----0-----0-----0-----|
+D|----2-----2-----2-----2-----|
+A|----2-----2-----3-----3-----|
+E|----0-----0-----------------|
+      Em          C
+
+
+REACH OUT - stabs, 2 bars, then 2 bars of riff
+Miss beat 1, then hit. Let the open strings ring against the slid shape.
+
+      1  &  2  &  3  &  4  &        1  &  2  &  3  &  4  &
+e|-------0--0-----0-----0--0--|--------0--0-----0-----0-----|
+B|-------0--0-----0-----0--0--|--------0--0-----0-----0-----|
+G|-------3--3-----3-----3--3--|--------2--2-----2-----2-----|
+D|-------4--4-----4-----4--4--|--------3--3-----3-----3-----|
+A|-------4--4-----4-----4--4--|--------3--3-----3-----3-----|
+E|-------2--2-----2-----2--2--|--------1--1-----1-----1-----|
+      F#7                           Fmaj7
+
+Ending: one slow strum of F#7, one of Fmaj7, then Em and let it die.

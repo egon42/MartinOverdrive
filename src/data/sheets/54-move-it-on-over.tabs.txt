@@ -1,0 +1,79 @@
+Move It on Over — Hank Williams (1947 MGM single)
+Track: hand written solo acoustic arrangement, E
+Tuning (high→low): E B G D A E, 4/4, country shuffle, about 165 bpm
+Legend: bass notes fall on 1 and 3, chord strums on 2 and 4
+
+Why hand written: the record is Hank's strummed acoustic buried under a studio band of
+electric guitar, steel, fiddle and bass, so there is no single guitar part to copy.
+Songsterr only lists a chords page for it. This is a boom-chick rhythm part built on
+the 12 bar changes with two bass walks. It is not a transcription.
+
+
+THE SHAPES
+      E     E7    A     B7
+e|----0-----0-----0-----2----|
+B|----0-----0-----2-----0----|
+G|----1-----1-----2-----2----|
+D|----2-----0-----2-----1----|
+A|----2-----2-----0-----2----|
+E|----0-----0----------------|
+
+
+BOOM-CHICK - bass note, strum, other bass note, strum
+One bar of each chord. Count it in 4 and swing it a little. Down strums only.
+
+      1     2     3     4       1     2     3     4       1     2     3     4
+e|----------0-----------0-----|-------0-----------0-----|-------2-----------2-----|
+B|----------0-----------0-----|-------2-----------2-----|-------0-----------0-----|
+G|----------1-----------1-----|-------2-----------2-----|-------2-----------2-----|
+D|----------2-----------2-----|-------2-----------2-----|-------1-----------1-----|
+A|----------------2-----------|-0-----------------------|-2-----------------------|
+E|----0-----------------------|-------------0-----------|-------------2-----------|
+      E                         A                         B7
+
+On B7 the second bass note is the low E string at fret 2: move the middle finger over
+and back. If that trips you, hit the A string both times.
+
+
+WALK UP TO A - bar 4 of the verse
+Bass note, E7 strum, then walk the low E string up 2 and 4 and land on the A chord.
+
+      1     2     3     4       1     2     3     4
+e|----------0-----------------|-------0-----------0-----|
+B|----------0-----------------|-------2-----------2-----|
+G|----------1-----------------|-------2-----------2-----|
+D|----------0-----------------|-------2-----------2-----|
+A|----------------------------|-0-----------------------|
+E|----0-----------2-----4-----|-------------0-----------|
+      E7                        A
+
+
+WALK UP TO B7 - bar 8 of the verse
+Same idea on the A string: open, fret 1, and the B7 bass note is fret 2.
+
+      1     2     3     4       1     2     3     4
+e|----------0-----------------|-------2-----------2-----|
+B|----------0-----------------|-------0-----------0-----|
+G|----------1-----------------|-------2-----------2-----|
+D|----------2-----------------|-------1-----------1-----|
+A|----------------0-----1-----|-2-----------------------|
+E|----0-----------------------|-------------2-----------|
+      E                         B7
+
+
+THE 12 BARS
+| E  | E  | E  | E7 |    two story lines
+| A  | A  | E  | E  |    the hook, twice
+| B7 | B7 | E  | E  |    the dog line, then 2 bars to breathe
+
+Change to A exactly as the hook starts. Bars 11 and 12 have no words.
+
+
+SECTION MAP
+Intro   4 bars: B7, B7, E, E (best fit, not checked by ear)
+Verse   12 bars, seven of them
+Break   12 bars with no words, after verse 3 and after verse 5
+
+Full form: Intro, V1, V2, V3, Break, V4, V5, Break, V6, V7.
+112 bars at 165 bpm is about 2:43, which matches the single.
+Ending: land on E in bar 11 of the last verse, hit it once more and stop.

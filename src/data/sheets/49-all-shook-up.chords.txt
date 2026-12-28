@@ -1,0 +1,60 @@
+Standard (EADGBE)
+Key: A (the record is B flat, so capo 1 to play along)
+
+(form sheet: section cues only, not a full lyric sheet. One chord per bar.)
+
+(three chords and a shuffle. A verse is 10 bars: 6 bars of A, a stop on D, a stop on E, then 2 bars of A. The bridge is 8 bars. 68 bars at 148 is about 1:50 against a 1:57 single, so the intro or the tag runs longer on the record. Bar counts are a best fit, not counted against the record.)
+
+[Intro - 4 bars, just the shuffle]
+A A A A
+
+[Verse 1 - 10 bars, stops on the D and the E]
+V1: the symptoms, itchy and acting strange
+
+A A A A A A
+
+D E A A
+
+[Verse 2 - 10 bars]
+V2: shaky hands, weak knees
+
+A A A A A A
+
+D E A A
+
+[Bridge 1 - 8 bars]
+B1: do not ask, mixed up but feeling fine
+
+D D A A
+
+D D E E
+
+[Verse 3 - 10 bars]
+V3: her touch and her kiss
+
+A A A A A A
+
+D E A A
+
+[Bridge 2 - 8 bars]
+B2: tongue tied, shaking inside
+
+D D A A
+
+D D E E
+
+[Verse 4 - 10 bars]
+V4: the only cure
+
+A A A A A A
+
+D E A A
+
+[Tag - 4 bars, twice]
+the title hook again, both times
+
+D E A A
+
+D E A A
+
+(hit the last A once and stop.)

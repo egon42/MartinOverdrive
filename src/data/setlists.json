@@ -49,6 +49,32 @@
         "41-turn-the-page",
         "37-rusty-cage"
       ]
+    },
+    {
+      "id": "acousticfire",
+      "name": "AcousticFire",
+      "description": "Fireside jam with the brothers: blues, boogie and Cash, strummed and sung low.",
+      "songIds": [
+        "37-rusty-cage",
+        "41-turn-the-page",
+        "36-sixteen-tons",
+        "42-one-piece-at-a-time",
+        "43-la-grange-boom-boom",
+        "44-personal-jesus",
+        "45-roadhouse-blues",
+        "46-i-m-a-man",
+        "47-don-t-let-me-be-misunderstood",
+        "48-big-bad-john",
+        "49-all-shook-up",
+        "50-ghost-riders-in-the-sky",
+        "51-who-do-you-love",
+        "52-before-you-accuse-me",
+        "53-green-river",
+        "54-move-it-on-over",
+        "55-bad-bad-leroy-brown",
+        "56-on-the-road-again",
+        "57-you-never-can-tell"
+      ]
     }
   ]
 }

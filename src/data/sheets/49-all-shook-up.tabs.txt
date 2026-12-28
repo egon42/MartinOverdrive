@@ -1,0 +1,81 @@
+All Shook Up — Elvis Presley (1957 single)
+Track: hand written solo acoustic arrangement, charted in A
+Tuning (high→low): E B G D A E, 4/4, swing the eighths, about 148 bpm
+Legend: D down strum, U up strum, x muted slap, . rest
+
+Why hand written: the record is piano, upright bass and Elvis slapping the back of
+his guitar, so there is no guitar part worth copying. Songsterr declined automated
+access, so nothing there was checked. This is a shuffle rhythm part built on the
+song's three chords, not a transcription.
+
+Capo 1 if you want to play along with the record (puts these shapes in B flat).
+
+
+THE SHAPES
+      A     D     E
+e|----0-----2-----0----|
+B|----2-----3-----0----|
+G|----2-----2-----1----|
+D|----2-----0-----2----|
+A|----0-----------2----|
+E|----------------0----|
+
+
+SLAP STRUM - the main groove
+The x is the strumming hand landing flat on the strings on beats 2 and 4. That
+stands in for the slapped guitar back on the record. Swing it.
+
+      1  &  2  &  3  &  4  &
+      D     x  U  D     x  U
+
+
+BOOGIE SHUFFLE - two strings, for the intro and when you want more drive
+Open string plus the next string up, ring finger reaching fret 4 on beats 2 and 4.
+
+      1  &  2  &  3  &  4  &
+D|----2--2--4--2--2--2--4--2--|
+A|----0--0--0--0--0--0--0--0--|
+      A
+
+      1  &  2  &  3  &  4  &
+G|----2--2--4--2--2--2--4--2--|
+D|----0--0--0--0--0--0--0--0--|
+      D
+
+      1  &  2  &  3  &  4  &
+A|----2--2--4--2--2--2--4--2--|
+E|----0--0--0--0--0--0--0--0--|
+      E
+
+
+THE STOPS - bars 7 and 8 of every verse
+One hit of D, choke it. One hit of E, choke it. Sing the title line in the gaps,
+then 2 bars of A with the groove back in.
+
+      1     2     3     4       1     2     3     4
+e|----2-----x-----------------|-0-----x-----------------|
+B|----3-----x-----------------|-0-----x-----------------|
+G|----2-----x-----------------|-1-----x-----------------|
+D|----0-----x-----------------|-2-----x-----------------|
+A|----------------------------|-2-----x-----------------|
+E|----------------------------|-0-----x-----------------|
+      D                         E
+
+
+WALK INTO THE BRIDGE - last bar of A before each bridge
+Own adaptation, not the record.
+
+      1     2     3     4       1
+D|----------------------------|-0------|
+A|----0-----2-----3-----4-----|--------|
+      A     B     C     C#      D
+
+
+SECTION MAP
+Intro    4 bars of A
+Verse    10 bars: 6 of A, stop on D, stop on E, 2 of A
+Bridge   8 bars: D D A A, D D E E
+Tag      4 bars: D E A A, twice, then one last A and stop
+
+Full form: Intro, V1, V2, Bridge, V3, Bridge, V4, Tag, Tag.
+68 bars at 148 bpm is about 1:50. The single runs 1:57.

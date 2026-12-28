@@ -1,0 +1,95 @@
+La Grange / Boom Boom — ZZ Top / John Lee Hooker
+Track: hand written solo acoustic medley, both songs in A
+Tuning (high→low): E B G D A E, 4/4, shuffle (swing the eighths), about 160 bpm
+Legend: D down strum · U up strum · . palm mute · h hammer-on
+
+Why hand written: this is your own medley, not either record. La Grange is in A on
+the record. Boom Boom is in F on the record and is usually taught in E shapes with a
+capo on 1. Here the Boom Boom riff is moved to A so nothing has to change between the
+songs: no capo, same key, same shuffle. The riffs are simplified for open position and
+written from the well known shape of each one, so check the rhythm against the records.
+
+
+THE SHAPES
+      A5    A     D     E
+e|----------0-----2-----0----|
+B|----------2-----3-----0----|
+G|----2-----2-----2-----1----|
+D|----2-----2-----0-----2----|
+A|----0-----0-----------2----|
+E|----------------------0----|
+
+If you strum La Grange instead of riffing it, use Am. The C in the riff is what makes
+it sound minor.
+
+
+LA GRANGE RIFF - one bar, and it is the whole first half
+Two hits of A5, then C and D as single notes. Palm mute it for the quiet part.
+
+   1  &  2  &  3  &  4  &
+G|-2-----2-----------------|
+D|-2-----2-----------0-----|
+A|-0-----0-----3-----------|
+   A5    A5    C     D
+
+Hammer-on version of the last two notes, if you want more growl:
+
+A|-0-----0-----3h5---------|
+
+
+THE SWITCH - where La Grange turns into Boom Boom
+The La Grange riff ends A, C, D. The Boom Boom riff starts A, C, D and keeps going up:
+A C D E G A. So play one last La Grange bar, and on the next bar let it climb.
+This climb is a simplified version. Hooker's own lick goes up the same three notes and
+then turns back down to the root, so swap that in later if you want it closer.
+
+   last La Grange bar         Boom Boom riff
+   1  &  2  &  3  &  4  &    2  &  3  &  4  &    1
+e|-------------------------|---------------------0--|
+B|-------------------------|---------------------2--|
+G|-2-----2-----------------|-------------0--2----2--|
+D|-2-----2-----------0-----|-------0--2----------2--|
+A|-0-----0-----3-----------|-0--3----------------0--|
+   A5    A5    C     D       A  C  D  E  G  A    A
+
+
+BOOM BOOM RIFF ON EACH CHORD
+Six climbing notes from beat 2, landing on one stab of the chord on beat 1 of the next
+bar. Then stop and sing over the rest of that bar. Riff bar, sung bar, riff bar, sung
+bar. Best fit from lesson charts, not checked against the record: trust your ear.
+
+On A (bars 1 to 4, 7 to 8, 11 to 12)
+   2  &  3  &  4  &    1
+e|---------------------0--|
+B|---------------------2--|
+G|-------------0--2----2--|
+D|-------0--2----------2--|
+A|-0--3----------------0--|
+
+On D (bars 5 to 6, and bar 10)
+   2  &  3  &  4  &    1
+e|---------------------2--|
+B|-------------1--3----3--|
+G|-------0--2----------2--|
+D|-0--3----------------0--|
+
+On E (bar 9)
+   2  &  3  &  4  &    1
+e|---------------------0--|
+B|---------------------0--|
+G|---------------------1--|
+D|-------------0--2----2--|
+A|-------0--2----------2--|
+E|-0--3----------------0--|
+
+The three riffs are one shape. Move it over a string and it fits the next chord (on
+the B string it sits one fret higher).
+Bars 9 and 10 are one bar each, so there is no sung hole there: riff into E, riff into
+D, then home to A.
+
+
+BOOM BOOM BOOGIE - the verses with no stops
+Plain shuffle strum on the 12 bars. Lean on beats 2 and 4.
+
+   1  &  2  &  3  &  4  &
+   D     D  U  D     D  U

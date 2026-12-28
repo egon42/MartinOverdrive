@@ -1,0 +1,82 @@
+One Piece at a Time — Johnny Cash (1976 Columbia single)
+Track: hand written solo acoustic arrangement, charted in E
+Tuning (high→low): E B G D A E, 4/4, straight boom-chick, about 103 bpm
+Legend: boom = bass note on the beat · chick = short strum on the "and"
+
+Why hand written: no tab of the record was imported, and the record's lead licks are
+an electric part that does not carry on one acoustic. So this is a boom-chick
+arrangement built on the song's three chords, not a transcription. The bass walks
+below are my own, in the Cash style. They are not the lick on the record.
+
+Capo 1 if you want to play along with the record (puts these shapes in F).
+
+
+THE SHAPES
+      E     A     B7
+e|----0-----0-----2----|
+B|----0-----2-----0----|
+G|----1-----2-----2----|
+D|----2-----2-----1----|
+A|----2-----0-----2----|
+E|----0----------------|
+
+
+BOOM-CHICK - one bar of each chord, and that is the whole song
+Bass note on every beat, a short strum of the top three strings on every "and".
+The bass alternates root, fifth, root, fifth.
+
+      1  &  2  &  3  &  4  &
+e|-------0-----0-----0-----0--|
+B|-------0-----0-----0-----0--|
+G|-------1-----1-----1-----1--|
+D|----------------------------|
+A|----------2-----------2-----|
+E|----0-----------0-----------|
+      E
+
+      1  &  2  &  3  &  4  &
+e|-------0-----0-----0-----0--|
+B|-------2-----2-----2-----2--|
+G|-------2-----2-----2-----2--|
+D|----------2-----------2-----|
+A|----0-----------0-----------|
+E|----------------------------|
+      A
+
+      1  &  2  &  3  &  4  &
+e|-------2-----2-----2-----2--|
+B|-------0-----0-----0-----0--|
+G|-------2-----2-----2-----2--|
+D|----------------------------|
+A|----2-----------2-----------|
+E|----------2-----------2-----|
+      B7   (middle finger hops from the A string to the low E string, fret 2)
+
+
+BASS WALKS - optional, in place of beats 3 and 4
+Drop the strum and walk into the next chord. Use them in the gaps, not under words.
+
+  E up to A            A up to B7           B7 down to E
+      3  &  4  | 1         3     4  | 1         3  &  4  | 1
+A|-------------|-0--   A|--0-----1--|-2--   A|--2--0-----|----
+E|----0--2--4--|----   E|-----------|----   E|--------4--|-0--
+      E  F# G#   A         A     A#   B         B  A  G#   E
+
+
+LEARNING VERSION - bass and one strum
+Use this while the talking is still new.
+
+      1     2     3     4
+e|----------0-----------0-----|
+B|----------0-----------0-----|
+G|----------1-----------1-----|
+D|----------------------------|
+A|----------------2-----------|
+E|----0-----------------------|
+      E
+
+
+SECTION MAP
+Every section is the same 4 bar cell: | E | A | B7 | E |
+Intro 4 bars. Verse 8 bars (cell twice). Chorus 8 bars. CB talk 8. Year list 8.
+Form: Intro, V1, V2, Chorus, V3 to V8, Chorus, CB talk, year list, stop on E.

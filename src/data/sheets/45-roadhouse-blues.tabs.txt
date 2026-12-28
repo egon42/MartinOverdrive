@@ -1,0 +1,92 @@
+Roadhouse Blues — The Doors (1970, Morrison Hotel)
+Track: hand written solo acoustic arrangement, E, no capo
+Tuning (high to low): E B G D A E, 4/4, shuffle the eighths, about 120 bpm
+Legend: h hammer-on, x muted strum, . rest
+
+Why hand written: the record is an electric boogie with harmonica, piano and a long
+solo. This keeps the E riff and the chorus stops and drops the rest. Riff, chords and
+bar counts are simplified from Songsterr 6665 (a human transcription, Krieger's guitar
+on track 1). Full section order lives on the Chords tab and the cheat card.
+
+
+THE SHAPES
+      E     E7    A     A7    B7    C7
+e|----0-----0-----0-----0-----2-----0----|
+B|----0-----0-----2-----2-----0-----1----|
+G|----1-----1-----2-----0-----2-----3----|
+D|----2-----0-----2-----2-----1-----2----|
+A|----2-----2-----0-----0-----2-----3----|
+E|----0-----0----------------------------|
+
+
+THE E RIFF - one bar, and it is every verse
+Six shuffled eighths on the open low E, palm resting on the bridge, then walk
+A, A#, B on the A string as one quick triplet on beat 4.
+
+      1  &  2  &  3  &  4  &
+A|----------------------0h1h2-|
+E|----0--0--0--0--0--0--------|
+      E
+
+Answer bar: same six notes, end on the D string instead. Swap the two as you like.
+
+      1  &  2  &  3  &  4  &
+D|----------------------0h-2--|
+E|----0--0--0--0--0--0--------|
+      E
+
+
+FULLER VERSION - boogie under the vocal
+When the single notes feel thin under your voice, play this. Index on fret 2 of the
+A string, ring finger taps fret 4.
+
+      1  &  2  &  3  &  4  &
+A|----2--2--4--4--2--2--4--4--|
+E|----0--0--0--0--0--0--0--0--|
+      E
+
+
+CHORUS - 6 bars of A
+The same boogie moved over one string.
+
+      1  &  2  &  3  &  4  &
+D|----2--2--4--4--2--2--4--4--|
+A|----0--0--0--0--0--0--0--0--|
+      A
+
+The record plays single notes here. Use it once you have the boogie down.
+
+      1  &  2  &  3  &  4  &
+D|----------------2-----4--2--|
+A|----0--0--3--4-----0--------|
+      A
+
+
+CHORUS STOP - bars 7 and 8
+A full bar of B7, then C7 for 2 beats, one hit of B7 and silence.
+
+      1  &  2  &  3  &  4  &        1     2     3     4
+e|----2--2--2--2--2--2--2--2--|-----0-----0-----2-----------|
+B|----0--0--0--0--0--0--0--0--|-----1-----1-----0-----------|
+G|----2--2--2--2--2--2--2--2--|-----3-----3-----2-----------|
+D|----1--1--1--1--1--1--1--1--|-----2-----2-----1-----------|
+A|----2--2--2--2--2--2--2--2--|-----3-----3-----2-----------|
+E|----------------------------|-----------------------------|
+      B7                            C7          B7    .
+
+Last chorus: hold B7 for both bars, then land on E. The record climbs C7, C#7, D7,
+D#7 in the last 2 beats. To copy it, slide the C7 grip up a fret at a time and
+strum only the A, D, G and B strings.
+
+
+SECTION MAP
+Intro        12 bars of the E riff (4 is plenty alone)
+Verse        12 bars, all E
+Break        4 bars of the riff
+Chorus       8 bars: A x6, B7, C7 to B7 and stop
+Solo         18 bars of E on the record (play 8, or skip it)
+Last Chorus  8 bars: A x6, B7 x2, climb into E
+Outro        4 bars of E, hold and stop
+
+Full form: Intro, V1, Break, V2, Chorus, Solo, V3, Break, V4, Break, V5,
+Last Chorus, Outro. 122 bars at 120 bpm is 4:04, which matches the record.
