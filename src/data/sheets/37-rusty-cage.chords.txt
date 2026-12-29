@@ -1,155 +1,175 @@
 Standard (EADGBE)
 Key: A for the fast half, dropping a fourth to E when the record turns electric
 
-(one cell runs the fast half: hold A5 and walk the low string open E up to the 3rd fret G and back. When it turns electric the same idea moves to E5. Where the G and D land inside the hook line is a best fit, so trust your ears.)
-
 [Amp: 6Amber]
-[Intro - 8 bars of the riff, about 112]
-A5 A5 A5 A5
+[Intro]
 
 A5 A5 A5 A5
 
-[Verse 1 - 8 bars, 2 bars a line]
-A5
-You wired me awake
+[Verse]
 
 A5
-And hit me with a hand of broken nails
+You wired me awake and 
+A5
+hit me with a 
+A5
+hand of broken 
+A5
+nails
 
 A5
-You tied my lead and pulled my chain
-
+You tied my lead and pulled my 
 A5
-To watch my blood begin to boil
+chain and watched my 
+A5
+blood begin to 
+A5
+boil
 
-[Chorus 1 - 4 bar cell twice, G ends each phrase]
+[Chorus]
+
 A5
 But I'm gonna break
+G
+A5
 
 A5
 I'm gonna break my
-
-I'm gonna break my 
 G
-rusty cage and 
 A5
-run
 
 A5
-I'm gonna break
+Gonna break my rusty cage and run
+
+A5
+But I'm gonna break
+G
+A5
 
 A5
 I'm gonna break my
-
-I'm gonna break my 
 G
-rusty cage and 
 A5
-run
-
-[Verse 2 - 8 bars, same cell]
-A5
-Too cold to start a fire
 
 A5
-I'm burning diesel, burning dinosaur bones
+Gonna break my rusty 
+G
+cage
 
 A5
-I'll take the river down to still waters
+... and run
+
+[Part 2]
 
 A5
-And ride a pack of dogs
-
-[Chorus 2 - 4 bar cell twice]
+Too cold to start a fire I'm 
 A5
-I'm gonna break
+burning diesel burning 
+A5
+dinosaur bones
+A5
+
+A5
+I'll take the river down to still 
+A5
+water and ride a pack of 
+A5
+dogs
+A5
+
+[Chorus]
+
+A5
+But I'm gonna break
+G
+A5
 
 A5
 I'm gonna break my
-
-I'm gonna break my 
 G
-rusty cage and 
 A5
-run
 
 A5
-I'm gonna break
+Gonna break my rusty cage and run
+
+A5
+But I'm gonna break
+G
+A5
 
 A5
 I'm gonna break my
-
-I'm gonna break my 
 G
-rusty cage and 
 A5
-run
+
+A5
+Gonna break my rusty 
+G
+cage ... and run
 
 [Amp: 7Amber]
-[Electric turn - 4 bars, about 1:26; drops a fourth to E5 and eases to around 97]
+[Interlude]
+
 E5 E5 E5 E5
 
-[Slow verse - 12 bars, 3 bars a line]
-E5
-When the forest burns along the road
+[Verse]
 
+When the 
 E5
-Like God's eyes in my headlights
+forest burns along the road
 
+Like 
 E5
-When the dogs are looking for their bones
+God's eyes in my headlights
 
+When the 
 E5
-And it's raining icepicks on your steel shore
+dogs are looking for their bones
 
-[Slow chorus - 4 bar cell twice, D takes the G's job]
+And it's 
+E5
+raining icepicks on your steel shores
+
+[Chorus]
+
 E5
 I'm gonna break
 
 E5
 I'm gonna break my
 
-I'm gonna break my 
+E5
+Gonna break my rusty cage and run
+
+E5
+I'm gonna break
+
+E5
+I'm gonna break my
+
+E5
+Gonna break my rusty cage and run
+
+[Chorus and coda]
+
+E5
+I'm gonna break
+
+E5
+I'm gonna break my
+
+E5
+Gonna break my rusty cage and run
+
+E5
+I'm gonna break
+
+E5
+I'm gonna break my
+
+E5
+Gonna break my rusty 
 D
-rusty cage and 
+cage ... and 
 E5
 run
-
-E5
-I'm gonna break
-
-E5
-I'm gonna break my
-
-I'm gonna break my 
-D
-rusty cage and 
-E5
-run
-
-[Coda - 8 bars, ride the E5 and save the D for the last line]
-E5
-I'm gonna break
-
-E5
-I'm gonna break my
-
-E5
-I'm gonna break my rusty cage and run
-
-E5
-I'm gonna break
-
-E5
-I'm gonna break my
-
-I'm gonna break my 
-D
-rusty cage and 
-E5
-run
-
-[Ending - 2 bars]
-G Em
-
-(hold the last chord and stop. Natural end, no fade. If the G into Em feels fussy on your own, just hold the last E5.)
