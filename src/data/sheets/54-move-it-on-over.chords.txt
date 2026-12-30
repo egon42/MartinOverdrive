@@ -1,90 +1,163 @@
 Standard (EADGBE)
 Key: E, no capo, same key as the 1947 record
 
-(form sheet: section cues only, not a full lyric sheet)
+[Verse 1]
 
-(a 12 bar blues with a country boom-chick, one chord per bar. The two story lines go over the first 4 bars of E, the hook takes the A and E bars, and the dog line lands on B7. Seven verses and two breaks. 112 bars at 165 is about 2:43, which matches the single.)
+E
+Came in last night at half past ten
 
-[Intro - 4 bars, guitar lick on the record]
-B7 B7 E E
+E
+That baby of mine wouldn't let me in
 
-[Verse 1 - 12 bars]
-V1: home late and locked out
+So 
+A
+move it on over move it on over
 
-E E E E7
+E
+Move it on over move it on over
 
-A A E E
+Move 
+B7
+over little dog cause the big dog's moving 
+E
+in
 
-B7 B7 E E
+[Verse 2]
 
-[Verse 2 - 12 bars]
-V2: the lock has been changed
+E
+She's changed the lock on my front door
 
-E E E E7
+E
+My door key don't fit no more
 
-A A E E
+So 
+A
+get it on over move it on over
 
-B7 B7 E E
+E
+Scoot it on over move it on over
 
-[Verse 3 - 12 bars]
-V3: the doghouse is small but it beats the ground
+Move 
+B7
+over skinny dog cause the fat dog's moving 
+E
+in
 
-E E E E7
+[Verse 3]
 
-A A E E
+E
+This dog house here is mighty small
 
-B7 B7 E E
+E
+But it's better than no house at all
 
-[Break - 12 bars, no words]
-keep the boom-chick going, or skip the breaks when solo
+So 
+A
+ease it on over move it on over
 
-E E E E7
+E
+Drag it on over move it on over
 
-A A E E
+Move 
+B7
+over old dog cause a new dog's moving 
+E
+in
 
-B7 B7 E E
+[Break]
 
-[Verse 4 - 12 bars]
-V4: she said not to run around
+E
 
-E E E E7
+E
 
-A A E E
+A
 
-B7 B7 E E
+E B7 E
 
-[Verse 5 - 12 bars]
-V5: warned more than once and did not listen
+[Verse 4]
 
-E E E E7
+E
+She told me not to play around
 
-A A E E
+E
+But I done let the deal go down
 
-B7 B7 E E
+So 
+A
+pack it on over move it on over
 
-[Break - 12 bars, no words]
-E E E E7
+E
+Tote it on over move it on over
 
-A A E E
+Move 
+B7
+over nice dog cause a mad dog's moving 
+E
+in
 
-B7 B7 E E
+[Verse 5]
 
-[Verse 6 - 12 bars]
-V6: she will come asking him back
+E
+She warned me once, she warned me twice
 
-E E E E7
+E
+But I don't take no one's advice
 
-A A E E
+So 
+A
+scratch it on over move it on over
 
-B7 B7 E E
+E
+Shake it on over move it on over
 
-[Verse 7 - 12 bars]
-V7: telling the pup how to share the space
+Move 
+B7
+over short dog cause the tall dog's moving 
+E
+in
 
-E E E E7
+[Break]
 
-A A E E
+(Repeat Break)
 
-B7 B7 E E
+[Verse 6]
 
-(last verse: land on E in bar 11, hit it once more and stop. Natural end, no fade.)
+E
+She'll crawl back to me on her knees
+
+E
+I'll be busy scratching fleas
+
+So 
+A
+slide it on over move it on over
+
+E
+Sneak it on over move it on over
+
+Move 
+B7
+over good dog cause a mad dog's moving 
+E
+in
+
+[Verse 7]
+
+E
+Remember pup, before you whine
+
+E
+That side's yours and this side's mine
+
+So 
+A
+shove it on over move it on over
+
+E
+Sweep it on over move it on over
+
+Move 
+B7
+over cold dog cause a hot dog's moving 
+E
+in

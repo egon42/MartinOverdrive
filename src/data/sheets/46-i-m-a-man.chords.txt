@@ -1,79 +1,292 @@
 Standard (EADGBE)
 Key: E, no capo, same as the record
 
-(form sheet: section cues only, not a full lyric sheet. One chord per bar, except that F#5 and F5 share a bar in the chorus.)
+[Intro]
 
-(one chord and one move. The verse is 8 bars of an E7 vamp. The chorus is 8 bars: G5 for a bar, F#5 and F5 for 2 beats each, 2 bars of the vamp, then all of that again. 94 bars at 128 lands at 2:56, which is the single. Alone, cut the intro to 4 bars and the outro to 8.)
+(vamp 16 times, the descent, vamp twice, the descent, vamp twice)
 
-[Intro - 17 bars on the record, bass alone for the first 3]
-E7 E7 E7 E7
+Em A
 
-E7 E7 E7 E7
+G F#7 F Em
 
-E7 E7 E7 E7
+Em A
 
-E7 E7 E7 E7
+G F#7 F Em
 
-E7
+Em A
 
-[Chorus, no vocal - 8 bars; F#5 and F5 share a bar]
-the organ plays the slide down before anyone sings
+[Verse 1]
 
-G5 F#5 F5 E7 E7
+Well my 
+Em
+pad is very 
+A7
+messy
 
-G5 F#5 F5 E7 E7
+And there s 
+Em
+whiskers on my 
+A
+chin
 
-[Verse 1 - 8 bars]
-V1: the messy pad verse
+And I'm all 
+Em
+hung up on 
+A7
+music
 
-E7 E7 E7 E7
+And I 
+Em
+always play to 
+A
+win
 
-E7 E7 E7 E7
+I ain't 
+Em
+got no time for 
+A7
+loving
 
-[Chorus - 8 bars]
-the I'm a Man hook. One line per slide down, 2 bars of vamp after each.
+Cause my 
+Em
+time is all used 
+A
+up
 
-G5 F#5 F5 E7 E7
+Just to 
+Em
+sit around cre
+A7
+ating
 
-G5 F#5 F5 E7 E7
+All that 
+Em
+groovy kind of 
+A
+stuff.
 
-[Verse 2 - 8 bars]
-V2: second verse, same vamp
+[Chorus]
 
-E7 E7 E7 E7
+I'm a 
+G
+man
 
-E7 E7 E7 E7
+Yes I 
+F#7
+am
 
-[Chorus - 8 bars]
-G5 F#5 F5 E7 E7
+And I 
+F
+can't help
 
-G5 F#5 F5 E7 E7
+But 
+Em
+love you so 
+A
+ (no, no, no)
+Em
+A
 
-[Verse 3 - 8 bars]
-V3: third verse, same vamp
+I'm a 
+G
+man
 
-E7 E7 E7 E7
+Yes I 
+F#7
+am
 
-E7 E7 E7 E7
+And I 
+F
+can't help
 
-[Chorus - 8 bars]
-G5 F#5 F5 E7 E7
+But 
+Em
+love you so
+A
+Em
+A
 
-G5 F#5 F5 E7 E7
+[Verse 2]
 
-[Outro - 21 bars: 18 of the vamp, then the slide down once more]
-the hook traded back and forth over the vamp
+Well if I 
+Em
+had my choice of 
+A7
+matter
 
-E7 E7 E7 E7
+I would 
+Em
+rather be with 
+A
+cats
 
-E7 E7 E7 E7
+All en
+Em
+grossed in mental 
+A7
+chatter
 
-E7 E7 E7 E7
+Moving 
+Em
+where our minds are 
+A
+at
 
-E7 E7 E7 E7
+And re
+Em
+lating to each 
+A7
+other
 
-E7 E7
+Just how 
+Em
+strong our wills can 
+A
+be
 
-G5 F#5 F5 E7
+I m re
+Em
+sisting all in
+A7
+volvement
 
-(end on the last E7 and stop. Ending follows the Songsterr chart and was not checked by ear: some pressings may fade instead.)
+With each 
+Em
+groovy chick we 
+A
+see
+
+[Chorus]
+
+I'm a 
+G
+man
+
+Yes I 
+F#7
+am
+
+And I 
+F
+can't help
+
+But 
+Em
+love you so 
+A
+ (no, no, no)
+Em
+A
+
+I'm a 
+G
+man
+
+Yes I 
+F#7
+am
+
+And I 
+F
+can't help
+
+But 
+Em
+love you so
+A
+Em
+A
+
+[Verse 3]
+
+I 
+Em
+got to keep my 
+A7
+image
+
+While sus
+Em
+pended from a 
+A
+throne
+
+That 
+Em
+looks out upon a 
+A7
+kingdom
+
+Full of 
+Em
+people all un
+A
+known
+
+Who i
+Em
+magine I'm not 
+A7
+human
+
+And my 
+Em
+heart is made of 
+A
+stone
+
+I 
+Em
+never had no 
+A7
+problems
+
+And my 
+Em
+toilet s trimmed with 
+A
+chrome
+
+[Chorus]
+
+I'm a 
+G
+man
+
+Yes I 
+F#7
+am
+
+And I 
+F
+can't help
+
+But 
+Em
+love you so 
+A
+ (no, no, no)
+Em
+A
+
+I'm a 
+G
+man
+
+Yes I 
+F#7
+am
+
+And I 
+F
+can't help
+
+But 
+Em
+love you so 
+A
+. 
+Em
+. .
+A
+ . . . .

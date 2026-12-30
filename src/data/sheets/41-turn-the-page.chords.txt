@@ -1,78 +1,208 @@
 Standard (EADGBE)
 Key: E minor, no capo
 
-(form sheet: section cues only, not a full lyric sheet. One chord per bar, except that C and D share a bar in the 8 bar choruses. Hand your own lyric text over and it can be laid under these rows.)
+[Saxophone Riff]
 
-(slow 78. A verse half is 8 bars: one sung line each on Em, D and A, 2 bars apiece, then 2 empty bars of Em. 95 bars lands near 4:52. The studio cut runs 5:11 and Live Bullet 5:06, so expect a longer intro or tail on the records.)
+[Verse 1]
 
-[Intro - 4 bars, the sax hook; pick it, hum it or let Em ring]
-Em Em Em Em
+On a 
+Em
+long and lonesome highway, east of Omaha
 
-[Verse 1 - first half, 8 bars]
-V1: the highway verse. Line 1 on Em, line 2 on D, line 3 on A, then breathe.
+You can 
+D
+listen to the engine moanin' out it's one note song
 
-Em Em D D
+You can 
+A
+think about the woman, or the girl you knew the night be
+Em
+fore
 
-A A Em Em
+But your 
+Em
+thoughts will soon be wandering the way they always do
 
-[Verse 1 - second half, 8 bars]
-Em Em D D
+When you're 
+D
+riding sixteen hours and there's nothing much to do
 
-A A Em Em
+And you 
+A
+don't feel much like riding, you just wish the trip was through
+Em
 
-[Chorus 1 - 8 bars; C and D share bar 7]
-C1: the on the road again hook
+Mmmm
 
-D Em D Em
+[Chorus]
 
-D A C D Em
+Em
+Say, here I 
+D
+am, on the 
+Em
+road again
 
-[Turnaround - 3 bars]
-Em Em Em
+There I 
+D
+am, up on the 
+Em
+stage
 
-[Verse 2 - first half, 8 bars]
-V2: the restaurant verse
+Here I 
+D
+go, playing 
+A
+star again
 
-Em Em D D
+There I 
+C
+go, 
+D
+  turn the 
+Em
+page, ah
 
-A A Em Em
+[Verse 2]
 
-[Verse 2 - second half, 8 bars]
-Em Em D D
+Well, you 
+Em
+walk into a restaurant, strung out from the road
 
-A A Em Em
+And you 
+D
+feel the eyes upon you as you're shaking off the cold
 
-[Chorus 2 - 8 bars]
-D Em D Em
+You pre
+A
+tend it doesn't bother you but you just want to explode
+Em
 
-D A C D Em
+Most 
+Em
+times you can't hear 'em talk, other times you can
 
-[Turnaround - 3 bars]
-Em Em Em
+All the 
+D
+same old clichés: "Is that a woman or a man?"
 
-[Verse 3 - first half, 8 bars]
-V3: the stage lights verse
+And you 
+A
+always seem outnumbered, you don't dare make a stand
+Em
 
-Em Em D D
+[Chorus]
 
-A A Em Em
+Em
+Here I 
+D
+am, on the 
+Em
+road again
 
-[Verse 3 - second half, 8 bars]
-Em Em D D
+There I 
+D
+am, up on the 
+Em
+stage
 
-A A Em Em
+Here I 
+D
+go, playing 
+A
+star again
 
-[Chorus 3 - 8 bars]
-D Em D Em
+There I 
+C
+go, 
+D
+  turn the 
+Em
+page, ah
 
-D A C D Em
+[Bridge]
 
-[Chorus again - 9 bars; C and D get a full bar each this time]
-D Em D Em
+Em
+Out there in the spotlight you're a million miles away
 
-D A C D Em
+D
+Every ounce of energy you try to give away
 
-[Outro - 4 bars, the hook once more]
-Em Em Em Em
+As the 
+A
+sweat pours out your body like the music that you play
+Em
 
-(hold the last Em and let it die. Ending not checked against either record.)
+[Saxophone Riff]
+
+[Verse 3]
+
+Em
+Later in the evening as you lie awake in bed
+
+With the 
+D
+echoes from the amplifiers ringin' in your head
+
+You 
+A
+smoke the day's last cigarette, remembering what she said
+Em
+
+[Chorus]
+
+Em
+Ah, here I 
+D
+am, on the 
+Em
+road again
+
+There I 
+D
+am, up on the 
+Em
+stage
+
+Here I 
+D
+go, playing 
+A
+star again
+
+There I 
+C
+go, 
+D
+  turn the 
+Em
+page
+
+Em
+Ah, here I 
+D
+am, on the 
+Em
+road again
+
+There I 
+D
+am, up on the 
+Em
+stage
+
+Here I 
+D
+go, playing 
+A
+star again
+
+There I 
+C
+go, 
+D
+  there I 
+Em
+go
+
+[Saxophone Riff]

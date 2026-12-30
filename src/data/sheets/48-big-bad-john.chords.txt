@@ -1,71 +1,347 @@
 Standard (EADGBE)
 Key: G major, no capo (G per the chord charts, not confirmed by ear. The record lifts a half step late on, which this chart leaves out)
 
-(form sheet: section cues only, not a full lyric sheet. The verses are spoken, one line per bar.)
+[Intro]
 
-(slow 86. The verse bar is a vamp: G for three beats and a quick F on beat 4 that falls back to G. A spoken verse is 4 of those bars. The refrain is 4 bars, one chord each. 60 bars at 86 is about 2:47 against the 3:00 single, so the record has 4 or 5 more bars somewhere (intro, fade or a longer refrain). The record steps up to A flat for verses 6 to 8. Solo, stay in G.)
+F
+(Big
+G
+ John)
 
-[Intro - 4 bars of the vamp]
-G F G F G F G F
+F
+(Big
+G
+ John)
 
-[Verse 1 - 4 bars, spoken]
-V1: the size of the man
+(Mmmmmm)
 
-G F G F G F G F
+[Verse 1]
 
-[Refrain - 4 bars, the Big John hook]
-sing it low, let the last G fall back into the vamp
+G
+Every moning at the mine you could see 
+F
+him arrive
 
-Em C D G
+He stood 
+G
+six foot six and weighed 24
+F
+5
 
-[Verse 2 - 4 bars]
-V2: the quiet loner nobody knew
+Kinda 
+G
+broad at the shoulder and narrow at the 
+F
+hip
 
-G F G F G F G F
+And 
+G
+everybody knew you didn't give no 
+F
+lip to Big 
+G
+John.
 
-[Verse 3 - 4 bars]
-V3: the New Orleans rumor
+[Refrain]
 
-G F G F G F G F
+(Big
+Em
+ John, Big
+C
+ Jo----
+D
+ohn), Big Bad 
+G
+John.
 
-[Refrain - 4 bars]
-Em C D G
+(Mmmmm)
 
-[Verse 4 - 4 bars]
-V4: the cave-in
+F
+(Big 
+G
+John)
 
-G F G F G F G F
+F
+(MMm)
 
-[Verse 5 - 4 bars]
-V5: John holds up the timber
+[Verse 2]
 
-G F G F G F G F
+G
+Nobody seemed to know where John called 
+F
+home
 
-[Refrain - 4 bars]
-Em C D G
+He just 
+G
+drifted into town and stayed all a
+F
+lone
 
-[Verse 6 - 4 bars, the record lifts to A flat here]
-V6: twenty men climb out
+He 
+G
+didn't say much a-kinda quiet and 
+F
+shy
 
-G F G F G F G F
+And 
+G
+if you spoke at all you just said "
+F
+Hi" to Big John
 
-[Verse 7 - 4 bars]
-V7: the second collapse
+[Hum]
 
-G F G F G F G F
+G
+(Mmmmm)                                
+F
+(Mmmm)
 
-[Refrain - 4 bars]
-Em C D G
+[Verse 3]
 
-[Verse 8 - 4 bars, quieter]
-V8: the closed mine and the marker
+G
+Somebody said he came down from New Orleans
+F
 
-G F G F G F G F
+G
+Where he got in a fight over a Cajun Quee
+F
+n
 
-[Refrain - 4 bars, last one]
-Em C D G
+G
+And a crashin blow from a huge right 
+F
+hand
 
-[Outro - 4 bars of the vamp]
-G F G F G F G F
+G
+Sent a Louisiana fellow to the Promised Land
+F
+ Big John
 
-(the record fades on the vamp. Solo, slow the last bar and stop on G.)
+[Refrain]
+
+(Big 
+Em
+John, Big 
+C
+Jo----o
+D
+hn), Big Bad J
+G
+ohn.
+
+(Mmmmm)
+
+F
+(Big 
+G
+John)
+
+F
+(MMm)
+
+[Verse 4]
+
+Then 
+G
+came one day at the bottom of the 
+F
+mine
+
+When a 
+G
+timber cracked and the men started 
+F
+crying
+
+G
+Miners were paraying and their hearts beat 
+F
+fast
+
+And 
+G
+everybody thought they'd breathed their 
+F
+last 'cept
+
+G
+John   (
+F
+Mmmmm)
+
+[Verse 5]
+
+Through the 
+G
+dust and the smoke of this man made 
+F
+Hell
+
+Walked a 
+G
+giant of a man that the miners knew 
+F
+well
+
+Grabbed a 
+G
+sagging timber and gave out with a 
+F
+groan
+
+And like a 
+G
+giant oak tree just stood there a
+F
+lone Big 
+G
+John
+
+[Refrain]
+
+(Big 
+Em
+John, Big 
+C
+Jo----o
+D
+hn), Big Bad J
+G
+ohn.
+
+(Mmmmm)
+
+F
+(Big 
+G
+John)
+
+F
+(MMm)
+
+[Verse 6]
+
+With 
+G
+all of his strength he gave a mighty 
+F
+shove
+
+Then a
+G
+ miner yelled out "There's a light up abo
+F
+ve
+
+And 2
+G
+0 men scrambled from w would be
+F
+ grave
+
+Now th
+G
+ere's only one left down there to 
+F
+save Big
+
+G
+John     (
+F
+Mmmm)
+
+[Verse 7]
+
+With 
+G
+jacks and timbers they started back d
+F
+own
+
+Then 
+G
+came that rumble way down in the grou
+F
+nd
+
+And s
+G
+moke and gas belched from outta that 
+F
+mine
+
+Every
+G
+body knew it was the end of the lin
+F
+e for Big
+G
+ John
+
+[Refrain]
+
+(Big 
+Em
+John, Big 
+C
+Jo----o
+D
+hn), Big Bad J
+G
+ohn.
+
+(Mmmmm)
+
+F
+(Big J
+G
+ohn)
+
+F
+(Mmm)
+
+[Verse 8]
+
+Now they 
+G
+never re-opened that worthless pit
+F
+
+Th
+G
+ey just placed a marble stand in front of it
+F
+
+Th
+G
+ese few lines are written on that stand
+F
+
+G
+(mmm)
+
+"At the bottom of this mine, lies a Big, Big man.--BIG JOHN".
+
+[Refrain]
+
+(Big 
+Em
+John, Big 
+C
+Jo----o
+D
+hn), Big Bad J
+G
+ohn.
+
+(Mmmmm)
+
+F
+(Big J
+G
+ohn)
+
+F
+Big J
+G
+ohn

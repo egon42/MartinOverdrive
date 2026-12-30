@@ -1,81 +1,157 @@
 Standard (EADGBE)
 Key: E minor, no capo, same as the Cash record
 
-(form sheet: section cues only, not a full lyric sheet. One chord per bar unless the header says otherwise.)
+[Intro]
 
-(the song is a 2 bar Em boogie riff with three short detours. The hook is 6 bars of riff, then Am and a G that walks down. The verse leaves for G, D, Am and a quick C. Reach Out is two slid chords and 2 bars of riff. 100 bars at 124 lands near 3:14, and the record runs 3:20 with a slow last chord.)
+Em
 
-[Intro - 8 bars, the riff four times]
-Em Em Em Em
+[Verse 1]
 
-Em Em Em Em
+Your 
+Em
+own, personal, Jesus
 
-[Chorus 1 - first half, 8 bars]
-the personal Jesus hook. Bar 8 is G walking down through F# to the riff.
+Someone to hear your prayers
 
-Em Em Em Em
+Someone who 
+Am7
+cares
+G
 
-Em Em Am G
+Your 
+Em
+own, personal, Jesus
 
-[Chorus 1 - second half, 8 bars]
-Em Em Em Em
+Someone to hear your prayers
 
-Em Em Am G
+Someone who's 
+Am7
+there
+G
+Em
 
-[Riff - 4 bars]
-Em Em Em Em
+[Verse 2]
 
-[Verse 1 - 8 bars; Em and C share bar 6]
-V1: alone by the phone. Sing over bars 1 to 6, riff in bars 7 and 8.
+Em
+Feeling unknown and you're all alone
 
-Em Em G D
+G
+Flesh and bone, by the 
+D
+telephone
 
-Am Em C Em Em
+Am7
+Lift up the receiver
 
-[Verse 2 - 8 bars; Em and C share bar 6]
-V2: the confession verse
+I'll 
+Em
+make you a be
+C
+liever
+Em
 
-Em Em G D
+[Verse 3]
 
-Am Em C Em Em
+Em
+Take second best, put me to the test
 
-[Reach Out - 8 bars, the pattern twice]
-the reach out hook. Stab the two slid chords, then 2 bars of riff.
+G
+Things on your chest, you 
+D
+need to confess
 
-F#7 Fmaj7 Em Em
+Am7
+I will deliver, you 
+Em
+know I'm a for
+C
+giver
+Em
 
-F#7 Fmaj7 Em Em
+[Chorus]
 
-[Chorus 2 - first half, 8 bars]
-Em Em Em Em
+F#7add11          
+Fmaj7#11
+Reach out and touch faith
+Em
 
-Em Em Am G
+F#7add11          
+Fmaj7#11
+Reach out and touch faith
+Em
 
-[Chorus 2 - second half, 8 bars]
-Em Em Em Em
+[Verse 4]
 
-Em Em Am G
+Your 
+Em
+own, personal, Jesus
 
-[Riff - 4 bars]
-Em Em Em Em
+Someone to hear your prayers
 
-[Verse 3 - 8 bars, a half verse; Em and C share bar 6]
-V3: one more pass, same changes
+Someone who 
+Am7
+cares
+G
 
-Em Em G D
+Your 
+Em
+own, personal, Jesus
 
-Am Em C Em Em
+Someone to hear your prayers
 
-[Reach Out - 16 bars, the pattern four times]
-F#7 Fmaj7 Em Em
+Someone to 
+Am7
+care
+G
+Em
 
-F#7 Fmaj7 Em Em
+[Verse 5]
 
-F#7 Fmaj7 Em Em
+Em
+Feeling unknown and you're all alone
 
-F#7 Fmaj7 Em Em
+G
+Flesh and bone, by the 
+D
+telephone
 
-[Ending - 4 bars]
-F#7 Fmaj7 Em Em
+Am7
+Lift up the receiver
 
-(let each of the last three chords ring, slow down and hold the Em for 2 bars. Natural end, no fade.)
+I'll 
+Em
+make you a be
+C
+liever
+Em
+
+Am7
+I will deliver, you 
+Em
+know I'm a for
+C
+giver
+Em
+
+[Chorus]
+
+F#7add11          
+Fmaj7#11
+Reach out and touch faith
+Em
+
+F#7add11          
+Fmaj7#11
+Reach out and touch faith
+Em
+
+F#7add11          
+Fmaj7#11
+Reach out and touch faith
+Em
+
+F#7add11          
+Fmaj7#11
+Reach out and touch 
+Em
+faith

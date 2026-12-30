@@ -1,97 +1,164 @@
 Standard (EADGBE)
 Key: E, no capo, same as the record
 
-(form sheet: section cues only, not a full lyric sheet. One chord per bar unless the header says otherwise.)
+[Intro]
 
-(a shuffle at 120. Every verse is 12 bars of the E riff with no change: the bass never leaves E. The only other chords are in the 8 bar chorus: 6 bars of A, then B7 and a C7 to B7 stop. 122 bars at 120 is 4:04, which is the Morrison Hotel cut exactly. Alone, cut the intro to 4 bars and the solo to 8 or skip it.)
+E
+(12 bars)
 
-[Intro - 12 bars, the E riff; guitar alone for the first 4 on the record]
-E E E E
+[Verse 1]
 
-E E E E
+Oh, keep your 
+E
+eyes on the road, your hands upon the wheel
 
-E E E E
+Keep your 
+E
+eyes on the road, your hands upon the wheel
 
-[Verse 1 - 12 bars, all E]
-V1: the driving verse. Two lines over 8 bars, then the roadhouse invitation over the last 4.
+Yeah, we're 
+E
+goin' to the Roadhouse, gonna have a re
+E7#9
+al good time
 
-E E E E
+[Instrumental]
 
-E E E E
+E A
 
-E E E E
+E A
 
-[Break - 4 bars]
-E E E E
+E A
 
-[Verse 2 - 12 bars, all E]
-V2: the bungalows out back
+E A
 
-E E E E
+[Verse 2]
 
-E E E E
+Yeah, the 
+E
+back of the Roadhouse, they got some bungalows
 
-E E E E
+Yeah, the 
+E
+back of the Roadhouse, they got some bungalows
 
-[Chorus - 8 bars; C7 and B7 share bar 8, then stop]
-the let it roll hook
+And 
+E
+that's for the people who like to go down 
+E7#9
+slow
 
-A A A A
+[Chorus]
 
-A A B7 C7 B7
+Let it 
+A
+roll, baby, roll
 
-[Solo - 18 bars on the record, all E]
-keep the riff going, or play 8 bars and move on
+Let it 
+A
+roll, baby, roll
 
-E E E E
+Let it 
+A
+roll, baby, roll
+A7
 
-E E E E
+Let it 
+B7
+roll,
+C7
 
-E E E E
+B7
+all night 
+E
+long
 
-E E E E
+[Instrumental]
 
-E E
+E
 
-[Verse 3 - 12 bars, all E]
-V3: the roll and thrill verse, scat over the back half
+[Bridge]
 
-E E E E
+E7
+You gotta roll, roll, roll
 
-E E E E
+You gotta thrill my soul, alright
 
-E E E E
+Roll, roll, roll, rolla
 
-[Break - 4 bars]
-E E E E
+Thrill my soul
 
-[Verse 4 - 12 bars, all E]
-V4: the pale lady verse, half spoken
+You gotta beep a gunk a chucha
 
-E E E E
+Honk konk konk
 
-E E E E
+You gotta each you puna
 
-E E E E
+Each ya bop a luba
 
-[Break - 4 bars]
-E E E E
+Each yall bump a kechonk
 
-[Verse 5 - 12 bars, all E]
-V5: the morning beer verse. Same shape as verse 1.
+Ease sum konk
 
-E E E E
+Yeah, ride
 
-E E E E
+Ashen lady, ashen lady
 
-E E E E
+Give up your vow! Give up your vow!
 
-[Last Chorus - 8 bars; B7 for 2 bars with a climb out]
-A A A A
+Save our city, save our city
 
-A A B7 B7
+Right now
 
-[Outro - 4 bars]
-E E E E
+[Verse 3]
 
-(on the record the last 2 beats of the B7 climb C7, C#7, D7, D#7 into E. Skip the climb if it trips you: hold B7 and land on E. One last lick, hold the E and stop.)
+Well, I 
+E
+woke up this morning, I got myself a beer
+
+Well, I 
+E
+woke up this morning, and I got myself a beer
+
+The 
+E
+future's uncertain, and the end is always 
+E7#9
+near
+
+[Chorus]
+
+Let it 
+A
+roll, baby, roll
+
+Let it 
+A
+roll, baby, roll
+
+Let it 
+A
+roll, baby, roll
+A7
+
+Let it 
+B7
+roll,
+
+[Ending]
+
+B7    
+C7
+   a
+C#7
+ll
+
+D7
+nigh
+D#7
+t
+
+E
+long
+
+E E9

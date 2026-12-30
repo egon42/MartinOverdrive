@@ -1,95 +1,328 @@
 Standard (EADGBE)
 Key: E major (the record is in F, so capo 1 to play along)
 
-(form sheet: section cues only, not a full lyric sheet. One chord per bar.)
-
-(one 4 bar cell runs the whole song: E, A, B7, E. A talked verse is twice through the cell, 8 bars, with the first line on E, the second on A and the long third line over B7 back to E. The chorus starts on A instead: A for 2 bars, B7, E, twice. 100 bars at 103 is about 3:53. The single runs 4:04, so the record has a few extra turnaround bars and a longer fade.)
-
-[Intro - 4 bars, twangy guitar lick on the record]
-boom-chick the cell once, or play the bass walks from the Tabs sheet
+[Intro]
 
 E A B7 E
 
-[Verse 1 - 8 bars]
-V1: leaving Kentucky for the assembly line
+[Verse 1]
 
-E A B7 E
+Well, I 
+E
+left Kentucky back in '49
 
-E A B7 E
+And went to 
+A
+Detroit working on assembly line
 
-[Verse 2 - 8 bars]
-V2: the plan and the lunch box
+The 
+B7
+first year, they had me putting wheels on Cadil
+E
+lac's
 
-E A B7 E
+Every 
+E
+day, I'd watch them beauties roll by
 
-E A B7 E
+And 
+A
+sometimes I'd hang my head and cry
 
-[Chorus - 8 bars]
-C1: the one piece at a time hook, sung not talked
+'cause I 
+B7
+always wanted me one that was long and 
+E
+black
 
-A A B7 E
+One 
+E
+day, I devised myself a plan
 
-A A B7 E
+That should 
+A
+be the envy of most any man
 
-[Verse 3 - 8 bars]
-V3: the first day of smuggling
+I'd 
+B7
+sneak it outta there in a lunchbox in my 
+E
+hand
 
-E A B7 E
+Now, 
+E
+getting caught meant getting fired
 
-E A B7 E
+But I 
+A
+figured I'd have it all by the time I retired
 
-[Verse 4 - 8 bars]
-V4: the parts list and the mobile home
+I'd 
+B7
+have me a car worth at least a hundred 
+E
+grand
 
-E A B7 E
+[Chorus]
 
-E A B7 E
+I'd get it 
+E
+one piece at a time and it 
+A
+wouldn't cost me a dime
 
-[Verse 5 - 8 bars]
-V5: build night, the model years do not match
+You'll 
+B7
+know it's me when I come through your 
+E
+town
 
-E A B7 E
+I'm gonna 
+E
+ride around in style, I'm gonna 
+A
+drive everybody wild
 
-E A B7 E
+'cause I'll 
+B7
+have the only one there is a
+E
+round
 
-[Verse 6 - 8 bars]
-V6: the adapter kit and the three headlights
+[Verse 2]
 
-E A B7 E
+So the 
+E
+very next day when I punched in
 
-E A B7 E
+With my 
+A
+big lunchbox and with help from my friend
 
-[Verse 7 - 8 bars]
-V7: one tail fin, and the wife comes out
+I 
+B7
+left that day with a lunchbox full of 
+E
+gears
 
-E A B7 E
+I've 
+E
+never considered myself a thief
 
-E A B7 E
+But G
+A
+M wouldn't miss just one little piece
 
-[Verse 8 - 8 bars]
-V8: the drive to town and the heavy title
+Es
+B7
+pecially if I strung it out over several 
+E
+years
 
-E A B7 E
+The 
+E
+first day, I got me a fuel pump
 
-E A B7 E
+And the 
+A
+next day, I got me an engine and a trunk
 
-[Chorus - 8 bars]
-A A B7 E
+Then 
+B7
+I got me a transmission and all the 
+E
+chrome
 
-A A B7 E
+The little 
+E
+things I could get in my big lunchbox
 
-[CB talk - 8 bars, spoken over the vamp]
-the trucker asks what model it is. Keep the boom-chick quiet and talk it
+Like 
+A
+nuts and bolts and all four shocks
 
-E A B7 E
+But the 
+B7
+big stuff we snuck out in my buddy's mobile 
+E
+home
 
-E A B7 E
+Now 
+E
+up to now, my plan went alright
 
-[Model year list - 8 bars, last time round]
-the list of years, in rhythm
+'til we 
+A
+tried to put it all together one night
 
-E A B7 E
+And 
+B7
+that's when we noticed that something was definitely 
+E
+wrong
 
-E A B7 E
+The 
+E
+transmission was a '53
 
-(the record fades during the list. Solo, finish the list and stop on a hard E.)
+And the 
+A
+motor turned out to be a '73
+
+And 
+B7
+when we tried to put in the bolts, all the holes were 
+E
+gone
+
+So we 
+E
+drilled it out so that it would fit
+
+And with a 
+A
+little bit of help from an adapter kit
+
+We 
+B7
+had that engine running just like a 
+E
+song
+
+Now the 
+E
+headlights, they was another sight
+
+We had 
+A
+two on the left and one on the right
+
+But 
+B7
+when we pulled out the switch, all three of 'em come 
+E
+on
+
+The 
+E
+back end looked kind of funny too
+
+But we 
+A
+put it together and when we got through
+
+Well, 
+B7
+that's when we noticed that we only had one tail 
+E
+fin
+
+E
+About that time, my wife walked out
+
+And I could 
+A
+see in her eyes that she had her doubts
+
+But she 
+B7
+opened the door and said, "Honey, take me for a 
+E
+spin"
+
+So we 
+E
+drove uptown just to get the tags
+
+And I 
+A
+headed her right on down main drag
+
+I could 
+B7
+hear everybody laughing for blocks a
+E
+round
+
+But up 
+E
+there at the courthouse, they didn't laugh
+
+'cause to 
+A
+type it up, it took the whole staff
+
+And when 
+B7
+they got through, the title weighed sixty 
+E
+pounds
+
+[Chorus]
+
+I got it 
+E
+one piece at a time and it 
+A
+didn't cost me a dime
+
+You'll 
+B7
+know it's me when I come through your 
+E
+town
+
+I'm gonna 
+E
+ride around in style, I'm gonna 
+A
+drive everybody wild
+
+'cause I'll 
+B7
+have the only one there is a
+E
+round
+
+[Outro]
+
+E
+Uh, yeah, Red Rider, this is the Cottonmouth
+
+E
+In the psychobilly Cadillac, come on
+
+E
+Huh? Uh, this is the Cottonmouth
+
+E
+And negatory on the cost of this machine there, Red Rider
+
+E
+You might say I went right up to the factory and picked it up
+
+E
+It's cheaper that way
+
+E
+Uh, what model is it?
+
+Well, it's a '
+E
+49, '50, '51, '52, '
+A
+53, '54, '55, '56
+
+B7
+'57 '58 '59 automo
+E
+bile
+
+It's a '60, '61, '62, '63, '
+A
+64, '65, '66, '67
+
+B7
+'68, '69, '70 automo
+E
+bile

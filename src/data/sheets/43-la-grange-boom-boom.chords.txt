@@ -1,91 +1,397 @@
 Standard (EADGBE)
 Key: A for both songs (La Grange is in A on the record. Boom Boom is in F on the record and usually taught with a capo, so here it is moved to A to keep one key and no capo)
 
-(form sheet: section cues only, not a full lyric sheet)
+[La Grange Intro]
 
-(own medley: La Grange up to the point where the record goes instrumental, then straight into Boom Boom without stopping. One shuffle at about 160 carries both. The La Grange riff is A5 with a C and a D picked after it, and the Boom Boom riff starts on those same three notes, A C D, and here keeps climbing (a simplified version of the Hooker lick, which turns back down to the root). That shared start is the hinge. Bar counts are a best fit: follow your voice, not the numbers. About 112 bars at 160 is near 2:48.)
+A C D A C D A
 
-[La Grange riff - 16 bars, quiet]
-start soft, palm on the bridge
+[La Grange Verse 1]
 
-A5 A5 A5 A5
+Ru
+C
+mors 
+D
+spreadin' '
+A
+round in that 
+C
+  Tex
+D
+as 
+A
+town
+C
 
-A5 A5 A5 A5
+D
+'bout that 
+A
+shack outside 
+C
+La 
+D
+Grange
+A
 
-A5 A5 A5 A5
+And you know what I'm 
+C
+talkin' 
+D
+about
+A
 
-A5 A5 A5 A5
+Just let me know if you 
+C
+  wan
+D
+na go
+A
 
-[La Grange verse 1 - 16 bars, still quiet]
-LG V1: the rumour verse through the nice girls line, mumbled low, then have mercy and the laugh
+C
+To 
+D
+that 
+A
+home out on 
+C
+the 
+D
+range
+A
 
-A5 A5 A5 A5
+They gotta lotta nice girls ah
+C
+D
+A
 
-A5 A5 A5 A5
+[La Grange Bridge]
 
-A5 A5 A5 A5
+A
+Have mercy
+C
+D
+A
+C
+D
 
-A5 A5 A5 A5
+A
+Uh heh how how how 
+C  
+D
+Uh heh 
+A
+   how how how
 
-[La Grange verse 2 - 16 bars, loud]
-LG V2: the got the time verse through the might be mistaken line, then the hum. Palm off, dig in.
+[La Grange Verse 2]
 
-A5 A5 A5 A5
+Well, I 
+C
+hear 
+D
+it's fine
+A
 
-A5 A5 A5 A5
+If you 
+C
+got 
+D
+the time
+A
 
-A5 A5 A5 A5
+C
+And 
+D
+the 
+A
+ten to get your
+C
+self 
+D
+in
 
-A5 A5 A5 A5
+A
+A hmm, hmm
 
-[Switch - 2 bars]
-after the hum. One more bar of the La Grange riff, then let the next A C D keep climbing: that is the Boom Boom riff
+And I 
+C
+hear 
+D
+it's tight 
+A
+      most 
+C
+ev - '
+D
+ry night
+A
 
-A5 A
+C
+But 
+D
+now 
+A
+I might be 
+C
+mis - 
+D
+taken
 
-[Boom Boom stop verse 1 - 12 bars]
-BB V1: the boom boom verse. Riff into a chord stab on the next beat 1, then sing in the hole.
+A
+Hmm, hmm, hmm
 
-A A A A
+[Switch into Boom Boom]
 
-D D A A
+(one last La Grange bar, then the riff keeps climbing)
 
-E D A A
+A C D A
 
-[Boom Boom stop verse 2 - 12 bars]
-BB V2: the how how verse
+[Boom Boom]
 
-A A A A
+Boom, boom, boom, boom
+A
+C
+D
+A
 
-D D A A
+I'm gonna shoot you right down
+A
+C
+D
+A
 
-E D A A
+Right off your feet
+A
+C
+D
+A
 
-[Boom Boom boogie - 24 bars, no stops]
-BB V3 and V4: the walk verse and the talk verse. Straight shuffle strum, same 12 bars twice.
+Take you home with me
+A
+C
+D
+A
 
-A A A A
+Put you in my house
+A
+C
+D
+A
 
-D D A A
+Boom, boom, boom, boom
+A
+C
+D
+A
 
-E D A A
+I love to see you strut
+A
+C
+D
+A
 
-A A A A
+Up and down the floor
+A
+C
+D
+A
 
-D D A A
+And when you talking to me that baby talk
+A
+C
+D
+A
 
-E D A A
+I like it like that
+A
+C
+D
+A
 
-[Boom Boom stop verse 3 - 12 bars]
-back to the riff and the stops, hum or scat it
+And talk that talk
+A
+C
+D
+A
 
-A A A A
+And walk that walk
+A
+C
+D
+A
 
-D D A A
+Walk the walk, baby
+A
+C
+D
+A
 
-E D A A
+And talk that talk
+A
+C
+D
+A
 
-[Ending - 2 bars]
-riff once more, hit the A and let it ring
+Oh, when you talk like that
+A
+C
+D
+A
 
-A A
+You knocks me out
+A
+C
+D
+A
+
+Right off of my feet
+A
+C
+D
+A
+
+Hoo, hoo, hoo, whoa, yeah
+A
+C
+D
+A
+
+Walk the walk baby
+A
+D
+C
+D
+
+Talk that talk right now
+A
+D
+C
+D
+
+And talk that talk right now, baby
+A
+D
+C
+D
+
+Whoa, yeah
+A
+D
+C
+D
+
+And talk that talk
+A
+D
+C
+D
+
+And walk that walk
+A
+D
+C
+D
+
+Walk the walk, baby
+A
+D
+C
+D
+
+And talk that talk
+A
+D
+C
+D
+
+And you whisper in my ear
+A
+D
+C
+D
+
+I can't take it like that
+A
+D
+C
+D
+
+You knocks me out
+A
+D
+C
+D
+
+And when you talk like that
+A
+D
+C
+D
+
+I can't take it like that
+A
+D
+C
+D
+
+Oh, when you talk like that
+A
+D
+C
+D
+
+You knocks me out
+A
+D
+C
+D
+
+Right off of my feet
+A
+D
+C
+D
+
+Hmm, hmm, hmm, hoo, hoo, hoo
+A
+D
+C
+D
+
+Walk the walk baby
+A
+D
+C
+D
+
+Talk that talk right now baby
+A
+D
+C
+D
+
+You can talk that talk, baby
+A
+D
+C
+D
+
+Talk that talk, that baby talk
+A
+D
+C
+D
+
+Can't take it like that
+A
+D
+C
+D
+
+No baby
+A
+D
+C
+D
+
+[Ending]
+
+A

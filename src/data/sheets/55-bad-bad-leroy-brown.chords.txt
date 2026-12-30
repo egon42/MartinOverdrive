@@ -1,92 +1,305 @@
 Standard (EADGBE)
 Key: G, no capo, same key as the record
 
-(form sheet: section cues only, not a full lyric sheet. One chord per bar, except bar 7, where D7 and C get 2 beats each, and bar 8, where G and D7 get 2 beats each.)
+[Intro]
 
-(one 8 bar cell runs the whole song, verses and choruses alike: G, G, A7, A7, B7, C, then the split bars. Seven verse passes and five choruses. 108 bars at 148 is about 2:55. The single runs 3:02, so the record holds its ending longer.)
+G D7
 
-[Intro - 8 bars, piano boogie on the record]
-G G G G
+[Verse 1]
 
-G G G D7
+Well, the 
+G
+south side of Chicago
 
-[Verse 1 - first pass - 8 bars]
-V1: the south side and the man to watch out for
+Is the 
+A7
+baddest part of town.
 
-G G A7 A7
+And if you 
+B7
+go down there
 
-B7 C D7 C G D7
+You better 
+C
+just beware of a 
+D7
+man name of 
+C
+Leroy Bro
+G
+wn.
+D7
 
-[Verse 1 - second pass - 8 bars]
-his size and what people call him
+Now, 
+G
+Leroy more than trouble,
 
-G G A7 A7
+You see he 
+A7
+stand about 'bout six foot four.
 
-B7 C D7 C G D7
+All the 
+B7
+downtown ladies call him "
+C
+treetop lover."
 
-[Chorus - 8 bars]
-the bad, bad Leroy Brown hook
+All the 
+D7
+men just 
+C
+call him "sir
+G
+."
+D7
 
-G G A7 A7
+[Chorus]
 
-B7 C D7 C G D7
+And he's 
+G
+bad, bad, Leroy Brown,
 
-[Verse 2 - first pass - 8 bars]
-V2: the gambler, his clothes and his rings
+The 
+A7
+baddest man in the whole damn town.
 
-G G A7 A7
+B7
+Badder than old King 
+C
+Kong
 
-B7 C D7 C G D7
+And 
+D7
+meaner than a 
+C
+junkyard do
+G
+g.
+D7
 
-[Verse 2 - second pass - 8 bars]
-the two cars, the gun and the razor
+[Verse 2]
 
-G G A7 A7
+Now, 
+G
+Leroy, he a gambler,
 
-B7 C D7 C G D7
+and he 
+A7
+like his fancy clothes.
 
-[Chorus - 8 bars]
-G G A7 A7
+And he 
+B7
+like to wave 
+C
+diamond rings
 
-B7 C D7 C G D7
+in front of 
+D7
+every
+C
+body's 
+G
+nos
+D7
+e
 
-[Verse 3 - first pass - 8 bars]
-V3: Friday night dice and the girl at the bar
+He got a 
+G
+custom Continental.
 
-G G A7 A7
+He got an 
+A7
+Eldorado too.
 
-B7 C D7 C G D7
+He got a 
+B7
+thirty-two gun in his 
+C
+pocket for fun.
 
-[Verse 3 - second pass - 8 bars]
-he makes eyes at a jealous man's wife
+He got a 
+D7
+razor 
+C
+in his 
+G
+shoe.
+D7
 
-G G A7 A7
+[Chorus]
 
-B7 C D7 C G D7
+And he's 
+G
+bad, bad, Leroy Brown,
 
-[Chorus - 8 bars]
-G G A7 A7
+The 
+A7
+baddest man in the whole damn town.
 
-B7 C D7 C G D7
+B7
+Badder than old King 
+C
+Kong
 
-[Verse 4 - one pass only - 8 bars]
-V4: the fight and what was left of him
+And 
+D7
+meaner than a 
+C
+junkyard do
+G
+g.
+D7
 
-G G A7 A7
+[Verse 3]
 
-B7 C D7 C G D7
+Well, 
+G
+Friday 'bout a week ago,
 
-[Chorus - 8 bars]
-G G A7 A7
+A7
+Leroy's shootin' dice.
 
-B7 C D7 C G D7
+And at the 
+B7
+edge of the bar sat a 
+C
+girl name of Doris
 
-[Chorus again - 8 bars, end on G with no D7]
-G G A7 A7
+and 
+D7
+oh, that 
+C
+girl look 
+G
+nice
+D7
 
-B7 C D7 C G
+Well, he 
+G
+cast his eyes upon her
 
-[Tag - 4 bars, the last line of the chorus once more]
-B7 C D7 C G
+and the 
+A7
+trouble soon began.
 
-(D7 and C share a bar again, then hold the G for a full bar and stop. Ending not checked by ear.)
+And 
+B7
+Leroy Brown, he learned a 
+C
+lesson 'bout messin'
+
+with the 
+D7
+wife of a 
+C
+jealous 
+G
+man
+D7
+
+[Chorus]
+
+And he's 
+G
+bad, bad, Leroy Brown,
+
+The 
+A7
+baddest man in the whole damn town.
+
+B7
+Badder than old King 
+C
+Kong
+
+And 
+D7
+meaner than a 
+C
+junkyard do
+G
+g.
+D7
+
+[Verse 4]
+
+Well, the 
+G
+two men took to fightin'
+
+And when they 
+A7
+pulled them from the floor,
+
+B7
+Leroy looked like a 
+C
+jigsaw puzzle with a 
+D7
+couple of 
+C
+pieces 
+G
+gone.
+D7
+
+[Chorus]
+
+And he's 
+G
+bad, bad, Leroy Brown,
+
+The 
+A7
+baddest man in the whole damn town.
+
+B7
+Badder than old King Kon
+C
+g
+
+And 
+D7
+meaner than a 
+C
+junkyard do
+G
+g.
+D7
+
+And he's 
+G
+bad, bad, Leroy Brown,
+
+The 
+A7
+baddest man in the whole damn town.
+
+B7
+Badder than old King Kon
+C
+g
+
+And 
+D7
+meaner than a 
+C
+junkyard do
+G
+g.
+
+[Outro]
+
+Yes, you were 
+B7
+badder than old King 
+C
+Kong
+
+And 
+D7
+meaner than a 
+C
+junkyard 
+G
+dog.

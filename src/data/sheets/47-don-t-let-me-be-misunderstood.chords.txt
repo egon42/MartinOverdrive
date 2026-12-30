@@ -1,70 +1,205 @@
 Standard (EADGBE)
 Key: A minor (the record is B minor, so capo 2 to play along)
 
-(form sheet: section cues only, not a full lyric sheet. One chord per bar, except the bridge, where F and G get 2 beats each.)
+[Intro]
 
-(the verse is a 4 bar loop, Am G F E, played twice. The chorus is C, Am, then 2 bars of F, and the title word lands on the Am riff. 67 bars at 112 is about 2:24 against a 2:28 single. Bar counts are a best fit from chord charts, not counted against the record.)
+Am Dm
 
-[Intro - 4 bars, the organ hook twice; pick it or strum Am]
-Am Am Am Am
-
-[Verse 1 - 8 bars]
-V1: asking to be understood, admitting the temper
-
-Am G F E
-
-Am G F E
-
-[Chorus 1 - 4 bars, thin out on the F and let the voice carry it]
-the title hook
-
-C Am F F
-
-[Riff - 4 bars, the hook twice]
-Am Am Am Am
-
-[Verse 2 - 8 bars]
-V2: the carefree days and the worried days
-
-Am G F E
-
-Am G F E
-
-[Chorus 2 - 4 bars]
-C Am F F
-
-[Bridge - 9 bars: 1 bar of Am to land, then F and G at 2 beats each]
-the edgy and sorry part, ends on a held E
+[Verse 1]
 
 Am
+Baby, do you unders
+G
+tand me now
 
-F G F G F G C Am
+F
+Sometimes I feel a little m
+E
+ad
 
-F G F G F G C E
-
-[Verse 3 - 8 bars]
-V3: only human, faults like anyone
-
-Am G F E
-
-Am G F E
-
-[Chorus 3 - 4 bars]
-C Am F F
-
-[Riff - 4 bars]
-Am Am Am Am
-
-[Chorus 4 - 4 bars]
-C Am F F
-
-[Riff - 2 bars, the hook once]
-Am Am
-
-[Chorus 5 - 4 bars, last one]
-C Am F F
-
-[Outro - 1 bar]
+Well, 
 Am
+don't you know that no one alive can 
+G
+always be an angel
 
-(the record fades on the chorus. Solo, land on Am and let it ring.)
+F
+When things go wrong I seem 
+E
+to be bad
+
+[Chorus]
+
+C
+I'm just a soul whose in
+Am
+tentions are good
+G
+
+F
+Oh Lord
+F
+, please don't let me be misunder
+Am
+stood
+
+Am Dm
+
+[Verse 2]
+
+Am
+Baby, sometimes I'm
+G
+ so carefree
+
+F
+With a joy that's hard to h
+E
+ide
+
+And 
+Am
+sometimes it seems that all I have
+G
+ to do is worry
+
+F
+And then you're bound to see my other 
+E
+side
+
+[Chorus]
+
+C
+I'm just a soul whose in
+Am
+tentions are good
+G
+
+F
+Oh Lord
+F
+, please don't let me be misunder
+Am
+stood
+
+[Bridge]
+
+Am G
+
+F
+If I seem 
+G
+edgy, I 
+F
+want you to 
+G
+know
+
+F
+That I nev
+G
+er mean to take it 
+C
+out on 
+Am/E
+you
+
+F
+Life has its 
+G
+problems and 
+F
+I get my 
+G
+share
+
+F
+And that's one thing I never 
+E
+mean to do, 'cause I love you
+
+[Verse 3]
+
+Am
+Oh, oh, oh, b
+G
+aby, don't you know I'm human
+
+F
+Have thoughts like any o
+E
+ther one
+
+Am
+Sometimes I find myself l
+G
+ong regretting
+
+F
+Some foolish thing, some little s
+E
+imple thing I've done
+
+[Chorus]
+
+C
+I'm just a soul whose in
+Am
+tentions are good
+G
+
+F
+Oh Lord
+F
+, please don't let me be misunder
+Am
+stood
+
+Am Dm
+
+Yes, 
+C
+I'm just a soul whose in
+Am
+tentions are good
+G
+
+F
+Oh Lord
+F
+, please don't let me be misunder
+Am
+stood
+
+(Repeat riff)
+
+Yes, 
+C
+I'm just a soul whose in
+Am
+tentions are good
+G
+
+F
+Oh Lord
+F
+, please don't let me be misunder
+Am
+stood
+
+(Repeat riff)
+
+Yes, 
+C
+I'm just a soul whose in
+Am
+tentions are good
+G
+
+F
+Oh Lord
+F
+, please don't let me be misunderstood
+
+(fade out)

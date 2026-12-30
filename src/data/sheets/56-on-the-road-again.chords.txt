@@ -1,89 +1,239 @@
 Standard (EADGBE)
 Key: E, no capo, same as the record
 
-(form sheet: section cues only, not a full lyric sheet. Each E G A group is one 2 bar cell.)
+[Intro]
 
-(one cell runs the whole song: E for a bar and a half, then G and A for one beat each, and back to E. A sung line is 2 cells, a verse is 3 lines, so 12 bars with no real chord change. Best fit count: 112 bars at 130 lands near 3:27 and the single runs 3:33. The album cut is 4:55 with more harmonica. Bar counts are not checked by ear.)
+E G A
 
-[Intro - 8 bars, drone then harmonica on the record]
-let the low E ring for a cell before the kicks start
+[Verse 1]
 
-E G A E G A
+Well I'm 
+E
+so tired of cryin' but I'm out, on the road again, I'm on the 
+G
+road
 
-E G A E G A
+A
+ag
+E
+ain.
 
-[Verse 1 - 12 bars]
-V1: worn out and moving on
+Well I'm 
+E
+so tired of cryin' but I'm out, on the road again, I'm on the 
+G
+road
 
-E G A E G A
+A
+ag
+E
+ain.
 
-E G A E G A
+I ain't 
+E
+got no woman, just to 
+E7
+call my special 
+E
+friend.
+G
+A
+E
 
-E G A E G A
+[Verse 2]
 
-[Verse 2 - 12 bars]
-V2: left alone as a child
+You know the 
+E
+first time I traveled out, in the rain and snow, in the 
+G
+rain 
+A
+and
 
-E G A E G A
+E
+snow.
 
-E G A E G A
+You know the 
+E
+first time I traveled out, in the rain and snow, in the 
+G
+rain 
+A
+and
 
-E G A E G A
+E
+snow.
 
-[Verse 3 - 12 bars]
-V3: asking to be let in
+I didn't 
+E
+have no payroll, not 
+E7
+even no place to 
+E
+go.
+G
+A
+E
+G
+A
 
-E G A E G A
+[Verse 3]
 
-E G A E G A
+And my 
+E
+dear mother left me when I was quite young, when I 
+G
+was 
+A
+quite 
+E
+young.
 
-E G A E G A
+And my 
+E
+dear mother left me when I was quite young, when I 
+G
+was 
+A
+quite 
+E
+young.
 
-[Harmonica break - 24 bars, cut it to 12 when playing alone]
-hum it, whistle it, or just ride the boogie on the low strings
+She said "
+E
+Lord have mercy, 
+E7
+on my wicked 
+E
+son."
+G
+A
+E
+G
+A
 
-E G A E G A
+[Break]
 
-E G A E G A
+E G A
 
-E G A E G A
+[Verse 4]
 
-E G A E G A
+Take a 
+E
+hint from me mama please, don't you cry no more, don't you 
+G
+cry 
+A
+no
 
-E G A E G A
+E
+more.
 
-E G A E G A
+Take a 
+E
+hint from me mama please, don't you cry no more, don't you 
+G
+cry 
+A
+no
 
-[Verse 4 - 12 bars]
-V4: nobody to call his own
+E
+more.
 
-E G A E G A
+Cause it's 
+E
+soon one morning, 
+E7
+down the road I'm 
+E
+gone.
+G
+A
+E
+G
+A
 
-E G A E G A
+[Verse 5]
 
-E G A E G A
+And I'm 
+E
+going to leave the city, got to go away, got 
+G
+to 
+A
+go 
+E
+away
 
-[Verse 5 - 12 bars]
-V5: the road is all that is left
+And I'm 
+E
+going to leave the city, got to 
+G
+go 
+A
+aw
+E
+ay, got to 
+G
+go 
+A
+aw
+E
+ay
 
-E G A E G A
+All this 
+E
+fussing and 
+E7
+fighting, 
+E
+man I 
+G
+sure 
+A
+can't 
+E
+stay.
+E
+G
+A
 
-E G A E G A
+[Verse 6]
 
-E G A E G A
+But I 
+E
+ain't going down that long and lonesome road, 
+G
+all 
+A
+by my
+E
+self.
 
-[Verse 6 - 12 bars]
-V6: leaving for good
+But I 
+E
+ain't going down that long and lonesome road, 
+G
+all 
+A
+by my
+E
+self.
 
-E G A E G A
+I can't 
+E
+carry you baby, gonna 
+E7
+carry somebody 
+E
+else.
+G
+A
+E
+E
+G
+A
 
-E G A E G A
+[Outro]
 
-E G A E G A
-
-[Outro - 8 bars]
-E G A E G A
-
-E G A E G A
-
-(hold a last E and let it ring out. Verse order follows the common charts, not checked against the single edit.)
+E G A

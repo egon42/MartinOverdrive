@@ -1,122 +1,289 @@
 Standard (EADGBE)
 Key: A minor (the record sits a step higher, around B minor, so capo 2 to play along)
 
-(form sheet: section cues only, not a full lyric sheet)
-
-(one cell runs the whole song: Am for 2 beats, F for 1, E for 1. Every lyric line is 2 of those bars, every section is 8 bars. 90 bars at 140 lands at about 2:34.)
-
 [Amp: 6Amber]
-[Intro - 8 bars, snaps and clarinet on the record]
-Am F E Am F E
+[Intro & Riff]
 
-Am F E Am F E
+[Verse 1]
 
-Am F E Am F E
+Some 
+Am
+people say a man is m
+F
+ade outta m
+E
+ud
 
-Am F E Am F E
+Am
+A poor man's 
+G
+made outta 
+F
+muscle 'n bl
+E
+ood...
 
-[Verse 1 - 8 bars]
-V1: the mud verse
+Am
+Muscle an' 
+G
+blood an' s
+Dm
+kin an' bone
 
-Am F E Am F E
+Am
+A mind that's weak and a 
+E
+back that's 
+Am
+strong
 
-Am F E Am F E
+[Chorus]
 
-Am F E Am F E
+Am
+You load sixteen 
+G
+tons an' 
+F
+whaddya g
+E
+et?
 
-Am F E Am F E
+Am
+Another day 
+G
+older an' 
+F
+deeper in d
+E
+ebt
 
-[Chorus - 8 bars, resolve on the last line]
-the sixteen tons hook
+Saint P
+Am
+eter doncha 
+G
+call me 'cause 
+Dm
+I can't go
 
-Am F E Am F E
+Am
+I owe my soul to the 
+E
+company 
+Am
+store
 
-Am F E Am F E
+[Riff]
 
-Am F E Am F E
+[Verse 2]
 
-Am E Am
+Am
+I was born one 
+G
+mornin' when the 
+F
+sun didn't sh
+E
+ine
 
-[Verse 2 - 8 bars]
-V2: sun didn't shine
+Am
+Picked up my s
+G
+hovel and I w
+F
+alked to the m
+E
+ine
 
-Am F E Am F E
+Am
+Loaded sixteen 
+G
+tons of n
+Dm
+umber nine coal
 
-Am F E Am F E
+And the 
+Am
+strawboss said, "Well, 
+E
+bless my 
+Am
+soul!"
 
-Am F E Am F E
+[Chorus]
 
-Am F E Am F E
+Am
+You load sixteen 
+G
+tons an' 
+F
+whaddya g
+E
+et?
 
-[Chorus - 8 bars]
-Am F E Am F E
+Am
+Another day 
+G
+older an' 
+F
+deeper in d
+E
+ebt
 
-Am F E Am F E
+Saint P
+Am
+eter doncha 
+G
+call me 'cause 
+Dm
+I can't go
 
-Am F E Am F E
+Am
+I owe my soul to the 
+E
+company 
+Am
+store
 
-Am E Am
+[Riff]
 
-[Instrumental - 16 bars, clarinet takes it on the record]
-comp it or solo it, A minor pentatonic at the 5th
+[Verse 3]
 
-Am F E Am F E
+Am
+I was born one 
+G
+morning in the d
+F
+rizzlin' r
+E
+ain
 
-Am F E Am F E
+Am
+Fightin' and 
+G
+trouble are 
+F
+my middle 
+E
+name
 
-Am F E Am F E
+Am
+I was 
+G
+raised in the canebreak by an' 
+Dm
+ol' mama lion
 
-Am F E Am F E
+Ain't no 
+Am
+high-tone woman make me w
+E
+alk the l
+Am
+ine.
 
-Am F E Am F E
+[Chorus]
 
-Am F E Am F E
+Am
+You load sixteen 
+G
+tons an' 
+F
+whaddya g
+E
+et?
 
-Am F E Am F E
+Am
+Another day 
+G
+older an' 
+F
+deeper in d
+E
+ebt
 
-Am F E Am F E
+Saint P
+Am
+eter doncha 
+G
+call me 'cause 
+Dm
+I can't go
 
-[Verse 3 - 8 bars]
-V3: drizzlin rain
+Am
+I owe my soul to the 
+E
+company 
+Am
+store
 
-Am F E Am F E
+[Riff]
 
-Am F E Am F E
+[Verse 4]
 
-Am F E Am F E
+Am
+If ya see me 
+G
+comin' better 
+F
+step asi
+E
+de
 
-Am F E Am F E
+Am
+A lotta men 
+G
+didn't, a l
+F
+otta men d
+E
+ied
 
-[Chorus - 8 bars]
-Am F E Am F E
+Am
+With one fist of iron, the 
+Dm
+other of steel
 
-Am F E Am F E
+If the 
+Am
+right one don' getcha then the 
+E
+left one w
+Am
+ill.
 
-Am F E Am F E
+[Chorus]
 
-Am E Am
+Am
+You load sixteen 
+G
+tons an' 
+F
+whaddya g
+E
+et?
 
-[Verse 4 - 8 bars]
-V4: step aside
+Am
+Another day 
+G
+older an' 
+F
+deeper in d
+E
+ebt
 
-Am F E Am F E
+Saint P
+Am
+eter doncha 
+G
+call me 'cause 
+Dm
+I can't go
 
-Am F E Am F E
+Am
+I owe my soul to the 
+E
+company 
+Am
+store
 
-Am F E Am F E
-
-Am F E Am F E
-
-[Chorus - 8 bars, last one]
-Am F E Am F E
-
-Am F E Am F E
-
-Am F E Am F E
-
-Am E Am
-
-[Outro - 2 bars]
-Am E Am
-
-(hold the last Am and stop. Natural end, no fade.)
+[Riff]

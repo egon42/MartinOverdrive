@@ -1,86 +1,191 @@
 Standard (EADGBE)
 Key: A minor (the record is in B flat minor, so capo 1 to play along)
 
-(form sheet: section cues only, not a full lyric sheet. One chord per bar.)
+[Intro]
 
-(about 110 with a gallop. A verse is 16 bars, 4 sung lines of 4 bars each: Am to C, then two lines that stay on Am, then F, Dm and home to Am. The chorus is 8 bars. This chart is 112 bars, about 4:04 at 110. The single runs 3:45, so the record is shorter somewhere, most likely the break. Not checked by ear.)
+Am
 
-[Intro - 4 bars, gallop on Am]
-Am Am Am Am
+[Verse 1]
 
-[Verse 1 - 16 bars]
-V1: the cowboy on the ridge sees the herd
+An o
+Am
+ld cowboy went riding out one 
+C
+dark and windy day
+C
 
-Am Am C C
+U
+Am
+pon a ridge he rested as he 
+Am
+went along his way
+Am
 
-Am Am Am Am
+When 
+Am
+all at once a mighty herd of 
+Am
+red-eyed cows he saw
 
-Am Am Am Am
+A-
+F
+plowin' through the ragged sky, 
+F
+     and 
+Dm
+up a cloudy 
+Am
+draw
+Am
+
+[Verse 2]
+
+Their b
+Am
+rands were still on fire and their 
+C
+hooves were made of steel
+C
+
+Their h
+Am
+orns were black and shiny and their 
+Am
+hot breath he could feel
+Am
+
+A b
+Am
+olt of fear went through him as they 
+Am
+thundered through the sky
+
+For he 
+F
+saw the riders coming har
+F
+d,   and he 
+Dm
+heard their mournful 
+Am
+cry
+Am
+
+[Chorus]
+
+Yippee-ai-
+C
+oh, yippee-ai-
+Am
+ay
+
+F
+Ghost riders in the 
+Am
+sky
+
+[Break]
+
+Am C C
+
+Am Am Am
+
+Am Am
 
 F F Dm Am
 
-[Verse 2 - 16 bars]
-V2: the cattle, brands, hooves and hot breath
+[Verse 3]
 
-Am Am C C
+Their 
+Am
+faces gaunt, their eyes were blurred, their 
+C
+shirts all soaked with
 
-Am Am Am Am
+sweat
+C
 
-Am Am Am Am
+He's 
+Am
+ridin' hard to catch that herd but 
+Am
+he ain't caught 'em yet
+Am
 
-F F Dm Am
+'Cause they've 
+Am
+got to ride forever on that 
+Am
+range up in the sky
 
-[Chorus - 8 bars]
-C1: the yippie call, then the ghost riders hook
+On 
+F
+horses snortin' fir
+F
+e,      as they 
+Dm
+ride on hear their 
+Am
+cry
+Am
 
-Am Am C C
+[Verse 4]
 
-F F Am Am
+As the 
+Am
+riders loped on by him, he 
+C
+heard one call his name
+C
+C
 
-[Break - 16 bars, instrumental verse on the record]
-keep the gallop going, hum it, or cut it to 8 bars when you are alone
+If you 
+Am
+want to save your soul from hell, a 
+Am
+ridin' on our range
+Am
 
-Am Am C C
+Then 
+Am
+cowboy change your ways today or 
+Am
+with us you will ride
 
-Am Am Am Am
+F
+Trying to catch the devil's her
+F
+d,      a
+Dm
+cross these endless 
+Am
+skies
+Am
 
-Am Am Am Am
+[Chorus]
 
-F F Dm Am
+Yippee-ai-
+C
+oh, yippee-ai-
+Am
+ay
 
-[Verse 3 - 16 bars]
-V3: the worn out riders who never catch the herd
+F
+Ghost riders in the 
+Am
+sky
 
-Am Am C C
+F
+Ghost riders in the 
+Am
+sky
 
-Am Am Am Am
+F
+Ghost riders in the 
+Am
+sky
 
-Am Am Am Am
+[Outro]
 
-F F Dm Am
-
-[Verse 4 - 16 bars]
-V4: the warning to change your ways
-
-Am Am C C
-
-Am Am Am Am
-
-Am Am Am Am
-
-F F Dm Am
-
-[Chorus - 8 bars]
-Am Am C C
-
-F F Am Am
-
-[Tag - 8 bars, the hook line twice more]
-F F Am Am
-
-F F Am Am
-
-[Outro - 4 bars]
-Am Am Am Am
-
-(the record fades on Am. Solo, slow the gallop down and let the last Am ring.)
+Am
+(fade out)

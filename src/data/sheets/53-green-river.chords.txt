@@ -1,64 +1,63 @@
 Standard (EADGBE)
 Key: E, no capo, same key as the record
 
-(form sheet: section cues only, not a full lyric sheet)
+[Intro]
 
-(a verse is 16 bars in 2 bar pieces: E7, riff, E7, riff, E7, C, A, riff. The riff bars are still E7, so strum straight through them when the lick is not ready. This chart is 80 bars, about 2:16 at 141. The record fades at 2:36, so its outro vamp runs about 12 bars longer than the 8 written here.)
+E7
 
-[Intro - 8 bars, the riff 4 times]
-E7 E7 E7 E7
+[Verse 1]
 
-E7 E7 E7 E7
+E
+Well take me back down where cool water flows yeah.
 
-[Verse 1 - 16 bars]
-V1: wanting to go back to the river and the things remembered there
+E
+Let me remember things I love
 
-E7 E7 E7 E7
+E
+Stoppin at the log where catfish bite
 
-E7 E7 E7 E7
+C
+Walkin along the river road at night
 
-E7 E7 C C
+A
+Barefoot girls dancin in the moonlight
+E7
 
-A A E7 E7
+[Verse 2]
 
-[Verse 2 - 16 bars]
-V2: the rope swing, the night sounds and the drifters
+E
+I can hear the bullfrog callin me.
 
-E7 E7 E7 E7
+E
+Wonder if my ropes still hangin to the tree.
 
-E7 E7 E7 E7
+E
+Love to kick my feet way down the shallow water.
 
-E7 E7 C C
+C
+Shoofly, dragonfly, get back to mother.
 
-A A E7 E7
+A
+Pick up a flat rock, skip it across green river.
+E7
+C
+A
+E
 
-[Break - 16 bars, guitar solo on the record]
-strum a verse with no words and play the riff where it falls, or cut this to 8 bars when solo
+[Verse 3]
 
-E7 E7 E7 E7
+E
+Up at codys camp I spent my days, oh,
 
-E7 E7 E7 E7
+E
+With flat car riders and cross-tie walkers
 
-E7 E7 C C
+E
+Old cody junior took me over,
 
-A A E7 E7
+C
+Said, youre gonna find the world is smouldrin.
 
-[Verse 3 - 16 bars]
-V3: the old man at the camp and his advice
-
-E7 E7 E7 E7
-
-E7 E7 E7 E7
-
-E7 E7 C C
-
-A A E7 E7
-
-[Outro - 8 bars, the riff vamp]
-the come home call goes over this on the record
-
-E7 E7 E7 E7
-
-E7 E7 E7 E7
-
-(the record fades here. Solo, play the riff twice more and stop on one hard E7.)
+A
+And if you get lost come on home to green river.
+E7

@@ -1,68 +1,169 @@
 Standard (EADGBE)
 Key: E, no capo, same as both Clapton records
 
-(form sheet: section cues only, not a full lyric sheet. One chord name per bar.)
+[Intro]
 
-(a 12 bar blues shuffle in E with a quick change: A7 in bar 2, then back to E7. Every chorus, verse and solo is the same 12 bars. 4 bars of intro plus seven times round is 88 bars, which at 99 lands near 3:33. The Unplugged track runs 3:44 with applause.)
+E F# F E B7
 
-[Intro - 4 bars, the last four of the 12]
-B7 A7 E7 B7
+[Chorus]
 
-[Chorus - 12 bars]
-the title hook: look at yourself first
+Be
+E
+fore you accuse me,
+A
+ take a look at your
+E
+self
+E7
+E
 
-E7 A7 E7 E7
+Be
+A
+fore you accuse me, take a look at your
+E
+self
+E7
+E
 
-A7 A7 E7 E7
+You say I've been 
+B7
+spending my money on other women
 
-B7 A7 E7 B7
+A
+You taking money from someone 
+E
+else
+B7
 
-[Verse 1 - 12 bars]
-V1: she says he runs around, he says so does she
+[Verse 1]
 
-E7 A7 E7 E7
+I 
+E
+called your mama
+A
+ 'bout three or four nights a
+E
+go
+E7
+E
 
-A7 A7 E7 E7
+I 
+A
+called your mama 'bout three or four nights a
+E
+go
+E7
 
-B7 A7 E7 B7
+Well your 
+B7
+mama said "Son"
 
-[Chorus - 12 bars]
-E7 A7 E7 E7
+"Don't 
+A
+call my daughter no 
+E
+more"
+E7
+B7
 
-A7 A7 E7 E7
+[Chorus]
 
-B7 A7 E7 B7
+Be
+E
+fore you accuse me,
+A
+ take a look at your
+E
+self
+E7
+E
 
-[Solo - 12 bars, guitar solo on the record]
-strum the 12 and hum it, or skip it when playing alone
+Be
+A
+fore you accuse me, take a look at your
+E
+self
+E7
+E
 
-E7 A7 E7 E7
+You say I've been 
+B7
+spending my money on other women
 
-A7 A7 E7 E7
+A
+You taking money from someone 
+E
+else
+B7
 
-B7 A7 E7 B7
+[Solo]
 
-[Verse 2 - 12 bars]
-V2: the come back home plea
+E A E E7
 
-E7 A7 E7 E7
+A A E E
 
-A7 A7 E7 E7
+B7 A E7 B7
 
-B7 A7 E7 B7
+[Verse 2]
 
-[Chorus - 12 bars]
-E7 A7 E7 E7
+E7
+Come back home baby,
+A
+ try my love one more 
+E
+time
+E
 
-A7 A7 E7 E7
+Come 
+A
+on back home baby, try my love one more 
+E
+time
 
-B7 A7 E7 B7
+You know if 
+B7
+things don't go to suit you
 
-[Outro - 12 bars, second solo on the record, ends on E7]
-E7 A7 E7 E7
+A
+I think I lose my 
+E
+mind
+E7
+B7
 
-A7 A7 E7 E7
+[Chorus]
 
-B7 A7 E7 E7
+Be
+E
+fore you accuse me,
+A
+ take a look at you
+E
+rself
+E7
+E
 
-(slow the last two bars and hold the final E7. Verse order is a best fit, not checked by ear.)
+A
+Before you accuse me, take a look at your
+E
+self
+E7
+
+You say I've been 
+B7
+spending my money on other women
+
+A
+You taking money from someone 
+E
+else
+E7
+B7
+
+[Outro]
+
+E E E E7
+
+A A7 E E7
+
+B7 A7 E E7
