@@ -231,18 +231,18 @@
     "measureLeadInSec": 12
   },
   "36-sixteen-tons": {
-    "speed": 13,
-    "leadInSec": 12,
-    "note": "Estimate 2026-08-03 lean campfire draft. Studio 2:35; 0.82x Tribute rows (54) so H is about 2425px. Raw math wants 13, which is above the usual 6-11 band for a chord-while-singing sheet, but the song is short and the density is dead flat from top to bottom so the end-align math holds. leadInSec 12 because the ghost cell starts with the track. Dial on device; the usual first correction is about half. Measure map 58 rows, clamped back to the lyric seed.",
-    "measureSpeed": 13,
-    "measureLeadInSec": 12
+    "speed": 12,
+    "leadInSec": 8,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (2:34), not a backing track, since this one is played solo. 55 rows, raw 13. Measure map 55 rows, raw 13. Capped at 12, so if the page lags behind you, speed it up. Dial on device.",
+    "measureSpeed": 12,
+    "measureLeadInSec": 8
   },
   "37-rusty-cage": {
-    "speed": 6,
-    "leadInSec": 12,
-    "note": "Estimate 2026-08-03 lean campfire draft. Studio 2:49; 0.42x Tribute rows (28) so H is only about 1257px against a 600px viewport. Raw math wants 4.2, clamped to the floor of 6, so the crawl bottoms out near 2:01 and then sits for the coda. leadInSec 12 because the ghost cell starts with the track. Dial on device; if it runs out too early the fix is more rows, not a slower seed. Measure map 28 rows, same 6/12.",
-    "measureSpeed": 6,
-    "measureLeadInSec": 12
+    "speed": 9,
+    "leadInSec": 10.7,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (2:49), not a backing track, since this one is played solo. 45 rows, raw 8.9. Measure map 45 rows, raw 8.9. Dial on device.",
+    "measureSpeed": 9,
+    "measureLeadInSec": 10.7
   },
   "38-hi-ren": {
     "speed": 6,
@@ -264,5 +264,124 @@
     "note": "Estimate 2026-08-03 lean campfire draft. Studio 3:53; 0.59x Tribute rows (39) so H is about 1751px. Raw math wants 5.2 and 6 is the floor, so the crawl bottoms out near 3:24, about half a minute before the end. That is the right way to miss on a short cue-only sheet: the last rows are the break and the ending, which you are not reading anyway. leadInSec 12 because the picked figure starts with the track. Dial on device.",
     "measureSpeed": 6,
     "measureLeadInSec": 12
+  },
+  "41-turn-the-page": {
+    "speed": 6,
+    "leadInSec": 16,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (4:52), not a backing track, since this one is played solo. 49 rows, raw 5.7. Measure map 49 rows, raw 5.7. Dial on device.",
+    "measureSpeed": 6,
+    "measureLeadInSec": 16
+  },
+  "42-one-piece-at-a-time": {
+    "speed": 12,
+    "leadInSec": 8,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (3:53), not a backing track, since this one is played solo. 75 rows, raw 12.4. Measure map 75 rows, raw 12.4. Dial on device.",
+    "measureSpeed": 12,
+    "measureLeadInSec": 8
+  },
+  "43-la-grange-boom-boom": {
+    "speed": 12,
+    "leadInSec": 8,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (2:48), not a backing track, since this one is played solo. 71 rows, raw 16.3. Measure map 78 rows, raw 18.3. Capped at 12, so if the page lags behind you, speed it up. Dial on device.",
+    "measureSpeed": 12,
+    "measureLeadInSec": 8
+  },
+  "44-personal-jesus": {
+    "speed": 7,
+    "leadInSec": 13.7,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (3:14), not a backing track, since this one is played solo. 41 rows, raw 6.7. Measure map 41 rows, raw 6.7. Dial on device.",
+    "measureSpeed": 7,
+    "measureLeadInSec": 13.7
+  },
+  "45-roadhouse-blues": {
+    "speed": 9,
+    "leadInSec": 10.7,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (4:04), not a backing track, since this one is played solo. 60 rows, raw 8.9. Measure map 60 rows, raw 8.9. Dial on device.",
+    "measureSpeed": 9,
+    "measureLeadInSec": 10.7
+  },
+  "46-i-m-a-man": {
+    "speed": 12,
+    "leadInSec": 8,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (2:56), not a backing track, since this one is played solo. 64 rows, raw 13.7. Measure map 64 rows, raw 13.7. Capped at 12, so if the page lags behind you, speed it up. Dial on device.",
+    "measureSpeed": 12,
+    "measureLeadInSec": 8
+  },
+  "47-don-t-let-me-be-misunderstood": {
+    "speed": 10,
+    "leadInSec": 9.6,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (2:24), not a backing track, since this one is played solo. 44 rows, raw 10.2. Measure map 44 rows, raw 10.2. Dial on device.",
+    "measureSpeed": 10,
+    "measureLeadInSec": 9.6
+  },
+  "48-big-bad-john": {
+    "speed": 12,
+    "leadInSec": 8,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (2:47), not a backing track, since this one is played solo. 75 rows, raw 17.6. Measure map 75 rows, raw 17.6. Capped at 12, so if the page lags behind you, speed it up. Dial on device.",
+    "measureSpeed": 12,
+    "measureLeadInSec": 8
+  },
+  "49-all-shook-up": {
+    "speed": 12,
+    "leadInSec": 8,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (1:50), not a backing track, since this one is played solo. 45 rows, raw 14.2. Measure map 45 rows, raw 14.2. Capped at 12, so if the page lags behind you, speed it up. Dial on device.",
+    "measureSpeed": 12,
+    "measureLeadInSec": 8
+  },
+  "50-ghost-riders-in-the-sky": {
+    "speed": 6,
+    "leadInSec": 16,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (4:04), not a backing track, since this one is played solo. 39 rows, raw 4.9. Measure map 43 rows, raw 5.7. Dial on device.",
+    "measureSpeed": 6,
+    "measureLeadInSec": 16
+  },
+  "51-who-do-you-love": {
+    "speed": 10,
+    "leadInSec": 9.6,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (4:11), not a backing track, since this one is played solo. 67 rows, raw 10. Measure map 67 rows, raw 10. Dial on device.",
+    "measureSpeed": 10,
+    "measureLeadInSec": 9.6
+  },
+  "52-before-you-accuse-me": {
+    "speed": 6,
+    "leadInSec": 16,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (3:33), not a backing track, since this one is played solo. 36 rows, raw 5. Measure map 40 rows, raw 5.9. Dial on device.",
+    "measureSpeed": 6,
+    "measureLeadInSec": 16
+  },
+  "53-green-river": {
+    "speed": 6,
+    "leadInSec": 16,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (2:16), not a backing track, since this one is played solo. 30 rows, raw 5.9. Measure map 31 rows, raw 6.3. Dial on device.",
+    "measureSpeed": 6,
+    "measureLeadInSec": 16
+  },
+  "54-move-it-on-over": {
+    "speed": 12,
+    "leadInSec": 8,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (2:43), not a backing track, since this one is played solo. 53 rows, raw 11.6. Measure map 53 rows, raw 11.6. Dial on device.",
+    "measureSpeed": 12,
+    "measureLeadInSec": 8
+  },
+  "55-bad-bad-leroy-brown": {
+    "speed": 12,
+    "leadInSec": 8,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (2:55), not a backing track, since this one is played solo. 62 rows, raw 13.2. Measure map 64 rows, raw 13.7. Capped at 12, so if the page lags behind you, speed it up. Dial on device.",
+    "measureSpeed": 12,
+    "measureLeadInSec": 8
+  },
+  "56-on-the-road-again": {
+    "speed": 7,
+    "leadInSec": 13.7,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (3:27), not a backing track, since this one is played solo. 44 rows, raw 7. Measure map 53 rows, raw 9. Dial on device.",
+    "measureSpeed": 9,
+    "measureLeadInSec": 10.7
+  },
+  "57-you-never-can-tell": {
+    "speed": 7,
+    "leadInSec": 13.7,
+    "note": "Estimate 2026-12-29 AcousticFire bulk draft. Timed against the chart's own length (2:38), not a backing track, since this one is played solo. 36 rows, raw 6.9. Measure map 36 rows, raw 6.9. Dial on device.",
+    "measureSpeed": 7,
+    "measureLeadInSec": 13.7
   }
 }
